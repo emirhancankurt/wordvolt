@@ -15,7 +15,7 @@ const fx=k=>{if(!K().opt.fx)return;try{ac??=new (window.AudioContext||window.web
 const buzz=k=>{fx(k);if(k!="tap"&&k!="end")navigator.vibrate?.(k=="ok"?15:[30,40,30])};
 const pool=()=>{const k=K(),s=k.opt.gsrc,l=s=="mine"?k.mine():(k.DECK[s]?k.DECK[s].words:k.ALL).map(w=>k.get(w.id)),seen=new Set();return sh(l).filter(w=>w.tr&&!seen.has(w.tr)&&seen.add(w.tr))};
 const one=l=>l.filter(w=>/^[a-z]{4,10}$/.test(w.w));
-const wrong=(w,n,f)=>{const o=[],seen=new Set([w.tr,w.w]);for(const x of sh(K().ALL).sort((a,b)=>(b.pos==w.pos)-(a.pos==w.pos))){if(o.length==n)break;if(seen.has(x.tr)||seen.has(x.w))continue;seen.add(x.tr);o.push(x[f])}return o};
+const wrong=(w,n,f)=>{const o=[],seen=new Set([w.tr,w.w]);for(const x of sh(K().ALL).sort((a,b)=>(b.pos==w.pos)-(a.pos==w.pos))){if(o.length==n)break;if(seen.has(x.tr)||seen.has(x.w)||K().same(x.tr,w.tr))continue;seen.add(x.tr);o.push(x[f])}return o};
 const LOW=id=>id=="match";
 const fmt=(id,v)=>LOW(id)?(v/10).toFixed(1)+L(" sn"," s"):id=="guess"?v+L(" kelime",v==1?" word":" words"):v+L(" puan"," points");
 const top=(mid)=>`<div class="top"><button class="ico" data-a="back" aria-label="${L("Oyundan çık","Leave the game")}">${K().svg("x")}</button><div class="g gm">${mid}</div></div>`;
@@ -25,7 +25,7 @@ const miss=w=>S.bad.add(w.id);
 
 /* her oyun: need (en az kelime), init, draw, act, tick */
 const M={
-match:{init(){const p=pool();if(p.length<12)return false;S.all=p.slice(0,12);S.r=0;S.pen=0;this.deal();return true},
+match:{init(){const p=[];for(const w of pool()){if(!p.some(x=>K().same(x.tr,w.tr)))p.push(w);if(p.length==12)break}if(p.length<12)return false;S.all=p.slice(0,12);S.r=0;S.pen=0;this.deal();return true},
   deal(){S.cur=S.all.slice(S.r*6,S.r*6+6);S.A=sh(S.cur);S.B=sh(S.cur);S.done=new Set();S.sel=null;S.err=null},
   draw(){const c=(w,s)=>{const d=S.done.has(w.id),e=S.err&&S.err[s]==w.id,on=S.sel?.s==s&&S.sel.id==w.id;return `<button class="mt ${d?"dn":e?"x":on?"on":""}" ${d?"disabled":""} data-a="gm" data-s="${s}" data-id="${w.id}" lang="${s=="a"?"en":"tr"}">${esc(s=="a"?w.w:w.tr)}</button>`};
     wrap(`<b id="gt">0.0</b><span class="mut">${S.r+1} / 2</span>`,`<div class="mg"><div>${S.A.map(w=>c(w,"a")).join("")}</div><div>${S.B.map(w=>c(w,"b")).join("")}</div></div>`)},

@@ -633,6 +633,499 @@ Haberlere göre kar yağacak.|Öğretmenime göre gelişiyorum.
 Elma ve armut gibi meyveleri severim.|İstanbul gibi büyük şehirler pahalıdır.
 Ailemi özlüyorum.|Son otobüsü kaçırdık.
 Biraz temiz havaya ihtiyacım var.|Temiz havada yürümek rahatlamama yardım ediyor.`,
+ev:`Her gün yedide uyanırım.
+Beş dakikada giyindi.
+Pazar günleri çamaşır yıkarım.
+Bulaşık yıkama sırası kimde?
+Dışarı çıkmadan önce yatağı toplarım.
+Çöpü dışarı çıkarır mısın?
+Dairemiz üçüncü katta.
+Ev sahibi kirayı ayın birinde istiyor.
+Ev arkadaşım çok iyi yemek yapar.
+Elektrik faturası çok yüksekti.
+Tavanda bir lamba var.
+Çantasını yere bıraktı.
+Merdiveni kullan, asansör bozuk.
+Lütfen perdeleri kapat.
+Tabaklar dolapta.
+Anahtarlarım çekmecedeymiş.
+Kitapları rafa geri koy.
+Yumuşak bir yastık olmadan uyuyamam.
+Hava soğuk, bir battaniye daha al.
+Aynada kendine baktı.
+Ellerini sabunla yıka.
+Banyoda temiz bir havlu var.
+Onu çöp kutusuna at.
+Çamaşır makinesi garip bir ses çıkarıyor.
+Kek hâlâ fırında.
+Anahtarımı yine kaybettim.
+Kapıyı kilitlemeyi unutma.
+Mutfağın zeminini süpürdü.
+Bu gömleği ütülemem lazım.
+Yorgunum, biraz uzanacağım.
+Kanepede uyuyakaldım.
+Uyuyakaldım ve otobüsü kaçırdım.
+Hazırlanmak için bir saate ihtiyacımız var.
+Evde kalıp film izleyelim.
+Boş zamanında ne yaparsın?
+Bu dairede evcil hayvan besleyemiyoruz.
+Odası küçük ama sıcacık.
+Ayakkabıların kirli.
+Yatak odaları üst katta.
+Kapıyı açmak için aşağıya koştu.`,
+ye:`Ana öğünümüzü akşam yeriz.
+En sevdiğin Türk yemeği hangisi?
+Başlangıç olarak çorba alacağım.
+Ana yemek pilavlı balıktı.
+Biraz tatlı ister misin?
+Kuruyemiş sağlıklı bir atıştırmalıktır.
+Bir dilim pizza alabilir miyim?
+Her gün bir kâse çorba içerim.
+Temiz bir çatala ihtiyacım var.
+Dikkat et, o bıçak keskin.
+Bir kaşık şeker ekle.
+Yumurtaları on dakika haşla.
+Patatesleri yağda kızarttı.
+Annem evde ekmek pişirir.
+Unu ve sütü karıştır.
+Soğanları küçük parçalara doğra.
+Çiğ tavuk yeme.
+Bu çorba bana fazla acı.
+Peynir çok tuzlu.
+Limonun tadı ekşidir.
+Biraz donmuş sebze aldık.
+Maçtan sonra çok susadım.
+Bu kekin tadı harika.
+Sipariş vermeye hazır mısınız?
+Haftada bir dışarıda yemek yeriz.
+Bu akşam paket yemek alalım.
+Musluk suyu içmeye uygun mu?
+Süt alışveriş listesinde.
+İade edersen diye fişi sakla.
+Paramın tamamını iade ettiler.
+Öğrencilere yüzde on indirim var.
+Bu ayakkabılar bu hafta indirimde.
+Bu ceketi deneyebilir miyim?
+Bunun daha büyük bedeni var mı?
+Bu kot bana olmuyor.
+O renk sana yakışıyor.
+Üzerimde hiç nakit yok.
+Buyurun para üstünüz.
+Tezgâhtar çok cana yakındı.
+Bu marka gençler arasında popüler.`,
+sa:`Sigara sağlığına zararlıdır.
+Sağlıklı yiyecekler yer.
+Hastalık yüzünden okulu kaçırdı.
+Doktorlar hastalığa bir çare buldu.
+Sırtımda bir ağrı var.
+Yürüyüşten sonra ayaklarım ağrıyor.
+Geçen hafta nezle oldum.
+O öksürük için bir şey yapmalısın.
+Bebeğin ateşi yüksek.
+Boğaz ağrısıyla şarkı söyleyemem.
+Çok hızlı yedi ve karnı ağrıdı.
+Diş ağrım beni uyutmadı.
+Yılda iki kez diş hekimine giderim.
+Hemşire ateşime baktı.
+Doktor bana reçete yazdı.
+Kahvaltıdan sonra bir hap al.
+Tedavi üç ay sürdü.
+Nezlenin kesin bir çaresi yoktur.
+Bir diz sakatlığı kariyerini bitirdi.
+İki oyuncu sakat.
+Biri ambulans çağırdı.
+Acil durumda bu kapıyı kullanın.
+Tahlil için biraz kan aldılar.
+Kalbim hızlı atıyordu.
+Elindeki bir kemik kırıldı.
+Cildini korumak için güneş kremi kullan.
+Elini omzuma koydu.
+Dirseklerini masadan çek.
+Düştüm ve dizimi incittim.
+Bugün boynum tutulmuş.
+Yavaşça nefes al ve rahatla.
+Birkaç gün dinlenmelisin.
+Ameliyattan sonra çabuk iyileşti.
+Umarım yakında iyileşirsin.
+Formda kalmak için yüzerim.
+İyi bir beslenme düzeni sebze içerir.
+Sınavlar çok strese yol açar.
+Müzik rahatlamama yardım eder.
+Kuruyemişe alerjim var.`,
+ok:`Ders dokuzda başlıyor.
+Öğretim görevlisi çok net konuşuyor.
+Ödevin teslimi cuma günü.
+Son teslim tarihini az kalsın kaçırıyordum.
+Lütfen ödevinizi teslim edin.
+Bu dönem iki sınavımız var.
+Kütüphane gece yarısına kadar açık.
+Kelimeye sözlükten bak.
+Matematik sınavından kaldı.
+Her ay sınava gireriz.
+İngilizceden yüksek not aldı.
+Bugün iki öğrenci yok.
+Bütün derslere katılmalısın.
+Tarih bilgisi inanılmaz.
+Şiiri ezberledik.
+Bir şeyleri basitçe anlatma becerisi var.
+Yurt dışında okumak için burs kazandı.
+Kurs ücreti oldukça düşük.
+Sonunda bir sertifika alırsın.
+Büyük bir şirketten iş teklifi aldı.
+Patronum evden çalışmama izin veriyor.
+Ofis istasyonun yakınında.
+Toplantı iki saat sürdü.
+Müdürle konuşmak istiyorum.
+Otel personeli çok nazikti.
+Deneyimli bir şoföre ihtiyacımız var.
+Dedem geçen yıl emekli oldu.
+Gezmek için işinden ayrıldı.
+Altı ay işsizdi.
+Bu hafta biraz fazla mesai yaptım.
+Pazartesi izin günüm.
+Bu iş yaklaşık bir saat sürer.
+Raporu bugün bitirmek zorundayım.
+Hedefim akıcı konuşmak.
+Dizüstü bilgisayar için para biriktirmeye çalışıyorum.
+Geçen ay çok fazla harcadım.
+Kalemini bana ödünç verir misin?
+Sana on avro borcum var.`,
+in:`Yakın bir ilişkileri var.
+Arkadaşlıkları okulda başladı.
+Genç çift yan evde oturuyor.
+Kocası öğretmen.
+Karısı bir bankada çalışıyor.
+Yeğenim iki yaşında.
+Yeğenime bir kitap aldım.
+Tek çocuğum, yani erkek kardeşim yok.
+Gençlerin çok uykuya ihtiyacı vardır.
+Yetişkin biletleri daha pahalı.
+Haziranda evlendiler.
+Anne babası yıllar önce boşandı.
+Burada arkadaş edinmek kolay.
+Bana karşı dürüst ol.
+Soramayacak kadar utangaç.
+Buradaki insanlar çok cana yakın.
+Bencil olma, paylaş.
+Pazar günleri tembelliğim tutar.
+En çalışkan öğrenci o.
+Konuşman cesurcaydı.
+Sahnede kendinden emin görünüyor.
+Sabahları hep neşelidir.
+Yeni şehirde kendimi yalnız hissettim.
+Sınav için endişeliyim.
+Çocuklar gezi için heyecanlı.
+Onu görünce şaşırdım.
+Bu kurallar kafamı karıştırdı.
+Yardımın için minnettarım.
+Bana neden kızgınsın?
+Uçma korkusu var.
+Sır konusunda ona güvenebilirsin.
+Havaalanında annesine sarıldı.
+Beni görünce gülümsedi.
+Film beni ağlattı.
+Başkalarının hatalarına gülme.
+Lütfen beni affet.
+Para yüzünden tartışıyorlar.
+Seni kız kardeşimle tanıştırayım.
+Çok ortak yönümüz var.`,
+se:`Kavşaktan sola dön.
+Kaldırımda bisiklet sürme.
+Trafik ışıklarında dur.
+Köprü tamir için kapalı.
+Köşede bir kafe var.
+Otopark dolu.
+Seninle otobüs durağında buluşurum.
+Tren dördüncü perondan kalkıyor.
+Bilet gişesi sekizde açılıyor.
+Gidiş dönüş bileti daha ucuz.
+Otobüs ücreti yine arttı.
+Yanlış trene bindik.
+Bir sonraki durakta in.
+Kalkış saatini kontrol et.
+Varışımız iki saat gecikti.
+Otele gece vardık.
+Kar yüzünden gecikme var.
+Biniş kartınızı gösterin lütfen.
+Pasaportumun süresi mayısta doluyor.
+Gümrükte bir saat bekledik.
+Bavulum çok ağır.
+Çantanı hazırladın mı?
+Uçak zamanında kalktı.
+Öğlen Roma'ya indik.
+İki gecelik oda ayırttım.
+Bu akşam için rezervasyonum var.
+Tek kişilik oda bana yeter.
+On birden önce çıkış yapmalıyız.
+Rehber her sokağı biliyordu.
+Haritada gösterebilir misin?
+İki yabancı dil konuşuyor.
+Bu şehirde birçok yabancı yaşıyor.
+Sınırı otobüsle geçtiler.
+Ankara, Türkiye'nin başkentidir.
+Büyükannemle büyükbabam bir köyde yaşıyor.
+Metro sabahları kalabalık olur.
+Birçok kafesi olan canlı bir sokak.
+Okul buradan uzak değil.
+Beni arabayla bırakmayı teklif etti.
+Sabah erkenden yola çıktık.`,
+do:`Bu ormanda ayılar var.
+Küçük bir adada bir hafta geçirdiler.
+Okyanus canlılarla doludur.
+Gün doğumunu görmek için erken uyandık.
+Gün batımı turuncu ve pembeydi.
+Hava durumu yağmur yağacağını söylüyor.
+Köpek gök gürültüsünden korkuyor.
+Sel yolu yok etti.
+Kuraklık bitkileri kuruttu.
+Bu tür yalnızca Afrika'da yaşar.
+Kaplanların nesli tükenme tehlikesinde.
+Küresel ısınma buzları eritiyor.
+Güneş enerjisi temizdir.
+Bu araba daha az yakıt harcıyor.
+Bu şişeleri yeniden kullanabilirsin.
+Fabrikalar nehri kirletiyor.
+Bilim, şeylerin nasıl çalıştığını açıklar.
+Onu bir laboratuvarda test ettiler.
+Uzaya gitmek istiyor.
+Tren yüksek hızda gidiyor.
+Parçanın ağırlığı ne kadar?
+Duvarın yüksekliğini ölç.
+Odayı iki kez ölçtük.
+Gövde çelikten yapılmış.
+Dikkat et, kırık cam var.
+Mutfak gaz kokuyor.
+Hükümet yasayı değiştirdi.
+Buraya park etmek yasaya aykırı.
+On sekiz yaşında oy verebilirsin.
+Seçim gelecek ay.
+Teknoloji toplumumuzu değiştirdi.
+Herkes barış içinde yaşamak ister.
+Savaş 1945'te bitti.
+Proje yoksullukla mücadele ediyor.
+Evsiz insanlar için yemek yapıyorlar.
+Biri bisikletimi çaldı.
+Polis iki kişiyi tutukladı.
+Hapiste beş yıl geçirdi.
+Fiyatlar bu yıl yine arttı.
+Bütün insanlar eşittir.`,
+fi:`İş teklifini kabul etti.
+Adını listeye ekle.
+Seninle aynı fikirdeyim.
+Bir bardak su istedi.
+Buna inanamıyorum!
+Telefonumun ekranını kırdım.
+Yeni bir okul yapıyorlar.
+Otobüsü yakalamak istiyorsan acele et.
+Kazaya buz neden oldu.
+Bitirmeden önce cevaplarını kontrol et.
+Doğru cevabı seç.
+Eski paralar toplar.
+Gürültüden şikâyet ettiler.
+Aşağıdaki cümleleri tamamla.
+Yağmur bütün gece devam etti.
+Arkadaşının ödevini kopyalama.
+Yavaşça ona kadar say.
+Kar yeri örttü.
+Evde kalmaya karar verdim.
+Adamı tarif edebilir misin?
+Yangın binayı yok etti.
+Yeni bir uygulama geliştirdiler.
+Anahtarlarımı sokakta düşürdüm.
+Girmeden önce kapıyı çal.
+Bunu tekrar açıklar mısınız?
+Çıkışa giden tabelaları takip et.
+İsimleri hep unuturum.
+Hediyeyi yatağın altına sakladı.
+Umarım beğenirsin.
+Fiyata kahvaltı dahil.
+Takımımıza katılmak ister misin?
+On kişilik bir takımı yönetiyor.
+Maçı iki bir kaybettik.
+Bana yardım etmeyi teklif etti.
+İki restorana sahipler.
+Sınava hazırlanıyorum.
+Bunu kanıtlayabilir misin?
+Açmak için kapıyı it.
+Biliyorsan elini kaldır.
+Kısa saçla seni tanımadım.
+Onu söylediğime pişmanım.
+Güneş doğudan doğar.
+Bir daire arıyor.
+Bugün yorgun görünüyorsun.
+Camı kâğıttan ayır.
+Bağırma, seni duyuyorum.
+Topu bana at.
+Lütfen tablolara dokunmayın.
+Bunu İngilizceye çevirebilir misin?
+Nerede olduğunu merak ediyorum.
+Sana iyi şanslar dilerim.`,
+si:`Neyse ki herkes hayatta.
+Tek başına yaşıyor.
+Bebek uyuyor.
+Hâlâ uyanık mısın?
+Köpek görme engelli bir adama yardım ediyor.
+Işıklar çok parlak.
+Aradığından eminim.
+Talimatları açıktı.
+Yaygın bir hatadır.
+Kurallar karmaşık.
+Salı senin için uygun mu?
+Doğru cevap o.
+Okumak günlük hayatımın bir parçası.
+Burada yüzmek tehlikeli.
+Göl ne kadar derin?
+Bu kelime ondan farklı.
+Çift kişilik oda istiyorum.
+Yüzün tanıdık geliyor.
+Şehir yemekleriyle ünlü.
+Kediye nazik davran.
+Bu kutu ağır.
+Bu filmi kopyalamak yasa dışı.
+On sekizinde bağımsız oldu.
+Robotlara ilgi duyuyorum.
+Böyle arkadaşların olduğu için şanslısın.
+Metnin ana fikri ne?
+Yer ayırtmak gerekli mi?
+Zamanlaman mükemmel.
+Kişisel bir soru sorabilir miyim?
+Futbol her yerde sevilir.
+Kartla ödemek mümkün mü?
+Bu özel bir konuşma.
+Park halka açık.
+Kütüphanede sessiz olun lütfen.
+Bu bölge gece güvenli mi?
+Keskin bir bıçak kullan.
+Fikirlerimiz benzer.
+Bugün özel bir gün.
+Ayakkabılarım ıslak.
+Nehir burada çok geniş.
+Yanlış otobüse bindim.
+Aslında kahve sevmem.
+Neredeyse gece yarısı.
+Ben çoktan yedim.
+Meyveyi severim, özellikle elmayı.
+Tam olarak ne demek istiyorsun?
+Muhtemelen geç kalacak.
+Öğle yemeğini hızlıca bitirdi.
+Film oldukça iyiydi.
+Onu son zamanlarda gördün mü?
+Hâlâ ailemle yaşıyorum.
+Birlikte çalışalım.`,
+ph:`Sonunda ona çıkma teklif etti.
+Fotoğrafçılığa meraklı.
+Geçen yaz ayrıldılar.
+Seni sonra geri ararım.
+Sakinleş ve bana her şeyi anlat.
+Neşelen, o kadar kötü değil.
+Partiden sonra ortalığı temizledik.
+Eski bir fotoğrafa rastladım.
+Ne zaman geri döneceksin?
+Şekeri azaltmak istiyorum.
+Şık giyinmene gerek yok.
+Üniversiteyi bıraktı.
+Sonunda eve yürümek zorunda kaldık.
+En yakın arkadaşıyla arası bozuldu.
+Bu problemi çözemiyorum.
+Lütfen bu formu doldurun.
+Erkek kardeşlerim anlaşamıyor.
+Hafta sonu biraz uzaklaşmam lazım.
+Eve onda döndüm.
+Gribi atlatmam haftalar sürdü.
+Saat kaçta kalkarsın?
+Kitabımı geri ver.
+Burada neler oluyor?
+Her cuma dışarı çıkarız.
+Notları tekrar gözden geçirelim.
+Eski ayakkabıları artık ona olmuyor.
+Kafede takılırız.
+Bir dakika bekleyin lütfen.
+Herkes oyuna dahil oldu.
+Konuşmayı sürdürdü.
+Önemli bir ayrıntıyı atladın.
+Seni hayal kırıklığına uğratmayacağım.
+Gözlüğümü arıyorum.
+Seni görmeyi dört gözle bekliyorum.
+Dikkat et! Araba geliyor.
+Kelimeye internetten baktım.
+Ne zaman taşınabiliriz?
+Büyükannesi geçen yıl vefat etti.
+Sana yarın geri öderim.
+Hatama dikkat çekti.
+Telefonlarınızı kaldırın lütfen.
+Paltonu giy, hava soğuk.
+Eski öğretmenimle karşılaştım.
+Arabasıyla hava atmayı sever.
+Yalnızca beş kişi geldi.
+Bir dil kursuna kaydoldum.
+Bu sorunu halletmemiz lazım.
+Biraz daha yüksek sesle konuşur musunuz?
+Herkes ayağa kalkıp alkışladı.
+İkiye kadar oturdum.
+İyice düşünmem için bana bir gün ver.
+Daveti geri çevirdi.
+Müziğin sesini aç, bu şarkıya bayılırım.
+Koşmadan önce mutlaka ısın.
+Uzun yolculuk beni yordu.`,
+ba:`Yorgundum. Ancak işi bitirdim.
+Yağmur yüzünden evde kaldık.
+Çalışmadı. Sonuç olarak kaldı.
+Otel ucuz. Ayrıca temiz.
+Daha çok meyve ye, örneğin elma.
+Kola yerine su iç.
+Ders çalışmak için erken kalktım.
+Anlayabileyim diye yavaş konuş.
+Varır varmaz beni ara.
+Geç olmasına rağmen dışarı çıktık.
+İngilizcenin yanı sıra Almanca konuşuyor.
+Ali dışında herkes geldi.
+En az yedi saat uyu.
+İlk başta şehri sevmedim.
+Sonunda oteli bulduk.
+Şu anda meşgulüm.
+Bu arada kardeşin nasıl?
+Çantanı yanlışlıkla aldım.
+Bunu bilerek yapmadı.
+Biletlerini önceden al.
+Genel olarak buradaki insanlar kibardır.
+Bence en iyisi bu.
+Küçük. Diğer yandan ucuz.
+İyi. Hatta en iyisi.
+Her şeyden önce geldiğiniz için teşekkürler.
+Birdenbire ışıklar söndü.
+Bundan sonra her gün çalışacağım.
+Şimdiye kadar elli sayfa okudum.
+Belki yağar diye şemsiye al.
+İstediğin kadar kalabilirsin.
+İki cevap da doğru değil.
+İki otobüsten birine binebilirsin.
+Annem de babam da çalışıyor.
+Dükkân pazar hariç her gün açık.
+Güne çaysız başlayamam.
+Ders sırasında telefonunu kullanma.
+Erken kalkmaya alışkınım.
+Eskiden gitar çalardım.
+Evde kalmayı tercih ederim.
+Doktora görünsen iyi olur.
+Gelebilecek misin?
+Film başlamak üzere.
+Matematikte iyidir.
+Örümceklerden korkar.
+Basketbola düşkünüm.
+Otobüs öğrencilerle dolu.
+Lütfen tahtaya dikkat edin.
+On dakika mola verelim.
+Köpekle kim ilgileniyor?
+Konser parkta gerçekleşiyor.
+Karar verme zamanı.
+Zamanında gelmek için çaba göstermelisin.
+Bana bir iyilik yapar mısın?
+Merak etme, elinden geleni yap yeter.
+Fotoğraflarına göz atabilir miyim?
+Sır tutabilir misin?
+Okuldan sonra haberleşmeye devam edelim.
+Gezi konusunda fikrimi değiştirdim.
+Okula yürüyor musun? Duruma göre değişir.`,
 b2:`İyi bir planla hedeflerine ulaşabilirsin.|Bu sefer daha iyi sonuçlar elde ettik.
 Uykusuzluk hafızanı etkiler.|Yağmur yarışı etkilemedi.
 Yağmur yağmasına rağmen dışarı çıktık.|Kısa olmasına rağmen geziden keyif aldım.

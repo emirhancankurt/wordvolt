@@ -15,7 +15,7 @@ const GUIDE={
 [
 "Yeni kelimeler",
 [
-"Kartta kelimeyi, Türkçesini ve iki örnek cümleyi görürsün. Hoparlöre basınca okunur.",
+"Kartta kelimeyi, Türkçesini ve örnek cümleleri görürsün. Hoparlöre basınca okunur.",
 "Yeniyse <b>Öğrendim, devam</b>'a, biliyorsan <b>Bunu zaten biliyordum</b>'a bas. Bildiğin kelime bir daha sorulmaz."
 ]
 ],
@@ -30,7 +30,7 @@ const GUIDE={
 [
 "Üniteler",
 [
-"Kelimeler ders kitabının ünitelerine göre ayrılmıştır. Üniteye gir, <b>Yeni öğren</b>, <b>Test çöz</b> ya da o üniteyle oyun oyna.",
+"Kelimeler ders kitabının ünitelerine göre ayrılmıştır. Üniteye gir, <b>Yeni öğren</b>, <b>Test çöz</b> ya da o üniteyle oyun oyna.","Altındaki <b>B1 kelime paketleri</b> konulara ayrılmıştır: ev, sağlık, seyahat, deyimsel fiiller, bağlaçlar ve daha fazlası.",
 "<b>Günlük kelimelerim bu üniteden gelsin</b>'e basarsan günlük kelimelerin oradan başlar."
 ]
 ],
@@ -99,7 +99,7 @@ const GUIDE={
 [
 "New words",
 [
-"Each card shows the word, its Turkish meaning and two examples. Tap the speaker to hear it.",
+"Each card shows the word, its Turkish meaning and example sentences. Tap the speaker to hear it.",
 "If it is new, tap <b>Got it, next</b>. If not, tap <b>I already knew this</b> and it won't be asked again."
 ]
 ],
@@ -114,7 +114,7 @@ const GUIDE={
 [
 "Units",
 [
-"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.",
+"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.","Below them, the <b>B1 word packs</b> are grouped by topic: home, health, travel, phrasal verbs, linking words and more.",
 "Tap <b>Use this unit for my daily words</b> to start your daily words there."
 ]
 ],

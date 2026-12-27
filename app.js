@@ -3,6 +3,8 @@ const $=i=>document.getElementById(i), esc=s=>String(s??"").replace(/[&<>"']/g,c
 const hi=s=>esc(s).replace(/\*(.+?)\*/g,"<mark>$1</mark>"), plain=s=>String(s||"").replace(/\*/g,""), gap=s=>esc(s).replace(/\*(.+?)\*/g,"_____");
 const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const key=w=>w.trim().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,80);
+// anlamı ortak olan kelimeler yanlış şık olarak kullanılmaz
+const same=(a,b)=>{const p=t=>t.split(/[,;]/).map(x=>x.replace(/\(.*?\)/g,"").trim()).filter(Boolean),q=p(b);return p(a).some(x=>q.includes(x))};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const STEP=[0,1,3,7,16,35], BANK=new Map(), DECK={}, ALL=[], WEB=window.KD_WEB, tts=WEB.tts;
 for(const d of DECKS){DECK[d.id]=d;for(const w of d.words){w.id=key(w.w);BANK.set(w.id,w);ALL.push(w)}}
@@ -34,7 +36,7 @@ const pct=l=>Math.round(l.filter(w=>status(w.id)=="yes").length/l.length*100);
 
 /* ---- dil ---- */
 const L=(t,e)=>opt.lang=="tr"?t:e, LI="https://www.linkedin.com/in/emirhan-cankurt-73559a333", URL0="https://emirhancankurt.github.io/wordvolt/";
-const UN={u1:["Unit 1","People, personality, work"],u2:["Unit 2","Feelings and stories"],u3:["Unit 3","Information, decisions, the city"],u4:["Unit 4","Success, technology, sport"],u5:["Unit 5","News, environment, special days"],u6:["Unit 6","Art and creativity"],u7:["Unit 7","Travel and nature"],u8:["Unit 8","Skills and technical problems"],sup:["Supplementary","Words from the extra materials"],b2:["Moving to B2","Beyond the book, one level up"]};
+const UN={u1:["Unit 1","People, personality, work"],u2:["Unit 2","Feelings and stories"],u3:["Unit 3","Information, decisions, the city"],u4:["Unit 4","Success, technology, sport"],u5:["Unit 5","News, environment, special days"],u6:["Unit 6","Art and creativity"],u7:["Unit 7","Travel and nature"],u8:["Unit 8","Skills and technical problems"],sup:["Supplementary","Words from the extra materials"],b2:["Moving to B2","Beyond the book, one level up"],ev:["Home and daily life","B1 pack, 40 words"],ye:["Food and shopping","B1 pack, 40 words"],sa:["Health and the body","B1 pack, 39 words"],ok:["School and work","B1 pack, 38 words"],in:["People and feelings","B1 pack, 39 words"],se:["City and travel","B1 pack, 40 words"],do:["Nature, science and society","B1 pack, 40 words"],fi:["Essential verbs","B1 pack, 51 words"],si:["Essential adjectives and adverbs","B1 pack, 52 words"],ph:["Phrasal verbs","B1 pack, 55 words"],ba:["Linking words and phrases","B1 pack, 59 words"]};
 const uname=d=>L(d.name,UN[d.id]?.[0]||d.name), utopic=d=>L(d.topic,UN[d.id]?.[1]||d.topic);
 const setLang=()=>{document.documentElement.lang=L("tr","en")};setLang();
 const langBtn=()=>`<button class="lang" data-a="lang" aria-label="${L("Switch to English","Türkçeye geç")}"><span class="${L("","on")}">EN</span><span class="${L("on","")}">TR</span></button>`;
@@ -49,7 +51,7 @@ const stn=s=>({yes:L("Biliyorsun","You know it"),mid:L("Pekişiyor","Almost ther
 const rowW=w=>`<button class="w" data-a="word" data-id="${w.id}"><span class="g"><b lang="en">${esc(w.w)}</b><span class="mut" lang="tr">${busy.has(w.id)?L("Anlamı aranıyor…","Looking it up…"):esc(w.tr)||L("Anlamı yok, dokunup yaz","No meaning yet, tap to add")}</span></span><i class="dot ${status(w.id)}" role="img" aria-label="${stn(status(w.id))}"></i></button>`;
 const list=l=>`<div class="list">${l.map(rowW).join("")}</div>`;
 const exs=(w,n=6)=>w.ex?.length?`<div class="ex">${w.ex.slice(0,n).map((e,i)=>{const t=EXTR.get(e)||w.ext?.[i];return `<button data-a="say" data-t="${esc(plain(e))}"><p lang="en">${hi(e)}</p>${t?`<p lang="tr">${esc(t)}</p>`:""}</button>`}).join("")}</div>`:"";
-const short=d=>({sup:"+",b2:"B2"}[d.id]||d.id.slice(1));
+const pack=d=>!/^(u\d|sup|b2)/.test(d.id), short=d=>pack(d)?"B1":({sup:"+",b2:"B2"}[d.id]||d.id.slice(1));
 const row1=(a,id,num,t,s,x="")=>`<button class="item" data-a="${a}" ${id?`data-id="${id}"`:""}>${num}<span class="g"><b>${t}</b><span class="mut sm">${s}</span>${x}</span>${svg("go")}</button>`;
 const SU=window.KD_SU,SES={dere:["Dere","Stream"],yagmur:["Yağmur","Rain"],dalga:["Deniz","Sea"],meditasyon:["Meditasyon","Meditation"]},PAGES=["ayarlar","kilavuz","ekle"];if(!SES[opt.su])opt.su="dere";
 const head=t=>`<div class="row sp"><h1>${t}</h1><span class="row" style="gap:8px">${langBtn()}<button class="ico" data-a="page" data-id="ayarlar" aria-label="${L("Ayarlar","Settings")}">${svg("gear")}</button></span></div>`;
@@ -135,7 +137,7 @@ unite(id){const d=DECK[id],u=unseen(id).length,k=d.words.filter(w=>status(w.id)=
   ${list(d.words.map(w=>get(w.id)))}<div class="key">${["","no","mid","yes"].map(s=>`<span><i class="dot ${s}"></i>${stn(s)}</span>`).join("")}</div>`}
 };
 function res(){const f=find.trim().toLocaleLowerCase("tr"),f2=find.trim().toLowerCase();
-  if(!f)return row1("page","ekle",`<span class="num w0">${svg("plus")}</span>`,L("Kelime ekle","Add your own words"),L("Listende olmayan kelimeler için","For words that are not on the list"))+DECKS.map(d=>{const p=pct(d.words);return row1("unit",d.id,`<span class="num ${p==100?"full":""}">${short(d)}</span>`,uname(d),utopic(d),p?bar(p):"")}).join("");
+  if(!f)return row1("page","ekle",`<span class="num w0">${svg("plus")}</span>`,L("Kelime ekle","Add your own words"),L("Listende olmayan kelimeler için","For words that are not on the list"))+DECKS.map(d=>{const p=pct(d.words);return ({u1:`<h2>${L("Ders kitabı","Coursebook")}</h2>`,ev:`<h2>${L("B1 kelime paketleri","B1 word packs")}</h2>`,b2:`<h2>${L("Bir üst seviye","Next level")}</h2>`}[d.id]||"")+row1("unit",d.id,`<span class="num ${p==100?"full":""}">${short(d)}</span>`,uname(d),utopic(d),p?bar(p):"")}).join("");
   const ids=new Set([...Object.keys(words),...BANK.keys()]),l=[...ids].map(get).filter(w=>w.w.toLowerCase().includes(f2)||w.tr.toLocaleLowerCase("tr").includes(f)).slice(0,60);
   return l.length?list(l):`<p class="mut">${L(`“${esc(find)}” listende yok.`,`“${esc(find)}” is not on your list.`)}</p><button class="btn" data-a="addfind">${L("Kelimelerime ekle","Add to my words")}</button>`}
 
@@ -173,7 +175,7 @@ function start(news,old,mode){const L=news.map(w=>({...ques(get(w.id),0),k:"lear
 const strip=s=>plain(s).toLowerCase();
 function prep(){const q=ses,it=q.st[q.i];q.done=null;if(!it)return;if(it.k=="learn"){if(opt.auto)say(it.w);return}if(it.k=="type")return;
   const f=it.k=="mean"?"tr":"w",seen=new Set([it.w.toLowerCase(),it.tr]),o=[];
-  for(const x of shuffle(ALL.filter(x=>x.src!=it.src||it.k!="gap")).sort((a,b)=>(b.pos==it.pos)-(a.pos==it.pos))){if(o.length==3)break;if(seen.has(x.w)||seen.has(x.tr))continue;seen.add(x.tr);o.push(x[f])}
+  for(const x of shuffle(ALL.filter(x=>x.src!=it.src||it.k!="gap")).sort((a,b)=>(b.pos==it.pos)-(a.pos==it.pos))){if(o.length==3)break;if(seen.has(x.w)||seen.has(x.tr)||same(x.tr,it.tr))continue;seen.add(x.tr);o.push(x[f])}
   it.opts=shuffle([it[f],...o]);it.a=it[f];const g=it.ex.map((e,i)=>[e,EXTR.get(e)||it.ext[i]||""]).filter(e=>/\*.+?\*/.test(e[0]));it.s=g.length?g[Math.floor(Math.random()*g.length)]:["",""];if(it.k=="listen")say(it.w)}
 const norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/^to /,"").replace(/[.!?]/g,"").replace(/\s+/g," ").trim();
 function near(a,b){if(Math.abs(a.length-b.length)>1||b.length<4)return false;let i=0;while(i<a.length&&a[i]==b[i])i++;return a.slice(i+1)==b.slice(i+1)||a.slice(i)==b.slice(i+1)||a.slice(i+1)==b.slice(i)||(a[i]==b[i+1]&&a[i+1]==b[i]&&a.slice(i+2)==b.slice(i+2))}
@@ -219,7 +221,7 @@ if(Object.keys(words).length)opt.seen=1;
 let hi0=0;
 function hos(){const el=$("hos");el.hidden=!!opt.seen||!$("inst").hidden;lockY();if(el.hidden)return;
   const F=[()=>`<img src="icon-512.png" alt="" width="104" height="104"><h1>${L("Hoş geldin","Welcome")}</h1><p class="mut">${L("Uygulama hangi dilde olsun? İstediğin zaman değiştirebilirsin.","Which language should the app use? You can change it any time.")}</p>${pick("lang",[["en","English"],["tr","Türkçe"]])}`,
-   ()=>`<h1>${L("Nereden başlayalım?","Where do we start?")}</h1><p class="mut">${L("Derste olduğun üniteyi seç.","Choose the unit you are studying now.")}</p><div class="ug">${DECKS.map(d=>`<button data-a="opt" data-k="unit" data-v='"${d.id}"' aria-pressed="${opt.unit==d.id}"><b>${short(d)}</b><span>${utopic(d)}</span></button>`).join("")}</div>`,
+   ()=>`<h1>${L("Nereden başlayalım?","Where do we start?")}</h1><p class="mut">${L("Derste olduğun üniteyi seç.","Choose the unit you are studying now.")}</p><div class="ug">${DECKS.filter(d=>!pack(d)).map(d=>`<button data-a="opt" data-k="unit" data-v='"${d.id}"' aria-pressed="${opt.unit==d.id}"><b>${short(d)}</b><span>${utopic(d)}</span></button>`).join("")}</div>`,
    ()=>`<h1>${L("Günde kaç yeni kelime?","How many new words a day?")}</h1><p class="mut">${L("5 kelime iyi bir başlangıç, birkaç dakika sürer.","5 is a good start and takes a few minutes.")}</p>${pick("nw",[[5,"5"],[10,"10"],[15,"15"]])}`];
   el.innerHTML=`<div class="mid0"><div class="face hs">${F[hi0]()}</div></div><div class="foot"><div><button class="btn" data-a="hos">${hi0<2?L("Devam","Next"):L("Başlayalım","Let's go")}</button>${hi0?`<button class="lnk" data-a="hosb">${L("Geri","Back")}</button>`:""}</div></div>`}
 
@@ -284,7 +286,7 @@ $("bfile").addEventListener("change",e=>{const f=e.target.files[0];if(f)restore(
 
 /* ---- oyunlar için ---- */
 const needs=i=>!words[i]||words[i].known;
-window.KD={L,esc,plain,svg,BOLT,bar,hear,say,shuffle,get,mine,ALL,DECK,uname,opt,saveOpt,bump,toast,to,R,share,needs,EXTR:e=>EXTR.get(e),review(l){const a=l.filter(i=>get(i)&&needs(i));for(const i of a)words[i]={...fresh(get(i)),ex:words[i]?.ex||[...get(i).ex],bad:1};bump(d=>d.added+=a.length)}};
+window.KD={same,L,esc,plain,svg,BOLT,bar,hear,say,shuffle,get,mine,ALL,DECK,uname,opt,saveOpt,bump,toast,to,R,share,needs,EXTR:e=>EXTR.get(e),review(l){const a=l.filter(i=>get(i)&&needs(i));for(const i of a)words[i]={...fresh(get(i)),ex:words[i]?.ex||[...get(i).ex],bad:1};bump(d=>d.added+=a.length)}};
 
 /* ---- açılış ---- */
 // güncelleme yalnızca kullanıcı bir şeyin ortasında değilken uygulanır

@@ -642,6 +642,510 @@ according to|p|-e göre|*According to* the news, it will snow.|*According to* my
 such as|p|örneğin, gibi|I like fruit *such as* apples and pears.|Big cities *such as* Istanbul are expensive.
 miss|v|özlemek, kaçırmak|I *miss* my family.|We *missed* the last bus.
 fresh air|n|temiz hava|I need some *fresh air*.|Walking in the *fresh air* helps me relax.`],
+["ev","Ev ve günlük hayat","B1 paketi, 40 kelime",`
+wake up|v|uyanmak|I *wake up* at seven every day.
+get dressed|p|giyinmek|He *got dressed* in five minutes.
+do the laundry|p|çamaşır yıkamak|I *do the laundry* on Sundays.
+do the dishes|p|bulaşık yıkamak|Whose turn is it to *do the dishes*?
+make the bed|p|yatağı toplamak|I *make the bed* before I go out.
+take out|v|dışarı çıkarmak|Can you *take out* the rubbish?
+flat|n|apartman dairesi|Our *flat* is on the third floor.
+landlord|n|ev sahibi|The *landlord* wants the rent on the first of the month.
+flatmate|n|ev arkadaşı|My *flatmate* cooks very well.
+bill|n|fatura, hesap|The electricity *bill* was very high.
+ceiling|n|tavan|There is a light on the *ceiling*.
+floor|n|zemin, kat|She left her bag on the *floor*.
+stairs|n|merdiven|Take the *stairs*, the lift is broken.
+curtain|n|perde|Please close the *curtains*.
+cupboard|n|dolap|The plates are in the *cupboard*.
+drawer|n|çekmece|My keys were in the *drawer*.
+shelf|n|raf|Put the books back on the *shelf*.
+pillow|n|yastık|I can't sleep without a soft *pillow*.
+blanket|n|battaniye|It's cold, take another *blanket*.
+mirror|n|ayna|She looked at herself in the *mirror*.
+soap|n|sabun|Wash your hands with *soap*.
+towel|n|havlu|There is a clean *towel* in the bathroom.
+bin|n|çöp kutusu|Throw it in the *bin*.
+washing machine|n|çamaşır makinesi|The *washing machine* is making a strange noise.
+oven|n|fırın|The cake is still in the *oven*.
+key|n|anahtar|I lost my *key* again.
+lock|v|kilitlemek|Don't forget to *lock* the door.
+sweep|v|süpürmek|He *swept* the kitchen floor.
+iron|v|ütülemek|I need to *iron* this shirt.
+lie down|v|uzanmak|I'm tired, I'll *lie down* for a bit.
+fall asleep|p|uykuya dalmak|I *fell asleep* on the sofa.
+oversleep|v|uyuyakalmak, geç kalkmak|I *overslept* and missed the bus.
+get ready|p|hazırlanmak|We need an hour to *get ready*.
+stay in|v|evde kalmak|Let's *stay in* and watch a film.
+free time|n|boş zaman|What do you do in your *free time*?
+pet|n|evcil hayvan|We can't keep a *pet* in this flat.
+cosy|a|rahat, sıcacık|Her room is small but *cosy*.
+dirty|a|kirli|Your shoes are *dirty*.
+upstairs|a|üst katta, yukarıya|The bedrooms are *upstairs*.
+downstairs|a|alt katta, aşağıya|He ran *downstairs* to open the door.`],
+["ye","Yemek ve alışveriş","B1 paketi, 40 kelime",`
+meal|n|öğün, yemek|We have our main *meal* in the evening.
+dish|n|yemek çeşidi, tabak|What is your favourite Turkish *dish*?
+starter|n|başlangıç yemeği|I'll have soup as a *starter*.
+main course|n|ana yemek|The *main course* was fish with rice.
+dessert|n|tatlı|Do you want some *dessert*?
+snack|n|atıştırmalık|Nuts are a healthy *snack*.
+slice|n|dilim|Can I have a *slice* of pizza?
+bowl|n|kâse|I eat a *bowl* of soup every day.
+fork|n|çatal|I need a clean *fork*.
+knife|n|bıçak|Be careful, that *knife* is sharp.
+spoon|n|kaşık|Add one *spoon* of sugar.
+boil|v|kaynatmak, haşlamak|*Boil* the eggs for ten minutes.
+fry|v|kızartmak|She *fried* the potatoes in oil.
+bake|v|fırında pişirmek|My mum *bakes* bread at home.
+mix|v|karıştırmak|*Mix* the flour and the milk.
+chop|v|doğramak|*Chop* the onions into small pieces.
+raw|a|çiğ|Don't eat *raw* chicken.
+spicy|a|acı, baharatlı|This soup is too *spicy* for me.
+salty|a|tuzlu|The cheese is very *salty*.
+sour|a|ekşi|Lemons taste *sour*.
+frozen|a|donmuş|We bought some *frozen* vegetables.
+thirsty|a|susamış|I'm really *thirsty* after the match.
+taste|v|tadı olmak, tatmak|This cake *tastes* great.
+order|v|sipariş etmek|Are you ready to *order*?
+eat out|v|dışarıda yemek|We *eat out* once a week.
+takeaway|n|paket yemek|Let's get a *takeaway* tonight.
+tap water|n|musluk suyu|Is the *tap water* safe to drink?
+shopping list|n|alışveriş listesi|Milk is on the *shopping list*.
+receipt|n|fiş|Keep the *receipt* in case you return it.
+refund|n|para iadesi|They gave me a full *refund*.
+discount|n|indirim|Students get a ten per cent *discount*.
+on sale|p|indirimde|These shoes are *on sale* this week.
+try on|v|(giysi) denemek|Can I *try on* this jacket?
+size|n|beden, boyut|Do you have this in a bigger *size*?
+fit|v|(beden) uymak|These jeans don't *fit* me.
+suit|v|yakışmak|That colour *suits* you.
+cash|n|nakit|I don't have any *cash* on me.
+change|n|para üstü, bozuk para|Here is your *change*.
+shop assistant|n|tezgâhtar|The *shop assistant* was very friendly.
+brand|n|marka|This *brand* is popular with young people.`],
+["sa","Sağlık ve vücut","B1 paketi, 39 kelime",`
+health|n|sağlık|Smoking is bad for your *health*.
+healthy|a|sağlıklı|She eats *healthy* food.
+illness|n|hastalık|He missed school because of *illness*.
+disease|n|(ciddi) hastalık|Doctors found a cure for the *disease*.
+pain|n|ağrı, acı|I have a *pain* in my back.
+hurt|v|ağrımak, incitmek|My feet *hurt* after the walk.
+cold|n|nezle|I caught a *cold* last week.
+cough|n|öksürük|You should do something about that *cough*.
+fever|n|ateş (hastalık)|The baby has a high *fever*.
+sore throat|n|boğaz ağrısı|I can't sing with a *sore throat*.
+stomach ache|n|karın ağrısı|He ate too fast and got a *stomach ache*.
+toothache|n|diş ağrısı|My *toothache* kept me awake.
+dentist|n|diş hekimi|I go to the *dentist* twice a year.
+nurse|n|hemşire|The *nurse* checked my temperature.
+prescription|n|reçete|The doctor wrote me a *prescription*.
+pill|n|hap|Take one *pill* after breakfast.
+treatment|n|tedavi|The *treatment* lasted three months.
+cure|n|çare, tedavi|There is no *cure* for a cold.
+injury|n|sakatlık, yaralanma|A knee *injury* ended his career.
+injured|a|yaralı, sakat|Two players are *injured*.
+ambulance|n|ambulans|Someone called an *ambulance*.
+emergency|n|acil durum|Use this door in an *emergency*.
+blood|n|kan|They took some *blood* for a test.
+heart|n|kalp|My *heart* was beating fast.
+bone|n|kemik|He broke a *bone* in his hand.
+skin|n|cilt, deri|Use sun cream to protect your *skin*.
+shoulder|n|omuz|She put her hand on my *shoulder*.
+elbow|n|dirsek|Take your *elbows* off the table.
+knee|n|diz|I fell and hurt my *knee*.
+neck|n|boyun|My *neck* is stiff today.
+breathe|v|nefes almak|*Breathe* slowly and relax.
+rest|v|dinlenmek|You should *rest* for a few days.
+recover|v|iyileşmek|She *recovered* quickly after the operation.
+get better|p|iyileşmek, düzelmek|I hope you *get better* soon.
+keep fit|p|formda kalmak|I swim to *keep fit*.
+diet|n|beslenme düzeni|A good *diet* includes vegetables.
+stress|n|stres|Exams cause a lot of *stress*.
+relax|v|rahatlamak|Music helps me *relax*.
+allergic|a|alerjisi olan|I'm *allergic* to nuts.`],
+["ok","Okul ve iş","B1 paketi, 38 kelime",`
+lecture|n|(üniversitede) ders|The *lecture* starts at nine.
+lecturer|n|öğretim görevlisi|The *lecturer* speaks very clearly.
+assignment|n|ödev, görev|The *assignment* is due on Friday.
+deadline|n|son teslim tarihi|I almost missed the *deadline*.
+hand in|v|teslim etmek|Please *hand in* your homework.
+term|n|dönem|We have two exams this *term*.
+library|n|kütüphane|The *library* is open until midnight.
+dictionary|n|sözlük|Look up the word in a *dictionary*.
+fail|v|kalmak, başarısız olmak|He *failed* the maths exam.
+take an exam|p|sınava girmek|We *take an exam* every month.
+mark|n|not (sınav)|She got a high *mark* in English.
+absent|a|devamsız, yok|Two students are *absent* today.
+attend|v|katılmak, devam etmek|You must *attend* all the classes.
+knowledge|n|bilgi|His *knowledge* of history is amazing.
+learn by heart|p|ezberlemek|We *learned* the poem *by heart*.
+ability|n|yetenek, beceri|She has the *ability* to explain things simply.
+scholarship|n|burs|He won a *scholarship* to study abroad.
+fee|n|ücret, harç|The course *fee* is quite low.
+certificate|n|sertifika|You get a *certificate* at the end.
+job offer|n|iş teklifi|She got a *job offer* from a big company.
+boss|n|patron, müdür|My *boss* lets me work from home.
+office|n|ofis|The *office* is near the station.
+meeting|n|toplantı|The *meeting* lasted two hours.
+manager|n|yönetici, müdür|I'd like to speak to the *manager*.
+staff|n|personel, çalışanlar|The hotel *staff* were very kind.
+experienced|a|deneyimli|We need an *experienced* driver.
+retire|v|emekli olmak|My grandfather *retired* last year.
+quit|v|bırakmak, istifa etmek|She *quit* her job to travel.
+unemployed|a|işsiz|He was *unemployed* for six months.
+overtime|n|fazla mesai|I did some *overtime* this week.
+day off|n|izin günü|Monday is my *day off*.
+task|n|görev, iş|This *task* takes about an hour.
+report|n|rapor|I have to finish the *report* today.
+goal|n|hedef|My *goal* is to speak fluently.
+save money|p|para biriktirmek|I'm trying to *save money* for a laptop.
+spend|v|harcamak|I *spent* too much last month.
+lend|v|ödünç vermek|Can you *lend* me your pen?
+owe|v|borcu olmak|I *owe* you ten euros.`],
+["in","İnsanlar ve duygular","B1 paketi, 39 kelime",`
+relationship|n|ilişki|They have a close *relationship*.
+friendship|n|arkadaşlık|Their *friendship* began at school.
+couple|n|çift|The young *couple* live next door.
+husband|n|koca, eş|Her *husband* is a teacher.
+wife|n|karı, eş|His *wife* works at a bank.
+nephew|n|erkek yeğen|My *nephew* is two years old.
+niece|n|kız yeğen|I bought a book for my *niece*.
+only child|n|tek çocuk|I'm an *only child*, so I have no brothers.
+teenager|n|ergen, genç|*Teenagers* need a lot of sleep.
+adult|n|yetişkin|Tickets for *adults* cost more.
+get married|p|evlenmek|They *got married* in June.
+get divorced|p|boşanmak|Her parents *got divorced* years ago.
+make friends|p|arkadaş edinmek|It's easy to *make friends* here.
+honest|a|dürüst|Be *honest* with me.
+shy|a|utangaç|He is too *shy* to ask.
+friendly|a|cana yakın|The people here are very *friendly*.
+selfish|a|bencil|Don't be *selfish*, share it.
+lazy|a|tembel|I feel *lazy* on Sundays.
+hard-working|a|çalışkan|She is the most *hard-working* student.
+brave|a|cesur|It was *brave* of you to speak.
+confident|a|kendine güvenen|He looks *confident* on stage.
+cheerful|a|neşeli|She is always *cheerful* in the morning.
+lonely|a|yalnız (hisseden)|I felt *lonely* in the new city.
+worried|a|endişeli|I'm *worried* about the exam.
+excited|a|heyecanlı|The kids are *excited* about the trip.
+surprised|a|şaşırmış|I was *surprised* to see him.
+confused|a|kafası karışmış|I'm *confused* by these rules.
+grateful|a|minnettar|I'm *grateful* for your help.
+angry|a|kızgın|Why are you *angry* with me?
+fear|n|korku|She has a *fear* of flying.
+trust|v|güvenmek|You can *trust* her with a secret.
+hug|v|sarılmak|He *hugged* his mother at the airport.
+smile|v|gülümsemek|She *smiled* when she saw me.
+cry|v|ağlamak|The film made me *cry*.
+laugh at|v|gülmek, alay etmek|Don't *laugh at* other people's mistakes.
+forgive|v|affetmek|Please *forgive* me.
+argue|v|tartışmak|They *argue* about money.
+introduce|v|tanıştırmak|Let me *introduce* you to my sister.
+have in common|p|ortak yönü olmak|We *have* a lot *in common*.`],
+["se","Şehir ve seyahat","B1 paketi, 40 kelime",`
+crossroads|n|kavşak|Turn left at the *crossroads*.
+pavement|n|kaldırım|Don't ride your bike on the *pavement*.
+traffic lights|n|trafik ışıkları|Stop at the *traffic lights*.
+bridge|n|köprü|The *bridge* is closed for repairs.
+corner|n|köşe|There is a café on the *corner*.
+car park|n|otopark|The *car park* is full.
+bus stop|n|otobüs durağı|I'll meet you at the *bus stop*.
+platform|n|peron|The train leaves from *platform* four.
+ticket office|n|bilet gişesi|The *ticket office* opens at eight.
+return ticket|n|gidiş dönüş bileti|A *return ticket* is cheaper.
+fare|n|yol ücreti|The bus *fare* went up again.
+get on|v|(otobüse, trene) binmek|We *got on* the wrong train.
+get off|v|(otobüsten, trenden) inmek|*Get off* at the next stop.
+departure|n|kalkış, gidiş|Check the *departure* time.
+arrival|n|varış|Our *arrival* was two hours late.
+arrive|v|varmak|We *arrived* at the hotel at night.
+delay|n|gecikme|There is a *delay* because of snow.
+boarding pass|n|biniş kartı|Show your *boarding pass*, please.
+passport|n|pasaport|My *passport* expires in May.
+customs|n|gümrük|We waited an hour at *customs*.
+suitcase|n|bavul|My *suitcase* is too heavy.
+pack|v|bavul hazırlamak|Have you *packed* your bag yet?
+take off|v|(uçak) kalkmak, (giysi) çıkarmak|The plane *took off* on time.
+land|v|(uçak) inmek|We *landed* in Rome at noon.
+book|v|yer ayırtmak|I *booked* a room for two nights.
+reservation|n|rezervasyon|I have a *reservation* for tonight.
+single room|n|tek kişilik oda|A *single room* is enough for me.
+check out|v|(otelden) çıkış yapmak|We must *check out* before eleven.
+guide|n|rehber|The *guide* knew every street.
+map|n|harita|Can you show me on the *map*?
+foreign|a|yabancı|She speaks two *foreign* languages.
+foreigner|n|yabancı (kişi)|Many *foreigners* live in this city.
+border|n|sınır|They crossed the *border* by bus.
+capital|n|başkent|Ankara is the *capital* of Türkiye.
+village|n|köy|My grandparents live in a *village*.
+crowded|a|kalabalık|The metro is *crowded* in the morning.
+lively|a|canlı, hareketli|It's a *lively* street with many cafés.
+far from|p|-den uzak|The school is not *far from* here.
+give someone a lift|p|birini arabayla bırakmak|She offered to *give* me *a lift*.
+set off|v|yola çıkmak|We *set off* early in the morning.`],
+["do","Doğa, bilim ve toplum","B1 paketi, 40 kelime",`
+forest|n|orman|There are bears in this *forest*.
+island|n|ada|They spent a week on a small *island*.
+ocean|n|okyanus|The *ocean* is full of life.
+sunrise|n|gün doğumu|We woke up early to see the *sunrise*.
+sunset|n|gün batımı|The *sunset* was orange and pink.
+weather forecast|n|hava durumu tahmini|The *weather forecast* says it will rain.
+thunder|n|gök gürültüsü|The dog is afraid of *thunder*.
+flood|n|sel|The *flood* destroyed the road.
+drought|n|kuraklık|The *drought* killed the plants.
+species|n|tür (canlı)|This *species* lives only in Africa.
+endangered|a|nesli tükenmekte olan|Tigers are *endangered* animals.
+global warming|n|küresel ısınma|*Global warming* is melting the ice.
+energy|n|enerji|Solar *energy* is clean.
+fuel|n|yakıt|This car uses less *fuel*.
+reuse|v|yeniden kullanmak|You can *reuse* these bottles.
+pollute|v|kirletmek|Factories *pollute* the river.
+science|n|bilim|*Science* explains how things work.
+laboratory|n|laboratuvar|They tested it in a *laboratory*.
+space|n|uzay, yer|She wants to travel to *space*.
+speed|n|hız|The train travels at high *speed*.
+weight|n|ağırlık|What is the *weight* of the part?
+height|n|yükseklik, boy|Measure the *height* of the wall.
+measure|v|ölçmek|We *measured* the room twice.
+steel|n|çelik|The frame is made of *steel*.
+glass|n|cam, bardak|Be careful, there is broken *glass*.
+gas|n|gaz|The kitchen smells of *gas*.
+government|n|hükümet|The *government* changed the law.
+law|n|yasa, hukuk|It is against the *law* to park here.
+vote|v|oy vermek|You can *vote* when you are eighteen.
+election|n|seçim|The *election* is next month.
+society|n|toplum|Technology has changed our *society*.
+peace|n|barış, huzur|Everyone wants to live in *peace*.
+war|n|savaş|The *war* ended in 1945.
+poverty|n|yoksulluk|The project fights *poverty*.
+homeless|a|evsiz|They cook for *homeless* people.
+steal|v|çalmak|Someone *stole* my bike.
+arrest|v|tutuklamak|The police *arrested* two men.
+prison|n|hapishane|He spent five years in *prison*.
+increase|v|artmak, artırmak|Prices *increased* again this year.
+equal|a|eşit|All people are *equal*.`],
+["fi","Çok kullanılan fiiller","B1 paketi, 51 kelime",`
+accept|v|kabul etmek|She *accepted* the job offer.
+add|v|eklemek|*Add* your name to the list.
+agree|v|aynı fikirde olmak|I *agree* with you.
+ask for|v|istemek|He *asked for* a glass of water.
+believe|v|inanmak|I can't *believe* it!
+break|v|kırmak, bozmak|I *broke* my phone screen.
+build|v|inşa etmek, yapmak|They are *building* a new school.
+catch|v|yakalamak|Hurry if you want to *catch* the bus.
+cause|v|neden olmak|Ice *caused* the accident.
+check|v|kontrol etmek|*Check* your answers before you finish.
+choose|v|seçmek|*Choose* the correct answer.
+collect|v|toplamak|He *collects* old coins.
+complain|v|şikâyet etmek|They *complained* about the noise.
+complete|v|tamamlamak|*Complete* the sentences below.
+continue|v|devam etmek|The rain *continued* all night.
+copy|v|kopyalamak|Don't *copy* your friend's homework.
+count|v|saymak|*Count* to ten slowly.
+cover|v|kapatmak, örtmek|Snow *covered* the ground.
+decide|v|karar vermek|I *decided* to stay at home.
+describe|v|tarif etmek, betimlemek|Can you *describe* the man?
+destroy|v|yok etmek|The fire *destroyed* the building.
+develop|v|geliştirmek|They *developed* a new app.
+drop|v|düşürmek|I *dropped* my keys in the street.
+enter|v|girmek|Knock before you *enter*.
+explain|v|açıklamak|Could you *explain* this again?
+follow|v|takip etmek|*Follow* the signs to the exit.
+forget|v|unutmak|I always *forget* names.
+hide|v|saklamak, saklanmak|She *hid* the present under the bed.
+hope|v|ummak|I *hope* you like it.
+include|v|içermek|The price *includes* breakfast.
+join|v|katılmak|Do you want to *join* our team?
+lead|v|yönetmek, liderlik etmek|She *leads* a team of ten people.
+lose|v|kaybetmek|We *lost* the match two one.
+offer|v|teklif etmek|He *offered* to help me.
+own|v|sahip olmak|They *own* two restaurants.
+prepare|v|hazırlamak|I'm *preparing* for the exam.
+prove|v|kanıtlamak|Can you *prove* it?
+push|v|itmek|*Push* the door to open it.
+raise|v|kaldırmak, yükseltmek|*Raise* your hand if you know.
+recognise|v|tanımak|I didn't *recognise* you with short hair.
+regret|v|pişman olmak|I *regret* saying that.
+rise|v|yükselmek, doğmak|The sun *rises* in the east.
+search for|v|aramak|She is *searching for* a flat.
+seem|v|gibi görünmek|You *seem* tired today.
+separate|v|ayırmak|*Separate* the glass from the paper.
+shout|v|bağırmak|Don't *shout*, I can hear you.
+throw|v|atmak, fırlatmak|*Throw* the ball to me.
+touch|v|dokunmak|Please don't *touch* the paintings.
+translate|v|çevirmek (dil)|Can you *translate* this into English?
+wonder|v|merak etmek|I *wonder* where he is.
+wish|v|dilemek|I *wish* you good luck.`],
+["si","Çok kullanılan sıfatlar ve zarflar","B1 paketi, 52 kelime",`
+alive|a|hayatta, canlı|Luckily, everyone is *alive*.
+alone|a|tek başına|He lives *alone*.
+asleep|a|uyuyan|The baby is *asleep*.
+awake|a|uyanık|Are you still *awake*?
+blind|a|görme engelli, kör|The dog helps a *blind* man.
+bright|a|parlak|The lights are too *bright*.
+certain|a|emin, kesin|I'm *certain* that he called.
+clear|a|açık, net|Her instructions were *clear*.
+common|a|yaygın|It is a *common* mistake.
+complicated|a|karmaşık|The rules are *complicated*.
+convenient|a|elverişli, uygun|Is Tuesday *convenient* for you?
+correct|a|doğru|That is the *correct* answer.
+daily|a|günlük|Reading is part of my *daily* life.
+dangerous|a|tehlikeli|It's *dangerous* to swim here.
+deep|a|derin|How *deep* is the lake?
+different from|p|-den farklı|This word is *different from* that one.
+double|a|çift, iki kat|I'd like a *double* room.
+familiar|a|tanıdık|Your face looks *familiar*.
+famous|a|ünlü|The city is *famous* for its food.
+gentle|a|nazik, yumuşak|Be *gentle* with the cat.
+heavy|a|ağır|This box is *heavy*.
+illegal|a|yasa dışı|It's *illegal* to copy this film.
+independent|a|bağımsız|She became *independent* at eighteen.
+interested in|p|-e ilgi duyan|I'm *interested in* robots.
+lucky|a|şanslı|You're *lucky* to have such friends.
+main|a|ana, başlıca|What is the *main* idea of the text?
+necessary|a|gerekli|Is it *necessary* to book?
+perfect|a|mükemmel|Your timing is *perfect*.
+personal|a|kişisel|May I ask a *personal* question?
+popular|a|popüler, sevilen|Football is *popular* everywhere.
+possible|a|mümkün|Is it *possible* to pay by card?
+private|a|özel|This is a *private* conversation.
+public|a|halka açık, kamusal|The park is *public*.
+quiet|a|sessiz|Please be *quiet* in the library.
+safe|a|güvenli|Is this area *safe* at night?
+sharp|a|keskin|Use a *sharp* knife.
+similar|a|benzer|Our ideas are *similar*.
+special|a|özel|Today is a *special* day.
+wet|a|ıslak|My shoes are *wet*.
+wide|a|geniş|The river is very *wide* here.
+wrong|a|yanlış|I took the *wrong* bus.
+actually|a|aslında|*Actually*, I don't like coffee.
+almost|a|neredeyse|It's *almost* midnight.
+already|a|zaten, çoktan|I've *already* eaten.
+especially|a|özellikle|I love fruit, *especially* apples.
+exactly|a|tam olarak|What *exactly* do you mean?
+probably|a|muhtemelen|She will *probably* be late.
+quickly|a|hızlıca|He finished his lunch *quickly*.
+quite|a|oldukça|The film was *quite* good.
+recently|a|son zamanlarda|Have you seen her *recently*?
+still|a|hâlâ|I *still* live with my family.
+together|a|birlikte|Let's study *together*.`],
+["ph","Deyimsel fiiller","B1 paketi, 55 kelime",`
+ask out|v|çıkma teklif etmek|He finally *asked* her *out*.
+be into|p|-e meraklı olmak|She *is into* photography.
+break up|v|(sevgiliden) ayrılmak|They *broke up* last summer.
+call back|v|geri aramak|I'll *call* you *back* later.
+calm down|v|sakinleşmek|*Calm down* and tell me everything.
+cheer up|v|neşelenmek, neşelendirmek|*Cheer up*, it's not so bad.
+clean up|v|temizleyip toplamak|We *cleaned up* after the party.
+come across|v|rastlamak|I *came across* an old photo.
+come back|v|geri dönmek|When will you *come back*?
+cut down on|v|azaltmak|I want to *cut down on* sugar.
+dress up|v|şık giyinmek|You don't need to *dress up*.
+drop out|v|(okulu) bırakmak|He *dropped out* of university.
+end up|v|sonunda ... olmak|We *ended up* walking home.
+fall out|v|arası bozulmak|She *fell out* with her best friend.
+figure out|v|çözmek, anlamak|I can't *figure out* this problem.
+fill in|v|(form) doldurmak|Please *fill in* this form.
+get along|v|geçinmek, anlaşmak|My brothers don't *get along*.
+get away|v|kaçmak, uzaklaşmak|I need to *get away* for the weekend.
+get back|v|geri dönmek|I *got back* home at ten.
+get over|v|atlatmak|It took me weeks to *get over* the flu.
+get up|v|yataktan kalkmak|What time do you *get up*?
+give back|v|geri vermek|*Give* me *back* my book.
+go on|v|devam etmek, olup bitmek|What's *going on* here?
+go out|v|dışarı çıkmak|We *go out* every Friday.
+go over|v|gözden geçirmek|Let's *go over* the notes again.
+grow out of|v|(büyüyüp) vazgeçmek, sığmamak|He *grew out of* his old shoes.
+hang out|v|takılmak, vakit geçirmek|We *hang out* at the café.
+hold on|v|beklemek|*Hold on* a minute, please.
+join in|v|dahil olmak|Everyone *joined in* the game.
+keep on|v|sürdürmek|She *kept on* talking.
+leave out|v|dışarıda bırakmak, atlamak|You *left out* an important detail.
+let down|v|hayal kırıklığına uğratmak|I won't *let* you *down*.
+look for|v|aramak|I'm *looking for* my glasses.
+look forward to|v|dört gözle beklemek|I *look forward to* seeing you.
+look out|v|dikkat etmek|*Look out*! There's a car coming.
+look up|v|(sözlükten, internetten) bakmak|I *looked up* the word online.
+move in|v|(yeni eve) taşınmak|When can we *move in*?
+pass away|v|vefat etmek|His grandmother *passed away* last year.
+pay back|v|(borcu) geri ödemek|I'll *pay* you *back* tomorrow.
+point out|v|belirtmek, dikkat çekmek|She *pointed out* my mistake.
+put away|v|kaldırmak, yerine koymak|*Put away* your phones, please.
+put on|v|giymek|*Put on* your coat, it's cold.
+run into|v|tesadüfen karşılaşmak|I *ran into* my old teacher.
+show off|v|hava atmak|He likes to *show off* his car.
+show up|v|ortaya çıkmak, gelmek|Only five people *showed up*.
+sign up|v|kaydolmak|I *signed up* for a language course.
+sort out|v|çözmek, halletmek|We need to *sort out* this problem.
+speak up|v|daha yüksek sesle konuşmak|Could you *speak up*, please?
+stand up|v|ayağa kalkmak|Everybody *stood up* and clapped.
+stay up|v|geç saate kadar oturmak|I *stayed up* until two.
+think over|v|iyice düşünmek|Give me a day to *think* it *over*.
+turn down|v|geri çevirmek, (sesi) kısmak|She *turned down* the invitation.
+turn up|v|(sesi) açmak, çıkagelmek|*Turn up* the music, I love this song.
+warm up|v|ısınmak|Always *warm up* before you run.
+wear out|v|yormak, eskitmek|The long trip *wore* me *out*.`],
+["ba","Bağlaçlar ve kalıplar","B1 paketi, 59 kelime",`
+however|a|ancak, bununla birlikte|I was tired. *However*, I finished the work.
+because of|p|yüzünden, -den dolayı|We stayed home *because of* the rain.
+as a result|p|sonuç olarak|He didn't study. *As a result*, he failed.
+in addition|p|ek olarak, ayrıca|The hotel is cheap. *In addition*, it's clean.
+for example|p|örneğin|Eat more fruit, *for example* apples.
+instead of|p|yerine|Drink water *instead of* cola.
+in order to|p|-mek için|I got up early *in order to* study.
+so that|p|-sın diye|Speak slowly *so that* I can understand.
+as soon as|p|-er -mez|Call me *as soon as* you arrive.
+even though|p|-e rağmen, her ne kadar|*Even though* it was late, we went out.
+as well as|p|-in yanı sıra|She speaks German *as well as* English.
+apart from|p|dışında, haricinde|Everyone came *apart from* Ali.
+at least|p|en azından|Sleep *at least* seven hours.
+at first|p|başta, ilk başta|*At first*, I didn't like the city.
+in the end|p|sonunda|*In the end*, we found the hotel.
+at the moment|p|şu anda|I'm busy *at the moment*.
+by the way|p|bu arada|*By the way*, how is your brother?
+by mistake|p|yanlışlıkla|I took your bag *by mistake*.
+on purpose|p|kasten, bilerek|He didn't do it *on purpose*.
+in advance|p|önceden|Buy your tickets *in advance*.
+in general|p|genel olarak|*In general*, people here are kind.
+in my opinion|p|bence|*In my opinion*, this is the best one.
+on the other hand|p|diğer yandan|It's small. *On the other hand*, it's cheap.
+in fact|p|aslında, hatta|She's good. *In fact*, she's the best.
+first of all|p|her şeyden önce|*First of all*, thank you for coming.
+all of a sudden|p|birdenbire|*All of a sudden*, the lights went out.
+from now on|p|bundan sonra|*From now on*, I'll study every day.
+so far|p|şimdiye kadar|I've read fifty pages *so far*.
+in case|p|-e karşı, belki diye|Take an umbrella *in case* it rains.
+as long as|p|-dığı sürece|You can stay *as long as* you like.
+neither|a|hiçbiri, ne ... ne de|*Neither* answer is correct.
+either|a|(ikisinden) biri|You can take *either* bus.
+both|a|her ikisi de|*Both* of my parents work.
+except|a|hariç|The shop is open every day *except* Sunday.
+without|a|-sız, olmadan|I can't start the day *without* tea.
+during|a|sırasında, boyunca|Don't use your phone *during* the lesson.
+be used to|p|-e alışkın olmak|I*'m used to* getting up early.
+used to|p|eskiden -erdi|I *used to* play the guitar.
+would rather|p|tercih etmek|I'*d rather* stay at home.
+had better|p|-se iyi olur|You'*d better* see a doctor.
+be able to|p|-ebilmek|Will you *be able to* come?
+be about to|p|-mek üzere olmak|The film *is about to* start.
+be good at|p|-de iyi olmak|She *is good at* maths.
+be afraid of|p|-den korkmak|He *is afraid of* spiders.
+be keen on|p|-e düşkün olmak|I*'m keen on* basketball.
+be full of|p|-le dolu olmak|The bus *is full of* students.
+pay attention|p|dikkat etmek|Please *pay attention* to the board.
+take a break|p|mola vermek|Let's *take a break* for ten minutes.
+take care of|p|-e bakmak, ilgilenmek|Who *takes care of* the dog?
+take place|p|gerçekleşmek|The concert *takes place* in the park.
+make a decision|p|karar vermek|It's time to *make a decision*.
+make an effort|p|çaba göstermek|You should *make an effort* to be on time.
+do someone a favour|p|birine iyilik yapmak|Could you *do* me *a favour*?
+do your best|p|elinden geleni yapmak|Don't worry, just *do your best*.
+have a look|p|göz atmak|Can I *have a look* at your photos?
+keep a secret|p|sır tutmak|Can you *keep a secret*?
+keep in touch|p|haberleşmeye devam etmek|Let's *keep in touch* after school.
+change your mind|p|fikrini değiştirmek|I *changed my mind* about the trip.
+it depends|p|duruma göre değişir|Do you walk to school? *It depends*.`],
 ["b2","B2'ye geçiş","Kitap dışı, bir üst seviye",`
 achieve|v|başarmak, elde etmek|You can *achieve* your goals with a good plan.|We *achieved* better results this time.
 affect|v|etkilemek|Lack of sleep *affects* your memory.|The rain didn't *affect* the race.
