@@ -52,7 +52,26 @@ Bu çanta kime ait?|Bu ev teyzeme ait.
 Çayı kahveye tercih ederim.|Hangi rengi tercih edersin?
 Sınav için endişelenme.|Annem hep benim için endişelenir.
 Beni arayacağına söz verdi.|Söz veriyorum, geç kalmayacağım.
-Çok sağlıklı bir yaşam tarzı var.|Şehir hayatı farklı bir yaşam tarzı.`,
+Çok sağlıklı bir yaşam tarzı var.|Şehir hayatı farklı bir yaşam tarzı.
+Arkadaşlarım deli olduğumu düşünüyor.|Çılgın bir fikir ama sevdim.
+Yardım etmen büyük incelikti.|Komşumuz iyi kalpli, yaşlı bir adam.
+Müşterilere karşı kibar ol.|Telefonda hep kibardır.
+Babam ciddi bir adamdır.|Gitme konusunda ciddi misin?
+Büyükannemi gerçekten takdir ediyorum.|Köprüden manzarayı hayranlıkla izledik.
+Burada uygun fiyatlı daire bulmak zor.|Restoran iyi ve uygun fiyatlı.
+İyi bir maaşı var.|Maaşım ay sonunda ödeniyor.
+Şirketin 50 çalışanı var.|Her çalışana ücretsiz öğle yemeği veriliyor.
+Nadiren televizyon izlerim.|Nadiren geç kalır.
+Hukuk diploması var.|Bu iş için üniversite diploması gerekiyor.
+Deprem birçok evi yıktı.|Dün gece küçük bir deprem hissettik.
+Fiyat makul.|Bu makul bir soru.
+Sır tutabilir misin?|Bana sırrını söyledi.
+Yol çok dik.|Dik bir tepeye tırmandık.
+Ada yaban hayatıyla ünlü.|Yerel yaban hayatını korumalıyız.
+Hafta sonu için araba kiraladık.|Şirket on yeni kişi işe aldı.
+Çocuklara ders vermek sabır ister.|Sabrınız için teşekkürler.
+Davranışı herkesi şaşırttı.|Sınıfta iyi davranış önemlidir.
+Ara sıra hazır yemek yerim.|Ara sıra tiyatroya gideriz.`,
 u2:`Adını unutunca utandım.|Utanmış görünüyordu, yüzü kızardı.
 O kadar iyi bir başlangıçtan sonra sonu hayal kırıklığıydı.|İlk sınavda hayal kırıklığı yaratan sonuçlar aldık.
 Köpek gök gürültüsünden korkmuştu.|Uçmaktan korkuyorum.
@@ -103,7 +122,28 @@ Unuttuğum için canı sıkıldı.|İnsanlar bağırınca sinirlenirim.
 Dün gece üç bölüm izledim.|Son bölüm harikaydı.
 Anahtarlarım yine kayboldu.|Güneş bulutların arkasında kayboldu.
 Aptalca bir hata yaptım.|Saçmalama, tabii ki gelebilirsin.
-Bugün keyfi yerinde.|Müzik ruh hâlini değiştirebilir.`,
+Bugün keyfi yerinde.|Müzik ruh hâlini değiştirebilir.
+Birbirlerine çok âşıklar.|Bir şarkıcıya âşık oldu.
+Öğle yemeğinden sonra hep uykum gelir.|Uykulu bebek gözlerini kapattı.
+Kardeşim yalnızca aksiyon filmi izler.|Harika dövüş sahneleri olan bir aksiyon filmi.
+Yoksul bir aileyi anlatan bir dram.|Bir televizyon dramasında oynuyor.
+Çocuklar animasyona bayıldı.|Animasyonu yapmak üç yıl sürdü.
+Ünlü bir şarkıcının biyografi filmini izledim.|Biyografi filmi onun hayatını anlatıyor.
+Farklı geçmişlerden geliyoruz.|Fotoğrafın arka planında bir ağaç var.
+Uyuyormuş gibi yaptı.|Beni görmemiş gibi yapma.
+Kafenin samimi bir havası var.|Konserlerin atmosferine bayılıyorum.
+Araştırmacılar 500 kişiye aynı soruyu sordu.|Üniversitede araştırmacı olarak çalışıyor.
+Olağanüstü bir sesi var.|Olağanüstü bir gündü.
+Harika bir mizah anlayışı var.|İngiliz mizahını anlamıyorum.
+Gömleğime kahve döktüm.|Dikkat et, sütü dökme.
+Geleceğinden şüpheliyim.|Arkadaşından hiç şüphe duymadı.
+Kapı düzgün kapanmıyor.|Düzgün beslenmen gerek.
+Daha açık söyleyebilir misin?|Bu uygulama belirli bir grup için.
+Konseri iptal ettiler.|Rezervasyonumu iptal etmem gerek.
+Müzede sanal bir tur yaptık.|Toplantı sanal ortamda olacak.
+Grup iki saat sahnede kaldı.|Sahneye çıkmaya bayılıyor.
+Yakınlarda eczane var mı?|Yakındaki bir köyde kaldık.
+Köpek bakmak büyük bir sorumluluk.|Hatanın sorumluluğunu üstlendim.`,
 u3:`Bilgi yarışmaları genel kültürünü sınar.|Haber okumak genel kültürünü geliştirir.
 Bu köprünün kaç yaşında olduğunu tahmin edebilir misin?|Cevabı bilmiyordum, o yüzden tahmin ettim.
 Gördüğün her yeni kelimeyi not al.|Telefon numaramı not aldı.
@@ -153,7 +193,26 @@ Büyükannemin hafızası çok iyi.|O evle ilgili mutlu anılarım var.
 Veriler belirgin bir değişim gösteriyor.|100 öğrenciden veri topladık.
 Uzun vadeli planların neler?|Bu uzun vadeli bir yatırım.
 Otel ücretsiz kahvaltı sağlıyor.|Okullar bilgisayar sağlamalı.
-Bu oda bu gece müsait mi?|Uygulamanın Türkçesi mevcut.`,
+Bu oda bu gece müsait mi?|Uygulamanın Türkçesi mevcut.
+İstasyonun önünde bir taksi durağı var.|Taksi durağında çok bekledik.
+Stadyum doluydu.|Yeni bir stadyum yapıyorlar.
+Günü alışveriş merkezinde geçirdik.|Alışveriş merkezinde sinema var.
+Küçük bir pansiyonda kaldık.|Pansiyon otelden daha ucuz.
+Kasaba meydanında buluşalım.|Kasaba meydanında pazar var.
+Bildirmek için karakola gitti.|Karakol bankanın yanında.
+Kursun parasını işverenim ödedi.|İşvereninden daha fazla para istedi.
+Çocuklar doğal olarak meraklıdır.|Yeni işini merak ediyorum.
+Lütfen ayakkabılarınızı çıkarın.|Eski tabelayı kaldırdılar.
+İçgüdülerine güven.|İlk içgüdüm kaçmak oldu.
+Bu yaz staj yapıyorum.|Staj üç ay sürüyor.
+Bu içecek çok şeker içeriyor.|Kutuda eski fotoğraflar var.
+Boş zamanlarında ne yaparsın?|Kasabada yeni bir spor ve eğlence merkezi var.
+"Sıcak", "soğuk" sözcüğünün zıddıdır.|Kız kardeşimle tamamen zıttız.
+Bütün malzemeleri karıştır.|Ana malzeme pirinç.
+Dengemi kaybedip düştüm.|İşle dinlenme arasında bir denge bul.
+Kanada vatandaşı oldu.|Vatandaşlar on sekiz yaşında oy verebilir.
+Şehrin nüfusu artıyor.|Nüfusun yarısı kıyıya yakın yaşıyor.
+Evden çalışmak büyüyen bir eğilim.|Hep son moda akımlarını takip eder.`,
 u4:`Başarısızlıktan korkma, ondan ders çıkarabilirsin.|İlk roket fırlatılışı başarısızlıkla sonuçlandı.
 Pes etme, neredeyse bitti!|Geçen yıl sigarayı bıraktı.
 Öğle yemeğinden sonra çalışmaya devam ettik.|Devam et, dinliyorum.
@@ -205,7 +264,25 @@ Kazanan altın madalya alıyor.|Yarışın kazananı oydu.
 Birincilik ödülü bir tatil.|Fotoğrafıyla ödül kazandı.
 Yarışı kim kazandı?|Her yıl on kilometrelik bir yarışa katılıyor.
 Dijital kitapları tercih ederim.|Dijital bir kamera aldı.
-Mars kızıl gezegendir.|Gezegenimizi korumalıyız.`,
+Mars kızıl gezegendir.|Gezegenimizi korumalıyız.
+Kitabın kısa bir girişi var.|Tanışmadan sonra toplantıya başladık.
+Eğitim herkes için önemlidir.|İyi bir eğitim aldı.
+Topa sopayla vurdu.|Beyzbol oynamak için sopa gerekir.
+Tenis kortu şimdi boş.|Basketbol sahasına koştular.
+Tenis raketimi kırdım.|Raketi böyle tut.
+Topu ağın üstünden vurdu.|Kardeşine vurma!
+Yirmi metreden şut atıp gol yaptı.|Şut at! Kale boş.
+Üç dili akıcı konuşur.|Akıcı İngilizce konuşmak istiyorum.
+Kazanmaya kararlı.|Çok azimli bir sporcu.
+Hayır kurumunun kurucusu o.|Şirketin kurucusu yalnızca 20 yaşındaydı.
+Çantan kaç kilo?|Bebek üç kiloydu.
+Kupa için on takım yarışacak.|Küçük dükkânlar süpermarketlerle rekabet edemez.
+Tartışmaya herkes katılmalı.|100'den fazla öğrenci katıldı.
+Onu kaldıracak gücü yok.|Güçlü yanların neler?
+Bir saat trafikte takılıp kaldık.|Beşinci soruda takıldım.
+Öğretmenim makalem hakkında geri bildirim verdi.|Geri bildiriminizi almak isteriz.
+Odam hep dağınık.|Yemek yerken etrafı batırır.
+Ziyaretinizin amacı nedir?|Kursun amacı yeni başlayanlara yardım etmek.`,
 u5:`Haberin tamamını değil, sadece başlığını okudum.|Bugünkü manşetlerin hepsi seçimle ilgili.
 Bir gazeteci belediye başkanıyla röportaj yaptı.|Yerel bir gazetede gazeteci olarak çalışıyor.
 Mektubumu dergide yayımladılar.|İlk kitabı 2020'de yayımlandı.
@@ -257,7 +334,20 @@ Daha az plastik kullanmaya çalış.|Oyuncak plastikten yapılmış.
 Ucuz bir uçuşun reklamını gördüm.|Reklam her otobüste var.
 Fırtına bütün gece sürdü.|Fırtına sırasında içeride kaldık.
 İki arkadaşımla aynı evde kalıyorum.|Üniversitede aynı evde kaldılar.
-Bana göre çok pahalı.|Herkesin farklı bir görüşü var.`,
+Bana göre çok pahalı.|Herkesin farklı bir görüşü var.
+İşe toplu taşımayla giderim.|Toplu taşıma pazar günleri ücretsiz.
+İklim değişikliği hepimizi etkiliyor.|İklim değişikliğini durdurmak için şimdi harekete geçmeliyiz.
+Petrol bir doğal kaynaktır.|Ülke doğal kaynaklar bakımından zengin.
+Başını korumak için şapka tak.|Vahşi hayvanları korumalıyız.
+Bunun için beni suçlama.|Kaza için sürücüyü suçladılar.
+Havalimanında bir ünlüyle karşılaştı.|Ünlülerin pek özel hayatı yoktur.
+Abartma, o kadar kötü değildi.|Hikâyelerini hep abartır.
+Benim kuşağım internetle büyüdü.|Bu evde üç nesil yaşıyor.
+Polis suçu soruşturuyor.|Bilim insanları yangının nedenini araştırdı.
+Siyasetçi soruya cevap vermedi.|Siyasetçiler gençleri dinlemeli.
+Bu güçlü bir bilgisayar.|Etkileyici, güçlü bir konuşma yaptı.
+Yeni kitabını tanıtmak için televizyonda.|Okul sağlıklı beslenmeyi teşvik ediyor.
+Kazadan yalnızca iki kişi sağ kurtuldu.|Bitkiler susuz yaşayamaz.`,
 u6:`Bu kütüphaneyi ünlü bir mimar tasarladı.|Kız kardeşim mimar olmak istiyor.
 Besteci elliden fazla filme müzik yazdı.|Mozart büyük bir besteciydi.
 Seyirciler beş dakika alkışladı.|Seyircilere komik bir hikâye anlattı.
@@ -307,7 +397,17 @@ Sanatın önemi hakkında konuştuk.|Uykunun önemini unutma.
 Taşınmak streslidir.|İşte stresli bir gün geçirdim.
 İki resmi karşılaştır.|Kendini başkalarıyla karşılaştırma.
 Oda tamamen boştu.|Şişem boş.
-O ses neydi?|Bu kadar gürültüde ders çalışamıyorum.`,
+O ses neydi?|Bu kadar gürültüde ders çalışamıyorum.
+Egzersizin faydaları neler?|İşin bir faydası ücretsiz seyahat.
+Film üç ödül kazandı.|Çalışmasıyla ödül aldı.
+Şehir mimarisiyle ünlü.|Ankara'da mimarlık okudu.
+Duygularımı ifade etmek zor.|Teşekkürlerini bir mektupla ifade etti.
+Mutlu bir çocukluk geçirdim.|Çocukluğunu bir köyde geçirdi.
+Gerçekçi hedefler koy.|Tablo çok gerçekçi görünüyor.
+Cevap vermeyi reddetti.|Gelmesini istedim ama kabul etmedi.
+Parkta kocaman bir heykel var.|Metalden heykeller yapıyor.
+Hava tahmini doğru çıkmadı.|Kesin rakamlara ihtiyacımız var.
+Beni hemen ara.|Hemen evet dedi.`,
 u7:`Antalya popüler bir tatil yeridir.|Varış yerimize gece yarısı ulaştık.
 Müzenin önünde uzun bir kuyruk vardı.|Lütfen sırada bekleyin.
 Roma'da iki gün gezip gördük.|Bugün gezmeye çıkamayacak kadar yorgunum.
@@ -361,7 +461,26 @@ Sonuçlarını düşün.|Gecikme fırtınanın sonucuydu.
 Burada toplu ulaşım ucuz.|Ne tür ulaşım kullanıyorsun?
 Anıt ana meydanda.|Turistler anıtın fotoğrafını çekiyor.
 Yöresel yemekleri denemelisin.|Yerel bir rehberden yardım istedik.
-Neredeyse hiç et yemem.|Burada neredeyse hiç kar yağmaz.`,
+Neredeyse hiç et yemem.|Burada neredeyse hiç kar yağmaz.
+Giriş bankosu altıda açılıyor.|İnternetten giriş işlemi daha hızlı.
+Hostel sırt çantalı gezginler arasında popüler.|Tayland'da başka sırt çantalı gezginlerle tanıştı.
+Prag'da kısa bir şehir tatili planlıyoruz.|Şehir tatili genelde iki üç gün sürer.
+Eski şehir için tur ayırttık.|İnternetten tur ayırtabilirsin.
+Millî parkta ayı gördük.|Millî parkta ateş yakamazsın.
+Bu yeni bir fotoğraf mı?|Son gezisinden bahsetti.
+Kazanmayı beklemiyordum.|Çok ziyaretçi bekliyoruz.
+Bütün çaban için teşekkürler.|Dil öğrenmek çaba ister.
+Yardımın için gerçekten minnettarım.|Sahip olduklarının değerini bilmiyorsun.
+Çocuklar uslu durdu.|Bazen garip davranır.
+Proje konusunda çok hevesli.|Takım coşkuyla karşılandı.
+Sakin bir semtte yaşıyoruz.|Mahallemde iki park var.
+Dağ manzarası çok güzeldi.|Manzaranın tadını çıkarmak için durduk.
+Pazar günleri birlikte yemek bir aile geleneğimiz.|Bu festival eski bir gelenek.
+Menüde çok çeşitli yemekler var.|İşimdeki çeşitliliği seviyorum.
+Kuş kafesinden kaçtı.|Bir hafta sonu şehirden kaçtık.
+Lütfen yalnızca ilgili bilgileri gönderin.|Bu, konumuzla ilgili mi?
+Maratonu bitirmek büyük bir başarıydı.|Başarılarıyla gurur duyuyor.
+Hemşirelere büyük saygım var.|Yaşlılara biraz saygı göster.`,
 u8:`Almadan önce toplam maliyeti hesapla.|Her parçanın ağırlığını hesapladık.
 Salı gününe bir toplantı ayarladım.|Kapıyı tamir edecek birini ayarlayabilir misin?
 Eski pili değiştirmek zorunda kaldık.|E-posta mektubun yerini aldı.
@@ -416,7 +535,22 @@ Mesafe yaklaşık on kilometre.|Uzakta denizi görebilirsin.
 Her cuma bir video yayınlıyor.|Gezisiyle ilgili bir video yayınladı.
 Yazılımı güncellemen gerek.|Bu yazılım fotoğraf düzenliyor.
 Buzdolabında biraz meyve suyu var.|Buzdolabımız çok ses çıkarıyor.
-O kutuyu atma.|Eski ayakkabılarımı attım.`,
+O kutuyu atma.|Eski ayakkabılarımı attım.
+İspanyolcayı altı ayda öğreniverdi.|Çocuklar dilleri çabuk kapar.
+Çocuklar için bir hikâye uydurdu.|Gitmek istemedim, o yüzden bir bahane uydurdum.
+Geçen yıl koşuya başladım.|Resim yapmaya başlamak istiyor.
+Makineyi başlatmak için düğmeye bas.|Yanlış tuşa bastın.
+Dosyayı bu klasöre kaydet.|Fotoğraflarımın olduğu klasörü bulamıyorum.
+Bu, televizyon için doğru kablo mu?|Kablo çok kısa.
+Kredi kartıyla ödeyebilir miyim?|Kredi kartımı evde unuttum.
+Otel her gece eğlence sunuyor.|İnsanlar eğlenmek için televizyon izler.
+Sabahları daha motive hissediyorum.|O istekli bir öğrenci.
+Fırtınada elektrikler kesildi.|Bu ev çok az elektrik kullanıyor.
+Dün gece kâbus gördüm.|Yolculuk tam bir kâbustu.
+Bana pratik tavsiyeler verdi.|Topuklu ayakkabı yürümek için uygun değil.
+Baş ağrısı çekiyor.|Birçok insan stresten muzdarip.
+Bu gürültüde konsantre olamıyorum.|İşine konsantre ol.
+Hırsız cüzdanımı aldı.|Polis hırsızı istasyonun yakınında yakaladı.`,
 sup:`Üç dili akıcı konuşuyor.|Gelecek yıl akıcı İngilizce konuşmak istiyorum.
 Bütün soruları kendinden emin yanıtladı.|Yavaş ve kendinden emin konuş.
 Pahalı kamera ekipmanımız yok.|Önce güvenlik ekipmanını kontrol et.
@@ -518,6 +652,12 @@ Teknolojiye ayak uydurmak zor.|O kadar hızlı yürüyor ki ona yetişemiyorum.
 Kendi işini kurdu.|Yazıcıyı kurmama yardım eder misin?
 Arabamız yolda bozuldu.|Asansör yine bozuldu.
 Yemekte siyaset konusu açma.|Üç çocuğu tek başına büyüttü.
-Şirketi kim devralacak?|Eski müdürden görevi devraldı.`};
+Şirketi kim devralacak?|Eski müdürden görevi devraldı.
+Telefonun bazı kullanışlı özellikleri var.|Evin en güzel özelliği bahçesi.
+Anlaşmazlığı barışçıl biçimde çözdüler.|Kardeşler arasında sık sık anlaşmazlık olur.
+Dedektif hırsızı buldu.|Dedektif hikâyeleri okumaya bayılırım.
+İngilizcen etkileyici.|Kale gerçekten etkileyici.
+Rakibini kolayca yendi.|Rakibi çok daha uzundu.
+Sıradan bir gündü.|Sıradan insanlar inanılmaz şeyler yaptı.`};
 const EXTR = new Map();
 for (const d of DECKS) RAWTR[d.id].split("\n").forEach((l, i) => l.split("|").forEach((t, j) => EXTR.set(d.words[i].ex[j], t)));
