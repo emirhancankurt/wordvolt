@@ -1,5 +1,5 @@
 // Uygulamayı internetsiz de açar. Önce sunucuya sorulur, 4 saniyede gelmezse cihazdaki sürüm açılır.
-const C='kd-3',SHELL=['./','style.css','app.js','web.js','su.js','kilavuz.js','words.js','tr.js','manifest.json','icon-192.png','icon-512.png'];
+const C='kd-4',SHELL=['./','style.css','app.js','web.js','su.js','kilavuz.js','words.js','tr.js','manifest.json','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'no-cache'})))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('kd-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 const own=async e=>{const c=await caches.open(C),u=new URL(e.request.url);u.search='';u.hash='';

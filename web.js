@@ -2,6 +2,20 @@
 {
 const get=async(u,o)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);try{const r=await fetch(u,{...o,signal:c.signal});return r.ok?await r.json():null}catch{return null}finally{clearTimeout(t)}};
 const tr=async t=>{const r=await get("https://api.mymemory.translated.net/get?langpair=en|tr&q="+encodeURIComponent(t)),x=r?.responseData?.translatedText;return typeof x=="string"&&r.responseStatus==200&&!/MYMEMORY|INVALID/.test(x)?x.trim():""};
+const ent=t=>{const e=document.createElement("textarea");e.innerHTML=t;return e.value};
+const en=async t=>{const r=await get("https://api.mymemory.translated.net/get?langpair=tr|en&q="+encodeURIComponent(t)),x=r?.responseData?.translatedText;return typeof x=="string"&&r.responseStatus==200&&!/MYMEMORY|INVALID|QUERY LENGTH/.test(x)?ent(x).trim():""};
+// Türkçe günlüğü cümlelere böler; servis tek seferde en çok 500 bayt alır
+const bytes=t=>new TextEncoder().encode(t).length;
+function cut(raw){const o=[];raw.split(/\n+/).filter(x=>x.trim()).forEach((l,p)=>{for(let s of l.match(/[^.!?]+(?:[.!?]+(?!\s|$)[^.!?]+)*[.!?]*/g)||[]){s=s.trim();if(!s)continue;
+  while(bytes(s)>420){let i=s.length;while(bytes(s.slice(0,i))>420)i--;const h=s.slice(0,i),k=Math.max(h.lastIndexOf(", "),h.lastIndexOf(" ve "),h.lastIndexOf(" ama ")),c=k>40?k+1:h.lastIndexOf(" ")>0?h.lastIndexOf(" "):i;o.push({p:p+1,tr:s.slice(0,c).trim()});s=s.slice(c).trim()}
+  if(s)o.push({p:p+1,tr:s})}});return o}
+const cap=t=>t.replace(/^\p{Ll}/u,c=>c.toUpperCase());
+async function draft(raw){const l=cut(raw);for(let i=0;i<l.length;i+=4)await Promise.all(l.slice(i,i+4).map(async x=>{x.en=cap(await en(x.tr))}));return l.map(x=>({...x,note:""}))}
+// birkaç cümleyi tek istekte kontrol eder
+async function grammar(L){const text=L.join("\n\n"),r=await get("https://api.languagetool.org/v2/check",{method:"POST",body:new URLSearchParams({text,language:"en-US",motherTongue:"tr"})});if(!Array.isArray(r?.matches))return null;
+  let at=0;return L.map(t=>{const a=at;at+=t.length+2;const m=r.matches.filter(x=>x.offset>=a&&x.offset<a+t.length&&!(x.rule?.issueType=="misspelling"&&x.offset>a&&/^\p{Lu}/u.test(text.slice(x.offset))));let f=t;
+    for(const x of m.filter(x=>x.replacements?.length).sort((x,y)=>y.offset-x.offset))f=f.slice(0,x.offset-a)+x.replacements[0].value+f.slice(x.offset-a+x.length);
+    return {ok:!m.length,fixed:f,note:m.slice(0,3).map(x=>x.message).join(" ")}})}
 const PS={noun:"n",verb:"v",adjective:"a",adverb:"a"};
 // bir kelimenin Türkçesi, türü ve örnek cümleleri
 async function lookup(w){
@@ -23,7 +37,7 @@ async function check(w,text){
 const syn=window.speechSynthesis;
 const tts=syn&&window.SpeechSynthesisUtterance?{speak:async(t,o={})=>{syn.cancel();const u=new SpeechSynthesisUtterance(t),v=syn.getVoices().filter(x=>/^en[-_]/i.test(x.lang));u.lang="en-US";u.voice=v.find(x=>/US/.test(x.lang)&&/natural|google|samantha/i.test(x.name))||v.find(x=>/US/.test(x.lang))||v[0]||null;u.rate=(o.rate||1)*.95;syn.speak(u)}}:null;
 let ask=null;const app=()=>matchMedia("(display-mode:standalone)").matches||navigator.standalone===true;
-window.KD_WEB={lookup,check,tts,change:null,
+window.KD_WEB={lookup,check,draft,grammar,tts,change:null,
   install(){if(app())return "";if(ask)return "button";return /iphone|ipad/i.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1)?"ios":"menu"},
   async go(){const a=ask;ask=null;await a?.prompt();KD_WEB.change?.()}};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;KD_WEB.change?.()});addEventListener("appinstalled",()=>{ask=null;KD_WEB.change?.("done")});
