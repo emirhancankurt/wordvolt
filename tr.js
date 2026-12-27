@@ -71,7 +71,16 @@ Ada yaban hayatıyla ünlü.|Yerel yaban hayatını korumalıyız.
 Hafta sonu için araba kiraladık.|Şirket on yeni kişi işe aldı.
 Çocuklara ders vermek sabır ister.|Sabrınız için teşekkürler.
 Davranışı herkesi şaşırttı.|Sınıfta iyi davranış önemlidir.
-Ara sıra hazır yemek yerim.|Ara sıra tiyatroya gideriz.`,
+Ara sıra hazır yemek yerim.|Ara sıra tiyatroya gideriz.
+Müzik güçlü duygular uyandırabilir.|Duygularını hiç göstermez.
+Keyifli bir akşam geçirdik.|Kurs gerçekten keyifliydi.
+Bu iyi bir bahane değil.|Geç kalmak için hep bir bahanesi var.
+Test oldukça kolaydı.|Evde olduğundan oldukça eminim.
+Ev işlerini paylaşıyoruz.|Ev işlerini cumartesi günleri yaparım.
+Yarın sunum yapmam gerekiyor.|Sunumu açık ve kısaydı.
+Bu kekin tarifini verir misin?|Tarifi dikkatle uyguladım.
+Öğretmenlik bana büyük tatmin veriyor.|Memnuniyetle gülümsedi.
+Tipik bir kış günüydü.|Bu tipik bir Türk kahvaltısı.`,
 u2:`Adını unutunca utandım.|Utanmış görünüyordu, yüzü kızardı.
 O kadar iyi bir başlangıçtan sonra sonu hayal kırıklığıydı.|İlk sınavda hayal kırıklığı yaratan sonuçlar aldık.
 Köpek gök gürültüsünden korkmuştu.|Uçmaktan korkuyorum.
@@ -143,7 +152,15 @@ Konseri iptal ettiler.|Rezervasyonumu iptal etmem gerek.
 Müzede sanal bir tur yaptık.|Toplantı sanal ortamda olacak.
 Grup iki saat sahnede kaldı.|Sahneye çıkmaya bayılıyor.
 Yakınlarda eczane var mı?|Yakındaki bir köyde kaldık.
-Köpek bakmak büyük bir sorumluluk.|Hatanın sorumluluğunu üstlendim.`,
+Köpek bakmak büyük bir sorumluluk.|Hatanın sorumluluğunu üstlendim.
+Bir özür mektubu yazdı.|Bence bana bir özür borçlusun.
+O derste çok sıkıldım.|Çabuk sıkılır.
+Film uzun ve sıkıcıydı.|İşim hiç sıkıcı değildir.
+Notum beni hayal kırıklığına uğrattı.|Kaybettiğimizde hayal kırıklığına uğramış görünüyordu.
+Bu sayfada bir hata var.|Bilgisayar hata mesajı veriyor.
+Korkutucu bir hikâyeydi.|Uçmak bazıları için korkutucu olabilir.
+Öğrencilerin yüzde kaçı geçti?|İnsanların küçük bir yüzdesi karşı çıktı.
+Ürkütücü bir andı.|Ürkütücü filmleri sevmem.`,
 u3:`Bilgi yarışmaları genel kültürünü sınar.|Haber okumak genel kültürünü geliştirir.
 Bu köprünün kaç yaşında olduğunu tahmin edebilir misin?|Cevabı bilmiyordum, o yüzden tahmin ettim.
 Gördüğün her yeni kelimeyi not al.|Telefon numaramı not aldı.
@@ -212,7 +229,11 @@ Bütün malzemeleri karıştır.|Ana malzeme pirinç.
 Dengemi kaybedip düştüm.|İşle dinlenme arasında bir denge bul.
 Kanada vatandaşı oldu.|Vatandaşlar on sekiz yaşında oy verebilir.
 Şehrin nüfusu artıyor.|Nüfusun yarısı kıyıya yakın yaşıyor.
-Evden çalışmak büyüyen bir eğilim.|Hep son moda akımlarını takip eder.`,
+Evden çalışmak büyüyen bir eğilim.|Hep son moda akımlarını takip eder.
+Seninle girişte buluşurum.|Müzenin girişi solda.
+Başım çok kötü ağrıyor.|Yüksek sesli müzik başımı ağrıtıyor.
+Yedek anahtarın var mı?|Boş zamanımda kitap okurum.
+Metnin kısa bir özetini yaz.|Bize toplantının özetini verdi.`,
 u4:`Başarısızlıktan korkma, ondan ders çıkarabilirsin.|İlk roket fırlatılışı başarısızlıkla sonuçlandı.
 Pes etme, neredeyse bitti!|Geçen yıl sigarayı bıraktı.
 Öğle yemeğinden sonra çalışmaya devam ettik.|Devam et, dinliyorum.
@@ -282,7 +303,10 @@ Onu kaldıracak gücü yok.|Güçlü yanların neler?
 Bir saat trafikte takılıp kaldık.|Beşinci soruda takıldım.
 Öğretmenim makalem hakkında geri bildirim verdi.|Geri bildiriminizi almak isteriz.
 Odam hep dağınık.|Yemek yerken etrafı batırır.
-Ziyaretinizin amacı nedir?|Kursun amacı yeni başlayanlara yardım etmek.`,
+Ziyaretinizin amacı nedir?|Kursun amacı yeni başlayanlara yardım etmek.
+Unutulmaz bir tatildi.|Unutulmaz bir performans sergiledi.
+Bu köyde araba bir ihtiyaç.|Su temel bir ihtiyaçtır.
+E-postamı yanıtlamadı.|Hemen yanıtladı.`,
 u5:`Haberin tamamını değil, sadece başlığını okudum.|Bugünkü manşetlerin hepsi seçimle ilgili.
 Bir gazeteci belediye başkanıyla röportaj yaptı.|Yerel bir gazetede gazeteci olarak çalışıyor.
 Mektubumu dergide yayımladılar.|İlk kitabı 2020'de yayımlandı.
@@ -347,7 +371,11 @@ Polis suçu soruşturuyor.|Bilim insanları yangının nedenini araştırdı.
 Siyasetçi soruya cevap vermedi.|Siyasetçiler gençleri dinlemeli.
 Bu güçlü bir bilgisayar.|Etkileyici, güçlü bir konuşma yaptı.
 Yeni kitabını tanıtmak için televizyonda.|Okul sağlıklı beslenmeyi teşvik ediyor.
-Kazadan yalnızca iki kişi sağ kurtuldu.|Bitkiler susuz yaşayamaz.`,
+Kazadan yalnızca iki kişi sağ kurtuldu.|Bitkiler susuz yaşayamaz.
+O zeki bir öğrenci.|Bu zekice bir cevaptı.
+Hangi uyruktan?|Burada birçok milletten öğrenci okuyor.
+Bu takımı yalnızca özel günlerde giyerim.|Düğün mutlu bir vesiledir.
+Habere nasıl tepki verdi?|Ekip soruna hızla karşılık verdi.`,
 u6:`Bu kütüphaneyi ünlü bir mimar tasarladı.|Kız kardeşim mimar olmak istiyor.
 Besteci elliden fazla filme müzik yazdı.|Mozart büyük bir besteciydi.
 Seyirciler beş dakika alkışladı.|Seyircilere komik bir hikâye anlattı.
@@ -407,7 +435,13 @@ Gerçekçi hedefler koy.|Tablo çok gerçekçi görünüyor.
 Cevap vermeyi reddetti.|Gelmesini istedim ama kabul etmedi.
 Parkta kocaman bir heykel var.|Metalden heykeller yapıyor.
 Hava tahmini doğru çıkmadı.|Kesin rakamlara ihtiyacımız var.
-Beni hemen ara.|Hemen evet dedi.`,
+Beni hemen ara.|Hemen evet dedi.
+Kazananı televizyonda duyurdular.|Ayrılacağını duyurdu.
+Erken kalkmaktan hoşlanmam.|Birçok çocuk sebzeden hoşlanmaz.
+En yakın çıkış nerede?|Lütfen diğer çıkışı kullanın.
+Çölde aşırı sıcaklıklar görülür.|Ekstrem sporlara bayılır.
+Hayal gücü zengin hikâyeler yazıyor.|Yaratıcı, hayal gücü geniş bir aşçı.
+Cevaptan emin değilim.|Ne diyeceğinden emin değildi.`,
 u7:`Antalya popüler bir tatil yeridir.|Varış yerimize gece yarısı ulaştık.
 Müzenin önünde uzun bir kuyruk vardı.|Lütfen sırada bekleyin.
 Roma'da iki gün gezip gördük.|Bugün gezmeye çıkamayacak kadar yorgunum.
@@ -480,7 +514,10 @@ Menüde çok çeşitli yemekler var.|İşimdeki çeşitliliği seviyorum.
 Kuş kafesinden kaçtı.|Bir hafta sonu şehirden kaçtık.
 Lütfen yalnızca ilgili bilgileri gönderin.|Bu, konumuzla ilgili mi?
 Maratonu bitirmek büyük bir başarıydı.|Başarılarıyla gurur duyuyor.
-Hemşirelere büyük saygım var.|Yaşlılara biraz saygı göster.`,
+Hemşirelere büyük saygım var.|Yaşlılara biraz saygı göster.
+Bu ceket tam bir kelepirdi.|Pazarda kelepir şeyler bulabilirsin.
+Maç gerçekten heyecan vericiydi.|Heyecan verici haberlerim var!
+İşte sınav için birkaç ipucu.|Bana faydalı bir püf noktası verdi.`,
 u8:`Almadan önce toplam maliyeti hesapla.|Her parçanın ağırlığını hesapladık.
 Salı gününe bir toplantı ayarladım.|Kapıyı tamir edecek birini ayarlayabilir misin?
 Eski pili değiştirmek zorunda kaldık.|E-posta mektubun yerini aldı.
@@ -550,7 +587,19 @@ Dün gece kâbus gördüm.|Yolculuk tam bir kâbustu.
 Bana pratik tavsiyeler verdi.|Topuklu ayakkabı yürümek için uygun değil.
 Baş ağrısı çekiyor.|Birçok insan stresten muzdarip.
 Bu gürültüde konsantre olamıyorum.|İşine konsantre ol.
-Hırsız cüzdanımı aldı.|Polis hırsızı istasyonun yakınında yakaladı.`,
+Hırsız cüzdanımı aldı.|Polis hırsızı istasyonun yakınında yakaladı.
+Deniz kenarında çekici bir kasaba.|Teklif cazip görünüyor.
+Kirlilikle ilgili bir kompozisyon yazmam gerekiyor.|Kompozisyonu iki sayfaydı.
+Çok yorucu bir yolculuktu.|Üç çocuğa bakmak çok yorucu.
+Beşinci kata asansörle çık.|Asansör bugün çalışmıyor.
+Her sabah bulmaca çözer.|Bu bulmaca çok zor.
+Soruyu tekrarlar mısınız?|Kelimeleri dinle ve tekrarla.
+Kahve kokusuna bayılırım.|Burada garip bir koku var.
+Bebeğin cildi pürüzsüz.|Yolculuk sorunsuz ve hızlıydı.
+Soyadınız nasıl yazılıyor?|Soyadları aynı.
+Bu iş için doğru aletler gerekir.|İnternet faydalı bir araçtır.
+Müzeye metroyla gittik.|Metro sabahları çok kalabalık.
+Plaja otobüsle ulaşılabiliyor.|Bina tekerlekli sandalye kullananlar için erişilebilir.`,
 sup:`Üç dili akıcı konuşuyor.|Gelecek yıl akıcı İngilizce konuşmak istiyorum.
 Bütün soruları kendinden emin yanıtladı.|Yavaş ve kendinden emin konuş.
 Pahalı kamera ekipmanımız yok.|Önce güvenlik ekipmanını kontrol et.
