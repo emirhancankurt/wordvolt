@@ -19,3 +19,5 @@ Made by [Emirhan Cankurt](https://www.linkedin.com/in/emirhan-cankurt-73559a333)
 ## Gizlilik
 
 Kelimeler, skorlar ve günlük yalnızca kullanıcının cihazında durur. Eklenen kelimeler ve çevrilecek günlük metni MyMemory'ye, kelimeler dictionaryapi.dev'e, kontrol edilen cümleler LanguageTool'a gönderilir.
+
+Kullanım sayısı için günde bir kez rastgele bir cihaz numarası, cihaz türü ve yüklü olup olmadığı Supabase'e gönderilir. İsim, kelime ve günlük gönderilmez. Sayılar `istatistik.html` sayfasında, yalnızca özel linkle görünür.

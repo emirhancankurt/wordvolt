@@ -50,4 +50,11 @@ if("serviceWorker" in navigator&&location.protocol!="file:"){const N=navigator.s
   N.register("sw.js",{updateViaCache:"none"}).catch(()=>{});
   const look=()=>{if(document.hidden)return;apply();if(Date.now()-at<60000)return;at=Date.now();N.ready.then(r=>{r.active?.postMessage("kd-check");r.update().catch(()=>{})})};
   document.addEventListener("visibilitychange",look);setInterval(look,600000)}
+// İsimsiz sayaç: günde bir kez rastgele bir cihaz numarası, cihaz türü ve yüklü olup olmadığı gider. Kelime, günlük ve isim gitmez.
+async function count(){if(location.hostname!="emirhancankurt.github.io"||navigator.webdriver)return;
+  try{const d=new Date().toDateString(),k=d+(app()?"+":"");if(localStorage.kd_cnt==k||localStorage.kd_cnt==d+"+")return;
+    const id=localStorage.kd_id||=crypto.randomUUID(),ua=navigator.userAgent,ios=/iphone|ipad/i.test(ua)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
+    const r=await fetch("https://ykrcupkyygqjzphgovki.supabase.co/rest/v1/rpc/wordvolt_ping",{method:"POST",headers:{apikey:"sb_publishable_c6dIxkdyBtZwdhFT57ADCQ_4fDdmcln","Content-Type":"application/json"},body:JSON.stringify({p_id:id,p_installed:app(),p_platform:ios?"ios":/android/i.test(ua)?"android":"computer"})});
+    if(r.ok)localStorage.kd_cnt=k}catch{}}
+setTimeout(count,3000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)count()});
 }

@@ -78,6 +78,7 @@ const GUIDE={
 "Kayıtların ve gizlilik",
 [
 "Kelimelerin, skorların ve günlüğün yalnızca bu cihazda durur. Üyelik yoktur, geliştirici bunları göremez.",
+"Kaç kişinin kullandığını bilmek için günde bir kez isimsiz bir sayım gider: rastgele bir cihaz numarası, cihaz türü ve uygulamanın yüklü olup olmadığı.",
 "Yalnızca şunlar dışarı gönderilir: eklediğin kelimeler ve çevrilecek günlük metni MyMemory'ye, kelimeler ayrıca dictionaryapi.dev'e, kontrol ettirdiğin cümleler LanguageTool'a.",
 "Tarayıcı verilerini silersen kayıtların kaybolur. Telefon değiştirmeden önce Ayarlar'dan <b>Yedek: İndir</b>'e bas."
 ]
@@ -162,6 +163,7 @@ const GUIDE={
 "Your data and privacy",
 [
 "Your words, scores and diary stay on this device. There are no accounts and the developer cannot see them.",
+"To know how many people use the app, an anonymous count is sent once a day: a random device number, the type of device and whether the app is installed.",
 "Only these are sent out: words you add and diary text to translate go to MyMemory, words also go to dictionaryapi.dev, and sentences you check go to LanguageTool.",
 "Clearing your browser data deletes everything. Before you change phones, tap <b>Backup: Download</b> in Settings."
 ]

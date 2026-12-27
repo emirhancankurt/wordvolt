@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Wordvolt istatistik</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"><link rel="stylesheet" href="style.css">
+<style>.big{background:var(--deep);color:#fff;border-radius:28px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px}.big b{display:block;font-size:52px;line-height:1.05;font-weight:800}.big span{color:#d3e6dc}
+.ch{display:flex;align-items:flex-end;gap:5px;height:190px;padding:18px 0 0}.ch div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:13px;font-weight:700;gap:4px}.ch i{width:100%;background:var(--ok);border-radius:6px 6px 0 0;min-height:2px}.ch span{color:var(--mut);font-weight:600}.set .row b{font-size:18px}</style></head><body><main id="view"><h1>Kaç kişi kullanıyor?</h1><p class="mut" id="m">Yükleniyor…</p><div id="o" style="display:grid;gap:18px"></div></main>
+<script>
+const $=i=>document.getElementById(i);
+async function go(){
+  let k=location.hash.slice(1);try{if(k)localStorage.kd_stat=k;else k=localStorage.kd_stat||""}catch{}
+  if(!k){$("m").textContent="Bu sayfa özel linkle açılır.";return}
+  let r;try{r=await fetch("https://ykrcupkyygqjzphgovki.supabase.co/rest/v1/rpc/wordvolt_stats",{method:"POST",headers:{apikey:"sb_publishable_c6dIxkdyBtZwdhFT57ADCQ_4fDdmcln","Content-Type":"application/json"},body:JSON.stringify({p_key:k})})}catch{$("m").textContent="İnternet yok. Bağlanınca sayfayı yenile.";return}
+  if(!r.ok){$("m").textContent="Sayılar açılamadı. Linkin tamamını kullandığından emin ol, sonra yeniden dene.";return}
+  const d=await r.json(),N=x=>Number(x)||0,P=d.platforms||{},D=(d.days||[]).map(x=>({g:+String(x.day).slice(8,10)||0,a:N(x.active),n:N(x.new),i:N(x.installed)})),mx=Math.max(1,...D.map(x=>x.a)),S=k=>D.slice(-7).reduce((t,x)=>t+x[k],0);
+  $("m").textContent="Son güncelleme: "+new Date().toLocaleTimeString("tr",{hour:"2-digit",minute:"2-digit"});
+  $("o").innerHTML=`<section class="big"><div><b>${N(d.total)}</b><span>toplam kullanan</span></div><div><b>${N(d.installed)}</b><span>yükleyen</span></div></section>
+  <div class="nums"><div><b>${N(d.today)}</b>Bugün açan</div><div><b>${N(d.week)}</b>Son 7 günde açan</div><div><b>${S("n")}</b>Son 7 günde yeni</div></div>
+  <h2>Günde kaç kişi açtı?</h2><div class="set"><div class="ch">${D.map(x=>`<div>${x.a||""}<i style="height:${x.a/mx*75}%"></i><span>${x.g}</span></div>`).join("")}</div></div>
+  <h2>Hangi cihazdan?</h2><div class="set">${[["android","Android"],["ios","iPhone / iPad"],["computer","Bilgisayar"]].map(([a,b])=>`<div class="row sp"><span>${b}</span><b>${N(P[a])}</b></div>`).join("")}</div>
+  <button class="btn" onclick="go()">Yenile</button><p class="mut sm">Sayılar kişi değil cihaz sayısıdır. Biri hem telefonda hem laptopta kullanırsa iki sayılır, iPhone'da önce Safari'de açıp sonra yükleyen de iki kez sayılabilir. Yükleyen, uygulamayı simgesinden en az bir kez açan cihazdır.</p>`}
+go();
+</script></body></html>
