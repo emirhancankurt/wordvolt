@@ -13,7 +13,7 @@ const GUIDE={
 [
 "New words",
 [
-"Each card shows the word, its Turkish meaning and example sentences. Tap the speaker to hear it.",
+"Each card shows the word, its Turkish meaning, any synonyms and example sentences. Tap the speaker to hear it.",
 "If it is new, tap <b>Got it, next</b>. If not, tap <b>I already knew this</b> and it won't be asked again."
 ]
 ],

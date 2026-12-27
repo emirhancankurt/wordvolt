@@ -24,8 +24,9 @@ async function lookup(w){
   const ex=M.flatMap(m=>(m?.definitions||[]).map(x=>x?.example)).filter(e=>typeof e=="string"&&e.length<110&&re.test(e)).slice(0,2);
   const ext=await Promise.all(ex.map(tr));
   if(!t&&!M.length)return null;
+  const syn=[...new Set(M.flatMap(m=>[...(m?.synonyms||[]),...(m?.definitions||[]).flatMap(x=>x?.synonyms||[])]))].filter(x=>typeof x=="string"&&x.toLowerCase()!=w.toLowerCase()).slice(0,3).join(", ");
   const same=t.toLowerCase()==w.toLowerCase();
-  return {w,tr:same?"":t.replace(/[.]$/,"").toLocaleLowerCase("tr"),pos:/ /.test(w)?"p":PS[M[0]?.partOfSpeech]||"",ex:ex.map(e=>e.replace(/\*/g,"").replace(re,"*$1*")),ext,tip:""}}
+  return {w,tr:same?"":t.replace(/[.]$/,"").toLocaleLowerCase("tr"),pos:/ /.test(w)?"p":PS[M[0]?.partOfSpeech]||"",ex:ex.map(e=>e.replace(/\*/g,"").replace(re,"*$1*")),ext,syn,tip:""}}
 // dilbilgisi kontrolü
 async function check(w,text){
   const r=await get("https://api.languagetool.org/v2/check",{method:"POST",body:new URLSearchParams({text,language:"en-US",motherTongue:"tr"})});

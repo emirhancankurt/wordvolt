@@ -92,3 +92,4 @@ select{font:inherit;font-size:17px;font-weight:600;color:var(--ink);background:v
 #game .btn:disabled{opacity:.45}#game .foot .row{gap:10px}.mw{display:grid;gap:12px}#game .end>svg{width:80px;height:96px}#game .fire{padding:7px 16px}
 .nums{gap:10px}@media(max-width:380px){nav{padding-inline:4px}h1{font-size:28px}}
 .offl{background:var(--midbg);color:var(--mid);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600}.ug.lv{grid-template-columns:minmax(0,1fr)}.ug.lv button{min-height:76px;font-size:15px;padding:10px 18px;gap:16px}.ug.lv b{min-width:78px}
+.syn{line-height:1.4}.syn .mut{font-size:14px;margin-right:4px}.syn b{font-weight:700;color:var(--ok)}
