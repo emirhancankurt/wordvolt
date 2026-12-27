@@ -33,13 +33,21 @@ async function check(w,text){
   let fixed=text;const m=r.matches.filter(x=>x.replacements?.length).sort((a,b)=>b.offset-a.offset);
   for(const x of m)fixed=fixed.slice(0,x.offset)+x.replacements[0].value+fixed.slice(x.offset+x.length);
   const stem=w.toLowerCase().split(" ")[0].slice(0,4),used=text.toLowerCase().includes(stem);
-  return {ok:!r.matches.length&&used,fixed,note:[used?"":`Cümlende “${w}” geçmiyor gibi görünüyor.`,...r.matches.slice(0,3).map(x=>x.message)].filter(Boolean).join(" ")||"Dilbilgisi hatası bulunmadı."}}
+  return {ok:!r.matches.length&&used,fixed,note:[used?"":KD.L(`Cümlende “${w}” geçmiyor gibi görünüyor.`,`Your sentence does not seem to use “${w}”.`),...r.matches.slice(0,3).map(x=>x.message)].filter(Boolean).join(" ")||KD.L("Dilbilgisi hatası bulunmadı.","No grammar mistakes found.")}}
 const syn=window.speechSynthesis;
 const tts=syn&&window.SpeechSynthesisUtterance?{speak:async(t,o={})=>{syn.cancel();const u=new SpeechSynthesisUtterance(t),v=syn.getVoices().filter(x=>/^en[-_]/i.test(x.lang));u.lang="en-US";u.voice=v.find(x=>/US/.test(x.lang)&&/natural|google|samantha/i.test(x.name))||v.find(x=>/US/.test(x.lang))||v[0]||null;u.rate=(o.rate||1)*.95;syn.speak(u)}}:null;
 let ask=null;const app=()=>matchMedia("(display-mode:standalone)").matches||navigator.standalone===true;
-window.KD_WEB={lookup,check,draft,grammar,tts,change:null,
+window.KD_WEB={lookup,check,cut,draft,grammar,tts,change:null,
   install(){if(app())return "";if(ask)return "button";return /iphone|ipad/i.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1)?"ios":"menu"},
   async go(){const a=ask;ask=null;await a?.prompt();KD_WEB.change?.()}};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;KD_WEB.change?.()});addEventListener("appinstalled",()=>{ask=null;KD_WEB.change?.("done")});
-if("serviceWorker" in navigator&&location.protocol!="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+// Yeni sürüm: sw.js depodaki dosyaları karşılaştırır, değişen varsa haber verir; uygun anda sayfa yenilenir
+let fresh0=false;
+const apply=()=>{if(fresh0&&KD_WEB.idle?.()){fresh0=false;try{sessionStorage.kd_up=1}catch{}location.reload()}};
+KD_WEB.ready=()=>{if(fresh0)setTimeout(apply,300)};
+if("serviceWorker" in navigator&&location.protocol!="file:"){const N=navigator.serviceWorker;let at=Date.now();
+  N.addEventListener("message",e=>{if(e.data=="kd-new"){fresh0=true;setTimeout(apply,300)}});
+  N.register("sw.js",{updateViaCache:"none"}).catch(()=>{});
+  const look=()=>{if(document.hidden)return;apply();if(Date.now()-at<60000)return;at=Date.now();N.ready.then(r=>{r.active?.postMessage("kd-check");r.update().catch(()=>{})})};
+  document.addEventListener("visibilitychange",look);setInterval(look,600000)}
 }

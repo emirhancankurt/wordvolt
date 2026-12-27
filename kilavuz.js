@@ -1,24 +1,171 @@
 // Kullanım kılavuzu: her bölüm [başlık, paragraflar]
 const GUIDE={
-tr:{h:"Kullanım kılavuzu",p:"Günde beş dakika yeter. Önemli olan her gün açman.",s:[
-["Hızlı başlangıç",["Bugün sayfasında <b>Başla</b>'ya bas.","Önce yeni kelimeleri göreceksin, ardından kısa bir test gelecek.","Bitince <b>Tamam</b>'a bas. Yarın tekrar aç."]],
-["Yeni kelime öğrenme",["Kartta kelimeyi, Türkçesini ve iki örnek cümleyi görürsün. Hoparlöre basınca kelime okunur.","Kelime yeniyse <b>Öğrendim, devam</b>'a bas.","Zaten biliyorsan <b>Bunu zaten biliyordum</b>'a bas, bir daha sorulmaz."]],
-["Testler ve tekrar",["Kelimeyi öğrendikçe sorular zorlaşır: önce şıklı sorular, sonra dinleme ve yazma gelir.","Tekrar günü gelen bir kelimeyi doğru bilirsen araları açılır: 1, 3, 7, 16 ve 35 gün.","Yanlış yaparsan kelime ertesi gün yeniden gelir. Hepsi Bugün sayfasındaki <b>Yanıldıklarını çalış</b> bölümünde toplanır."]],
-["Üniteler",["Kelimeler kitabının ünitelerine göre ayrılmıştır. Bir üniteye gir, kelimelere bak, <b>Yeni öğren</b> ya da <b>Test çöz</b>'e bas.","Derste olduğun üniteyi açıp <b>Günlük kelimelerim bu üniteden gelsin</b>'e basarsan günlük kelimeler oradan başlar.","Arama kutusuna İngilizce ya da Türkçe yazabilirsin."]],
-["Kendi kelimelerini ekleme",["<b>Ekle</b> sayfasına bilmediğin kelimeleri virgülle ayırarak yaz.","Anlamı kendiliğinden aranır, bunun için internet gerekir. Çeviri yanlışsa kelimeye dokunup <b>Düzenle</b>'ye bas."]],
-["Cümle yazma",["Bir kelimeye dokun, <b>Cümle yaz</b>'a bas ve cümleni kontrol ettir.","İnternet gerekir. Açıklamalar İngilizcedir ve her hatayı bulamayabilir."]],
-["Günlük",["<b>Günlük</b> sayfasında gününü Türkçe anlat, <b>İngilizce taslağı çıkar</b>'a bas. İnternet gerekir.","Daha doğal ve notlu bir taslak için <b>Claude'a yazdır</b>'ı aç: komutu kopyala, Claude'a gönder, cevabını geri yapıştır.","Yazının içinde <b>Kendin yaz</b>'ı seçip aynı cümleleri kendin İngilizceye çevir. Metinde bilmediğin kelimeye dokunursan kelimelerine eklenir."]],
-["Su sesi",["Bugün sayfasından ya da Ayarlar'dan aç. Dere, yağmur, deniz ve meditasyon sesleri var.","Çalışırken sağ üstteki dalga düğmesiyle açıp kapatabilirsin. Ayarlar'dan ses düzeyini ve kapanma süresini seçersin."]],
-["Yükleme",["<b>Android:</b> Linki Chrome'da aç, <b>Uygulamayı yükle</b>'ye bas.","<b>iPhone:</b> Linki Safari'de aç, Paylaş'a bas, <b>Ana Ekrana Ekle</b>'yi seç."]],
-["Kayıtların ve yedek",["İlerlemen yalnızca bu cihazda durur. Tarayıcı verilerini silersen kaybolur.","Telefon değiştirmeden önce Ayarlar'dan <b>Yedeği indir</b>'e bas, yeni telefonda <b>Yedeği yükle</b>'yi seç."]]]},
-en:{h:"User guide",p:"Five minutes a day is enough. What matters is opening it every day.",s:[
-["Quick start",["On the <b>Bugün</b> (Today) page, tap <b>Başla</b> (Start).","You will see new words first, then a short quiz.","Tap <b>Tamam</b> (Done) when you finish. Come back tomorrow."]],
-["Learning new words",["Each card shows the word, its Turkish meaning and two example sentences. Tap the speaker to hear the word.","If the word is new, tap <b>Öğrendim, devam</b> (Got it, next).","If you already know it, tap <b>Bunu zaten biliyordum</b> (I already knew this) and it won't be asked again."]],
-["Quizzes and review",["Questions get harder as you learn: multiple choice first, then listening and typing.","When a word is due and you answer correctly, the gap grows: 1, 3, 7, 16 and 35 days.","If you get it wrong, the word comes back the next day. You can also find these words under <b>Yanıldıklarını çalış</b> (Practise your mistakes) on the Today page."]],
-["Units",["Words are grouped by the units in your book. Open a unit from <b>Üniteler</b>, then tap <b>Yeni öğren</b> (Learn new) or <b>Test çöz</b> (Take a quiz).","To get your daily words from a unit, open it and tap <b>Günlük kelimelerim bu üniteden gelsin</b> (Use this unit for my daily words).","You can search in English or Turkish."]],
-["Adding your own words",["On the <b>Ekle</b> (Add) page, type the words you don't know, separated by commas.","The meaning is looked up for you, which needs an internet connection. If a translation is wrong, tap the word and choose <b>Düzenle</b> (Edit)."]],
-["Writing sentences",["Tap a word, choose <b>Cümle yaz</b> (Write a sentence) and have your sentence checked.","This needs an internet connection and may not catch every mistake."]],
-["Diary",["On the <b>Günlük</b> (Diary) page, describe your day in Turkish and tap <b>İngilizce taslağı çıkar</b> (Get the English draft). This needs an internet connection.","For a more natural draft with notes, open <b>Claude'a yazdır</b> (Write with Claude): copy the prompt, send it to Claude and paste the answer back.","Inside an entry, choose <b>Kendin yaz</b> (Write it yourself) to translate the same sentences on your own. Tap an unknown word in the text to add it to your words."]],
-["Water sounds",["Turn them on from the Today page or from <b>Ayarlar</b> (Settings). You can choose a stream, rain, the sea or meditation.","While studying, use the wave button at the top right. Volume and the sleep timer are in Settings."]],
-["Installing",["<b>Android:</b> open the link in Chrome and tap <b>Uygulamayı yükle</b> (Install app).","<b>iPhone:</b> open the link in Safari, tap Share, then <b>Add to Home Screen</b>."]],
-["Your data and backup",["Your progress is stored only on this device. Clearing your browser data deletes it.","Before you change phones, tap <b>Yedeği indir</b> (Download backup) in Settings, then <b>Yedeği yükle</b> (Restore backup) on the new phone."]]]}};
+"tr": {
+"h": "Kullanım kılavuzu",
+"p": "Başlıklara dokun, ihtiyacın olanı oku.",
+"s": [
+[
+"Hızlı başlangıç",
+[
+"<b>Bugün</b> sayfasında <b>Başla</b>'ya bas. Önce yeni kelimeleri görürsün, sonra kısa bir test gelir.",
+"Günde beş dakika yeter. Önemli olan her gün açman.",
+"Sağ üstteki <b>EN | TR</b> düğmesi uygulamanın dilini değiştirir."
+]
+],
+[
+"Yeni kelimeler",
+[
+"Kartta kelimeyi, Türkçesini ve iki örnek cümleyi görürsün. Hoparlöre basınca okunur.",
+"Yeniyse <b>Öğrendim, devam</b>'a, biliyorsan <b>Bunu zaten biliyordum</b>'a bas. Bildiğin kelime bir daha sorulmaz."
+]
+],
+[
+"Tekrar nasıl çalışır?",
+[
+"Doğru bildiğin kelime 1, 3, 7, 16 ve 35 gün sonra yeniden gelir. Yanlış yaparsan ertesi gün döner.",
+"Kelimeyi öğrendikçe sorular zorlaşır: önce şıklar, sonra dinleme ve yazma.",
+"Kaçırdıkların Bugün sayfasında <b>Yanıldıklarını çalış</b> altında toplanır."
+]
+],
+[
+"Üniteler",
+[
+"Kelimeler ders kitabının ünitelerine göre ayrılmıştır. Üniteye gir, <b>Yeni öğren</b>, <b>Test çöz</b> ya da o üniteyle oyun oyna.",
+"<b>Günlük kelimelerim bu üniteden gelsin</b>'e basarsan günlük kelimelerin oradan başlar."
+]
+],
+[
+"Oyunlar",
+[
+"<b>Eşleştir:</b> kelimeyi anlamıyla eşle, süreyi kır.",
+"<b>Şimşek Turu:</b> 60 saniyede anlam doğru mu yanlış mı?",
+"<b>Kelime Yağmuru:</b> kelime yere düşmeden anlamını seç.",
+"<b>Harfleri Diz:</b> karışık harflerden kelimeyi kur.",
+"<b>Kelimeyi Bul:</b> pil bitmeden harfleri tahmin et.",
+"<b>Cümle Kur:</b> kelimeleri doğru sıraya koy.",
+"Hangi kelimelerle oynayacağını üstten seçersin. Oyun sonunda kaçırdıklarını tekrar listene ekleyebilir, skorunu paylaşabilirsin."
+]
+],
+[
+"Günlük",
+[
+"Gününü Türkçe anlat, <b>İngilizce taslağı çıkar</b>'a bas. İnternet gerekir ve çeviri kusursuz olmayabilir.",
+"Daha çok öğrenmek için <b>İngilizcesini kendim yazacağım</b>'ı seç, cümlelerini kendin yaz ve kontrol ettir.",
+"Metinde bilmediğin kelimeye dokunursan kelimelerine eklenir."
+]
+],
+[
+"Kendi kelimelerin",
+[
+"Bugün ya da Üniteler sayfasındaki <b>Kelime ekle</b>'ye bas, kelimeleri virgülle ayırarak yaz.",
+"Anlamı internetten aranır. Yanlışsa kelimeye dokunup <b>Düzenle</b>'ye bas."
+]
+],
+[
+"Yükleme",
+[
+"<b>Android:</b> linki Chrome'da aç, <b>Uygulamayı yükle</b>'ye bas.",
+"<b>iPhone:</b> linki Safari'de aç, Paylaş'a bas, <b>Ana Ekrana Ekle</b>'yi seç."
+]
+],
+[
+"Güncellemeler",
+[
+"Yeniden yüklemen gerekmez. Uygulamayı internet varken açtığında yenilikler kendiliğinden gelir."
+]
+],
+[
+"Kayıtların ve gizlilik",
+[
+"Kelimelerin, skorların ve günlüğün yalnızca bu cihazda durur. Üyelik yoktur, geliştirici bunları göremez.",
+"Yalnızca şunlar dışarı gönderilir: eklediğin kelimeler ve çevrilecek günlük metni MyMemory'ye, kelimeler ayrıca dictionaryapi.dev'e, kontrol ettirdiğin cümleler LanguageTool'a.",
+"Tarayıcı verilerini silersen kayıtların kaybolur. Telefon değiştirmeden önce Ayarlar'dan <b>Yedek: İndir</b>'e bas."
+]
+]
+]
+},
+"en": {
+"h": "User guide",
+"p": "Tap a title and read what you need.",
+"s": [
+[
+"Quick start",
+[
+"On the <b>Today</b> page, tap <b>Start</b>. You see new words first, then a short test.",
+"Five minutes a day is enough. What matters is opening it every day.",
+"The <b>EN | TR</b> button at the top right changes the app language."
+]
+],
+[
+"New words",
+[
+"Each card shows the word, its Turkish meaning and two examples. Tap the speaker to hear it.",
+"If it is new, tap <b>Got it, next</b>. If not, tap <b>I already knew this</b> and it won't be asked again."
+]
+],
+[
+"How do reviews work?",
+[
+"A word you get right comes back after 1, 3, 7, 16 and 35 days. A mistake brings it back the next day.",
+"Questions get harder as you learn: choices first, then listening and typing.",
+"Words you miss are under <b>Practise your mistakes</b> on the Today page."
+]
+],
+[
+"Units",
+[
+"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.",
+"Tap <b>Use this unit for my daily words</b> to start your daily words there."
+]
+],
+[
+"Games",
+[
+"<b>Word Match:</b> pair words and meanings against the clock.",
+"<b>Lightning Round:</b> is the meaning true or false? You have 60 seconds.",
+"<b>Word Rain:</b> choose the meaning before the word lands.",
+"<b>Spell It:</b> build the word from mixed letters.",
+"<b>Guess the Word:</b> guess the letters before the battery dies.",
+"<b>Sentence Builder:</b> put the words in the right order.",
+"Choose which words to play with at the top. After a game you can add missed words to your reviews and share your score."
+]
+],
+[
+"Diary",
+[
+"Write about your day in Turkish and tap <b>Get the English draft</b>. It needs internet and the translation may not be perfect.",
+"To learn more, choose <b>I'll write the English myself</b>, write your sentences and have them checked.",
+"Tap a word you don't know in the text to add it to your words."
+]
+],
+[
+"Your own words",
+[
+"Tap <b>Add your own words</b> on the Today or Units page and type words with commas between them.",
+"The meaning is looked up online. If it is wrong, tap the word and choose <b>Edit</b>."
+]
+],
+[
+"Installing",
+[
+"<b>Android:</b> open the link in Chrome and tap <b>Install the app</b>.",
+"<b>iPhone:</b> open the link in Safari, tap Share, then <b>Add to Home Screen</b>."
+]
+],
+[
+"Updates",
+[
+"You never need to install again. New features arrive by themselves when you open the app online."
+]
+],
+[
+"Your data and privacy",
+[
+"Your words, scores and diary stay on this device. There are no accounts and the developer cannot see them.",
+"Only these are sent out: words you add and diary text to translate go to MyMemory, words also go to dictionaryapi.dev, and sentences you check go to LanguageTool.",
+"Clearing your browser data deletes everything. Before you change phones, tap <b>Backup: Download</b> in Settings."
+]
+]
+]
+}
+};

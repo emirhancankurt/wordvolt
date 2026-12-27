@@ -1,9 +1,21 @@
 # Wordvolt
 
-B1-B2 İngilizce için kelime kartları, testler ve aralıklı tekrar. Telefona uygulama olarak kurulur, internetsiz de açılır.
+English words, games and a diary for Turkish students. Installs on phones, works offline, no account.
 
-- Kelimeler `words.js`, örnek cümlelerin Türkçeleri `tr.js` içindedir. Satır sıraları aynı olmalıdır.
-- İlerleme yalnızca kullananın cihazında (localStorage) durur, bu depoya gönderilmez.
-- Bankada olmayan kelimeler MyMemory ve dictionaryapi.dev'e, kontrol edilen cümleler LanguageTool'a gönderilir.
-- Günlük yazıları da cihazda durur. Taslak çıkarılırken metin MyMemory'ye, kontrol edilen cümleler LanguageTool'a gönderilir. Claude ile yazdırmada kullanıcı komutu kendisi kopyalar.
-- Su sesleri `su.js` içinde cihazda üretilir, kayıt dosyası yoktur. Kılavuz metinleri `kilavuz.js` içindedir.
+https://emirhancankurt.github.io/wordvolt/
+
+Made by [Emirhan Cankurt](https://www.linkedin.com/in/emirhan-cankurt-73559a333)
+
+## Güncelleme
+
+`main` dalına gönderilen her değişiklik birkaç dakikada yayına çıkar. Kurulu uygulamalar internet varken açıldığında dosyaları karşılaştırır ve kendini yeniler. Sürüm numarası değiştirmek ya da yeniden kurmak gerekmez. Yeni bir dosya eklenirse `sw.js` içindeki `SHELL` listesine de yazılmalıdır.
+
+## Dosyalar
+
+- `words.js` kelimeler, `tr.js` örnek cümlelerin Türkçeleri. Satır sıraları aynı olmalıdır.
+- `app.js` ekranlar ve tekrar sistemi. Metinler `L("Türkçe","English")` biçimindedir.
+- `games.js` oyunlar, `kilavuz.js` kılavuz, `su.js` su sesleri, `web.js` çeviri, sözlük ve güncelleme.
+
+## Gizlilik
+
+Kelimeler, skorlar ve günlük yalnızca kullanıcının cihazında durur. Eklenen kelimeler ve çevrilecek günlük metni MyMemory'ye, kelimeler dictionaryapi.dev'e, kontrol edilen cümleler LanguageTool'a gönderilir.
