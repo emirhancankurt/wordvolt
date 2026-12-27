@@ -13,7 +13,7 @@ Made by [Emirhan Cankurt](https://www.linkedin.com/in/emirhan-cankurt-73559a333)
 ## Dosyalar
 
 - `words.js` kelimeler, `tr.js` örnek cümlelerin Türkçeleri. Satır sıraları aynı olmalıdır.
-- `app.js` ekranlar ve tekrar sistemi. Metinler `L("Türkçe","English")` biçimindedir.
+- `app.js` ekranlar ve tekrar sistemi. Arayüz İngilizcedir. `L("Türkçe","English")` içinde yalnızca ikinci metin görünür.
 - `games.js` oyunlar, `kilavuz.js` kılavuz, `su.js` su sesleri, `web.js` çeviri, sözlük ve güncelleme.
 
 ## Gizlilik

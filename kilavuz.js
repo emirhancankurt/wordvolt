@@ -1,99 +1,5 @@
-// Kullanım kılavuzu: her bölüm [başlık, paragraflar]
+// User guide: each section is [title, paragraphs]
 const GUIDE={
-"tr": {
-"h": "Kullanım kılavuzu",
-"p": "Başlıklara dokun, ihtiyacın olanı oku.",
-"s": [
-[
-"Hızlı başlangıç",
-[
-"<b>Bugün</b> sayfasında <b>Başla</b>'ya bas. Önce yeni kelimeleri görürsün, sonra kısa bir test gelir.",
-"Günde beş dakika yeter. Önemli olan her gün açman.",
-"Sağ üstteki <b>EN | TR</b> düğmesi uygulamanın dilini değiştirir."
-]
-],
-[
-"Yeni kelimeler",
-[
-"Kartta kelimeyi, Türkçesini ve örnek cümleleri görürsün. Hoparlöre basınca okunur.",
-"Yeniyse <b>Öğrendim, devam</b>'a, biliyorsan <b>Bunu zaten biliyordum</b>'a bas. Bildiğin kelime bir daha sorulmaz."
-]
-],
-[
-"Tekrar nasıl çalışır?",
-[
-"Doğru bildiğin kelime 1, 3, 7, 16 ve 35 gün sonra yeniden gelir. Yanlış yaparsan ertesi gün döner.",
-"Kelimeyi öğrendikçe sorular zorlaşır: önce şıklar, sonra dinleme ve yazma.",
-"Kaçırdıkların Bugün sayfasında <b>Yanıldıklarını çalış</b> altında toplanır."
-]
-],
-[
-"Üniteler",
-[
-"Kelimeler ders kitabının ünitelerine göre ayrılmıştır. Üniteye gir, <b>Yeni öğren</b>, <b>Test çöz</b> ya da o üniteyle oyun oyna.","<b>Seviyen</b> düğmesinden B1, B2 ya da hepsini seç. Günlük yeni kelimeler ve oyunlar buna göre gelir.","Altındaki <b>kelime paketleri</b> konulara ayrılmıştır: ev, sağlık, seyahat, deyimsel fiiller, bağlaçlar ve daha fazlası.",
-"<b>Günlük kelimelerim bu üniteden gelsin</b>'e basarsan günlük kelimelerin oradan başlar."
-]
-],
-[
-"Oyunlar",
-[
-"<b>Eşleştir:</b> kelimeyi anlamıyla eşle, süreyi kır.",
-"<b>Şimşek Turu:</b> 60 saniyede anlam doğru mu yanlış mı?",
-"<b>Kelime Yağmuru:</b> kelime yere düşmeden anlamını seç.",
-"<b>Harfleri Diz:</b> karışık harflerden kelimeyi kur.",
-"<b>Kelimeyi Bul:</b> pil bitmeden harfleri tahmin et.",
-"<b>Cümle Kur:</b> kelimeleri doğru sıraya koy.",
-"Hangi kelimelerle oynayacağını üstten seçersin. Oyun sonunda kaçırdıklarını tekrar listene ekleyebilir, skorunu paylaşabilirsin."
-]
-],
-[
-"Günlük",
-[
-"Gününü Türkçe anlat, <b>İngilizce taslağı çıkar</b>'a bas. İnternet gerekir ve çeviri kusursuz olmayabilir.",
-"Daha çok öğrenmek için <b>İngilizcesini kendim yazacağım</b>'ı seç, cümlelerini kendin yaz ve kontrol ettir.",
-"Metinde bilmediğin kelimeye dokunursan kelimelerine eklenir."
-]
-],
-[
-"Kendi kelimelerin",
-[
-"Bugün ya da Üniteler sayfasındaki <b>Kelime ekle</b>'ye bas, kelimeleri virgülle ayırarak yaz.",
-"Anlamı internetten aranır. Yanlışsa kelimeye dokunup <b>Düzenle</b>'ye bas."
-]
-],
-[
-"Yükleme",
-[
-"<b>Android:</b> linki Chrome'da aç, <b>Uygulamayı yükle</b>'ye bas.",
-"<b>iPhone:</b> linki Safari'de aç, Paylaş'a bas, <b>Ana Ekrana Ekle</b>'yi seç."
-]
-],
-[
-"İnternetsiz kullanım",
-[
-"Bir kez açtıktan sonra kelimeler, testler, tekrarlar ve oyunlar internetsiz çalışır.",
-"İnternetsiz eklediğin kelimelerin anlamı ve günlüğünün İngilizcesi bağlantı gelince kendiliğinden tamamlanır.",
-"Yalnızca cümle kontrolü için internet gerekir."
-]
-],
-[
-"Güncellemeler",
-[
-"Yeniden yüklemen gerekmez. Uygulamayı internet varken açtığında yenilikler kendiliğinden gelir."
-]
-],
-[
-"Kayıtların ve gizlilik",
-[
-"Kelimelerin, skorların ve günlüğün yalnızca bu cihazda durur. Üyelik yoktur, geliştirici bunları göremez.",
-"Kaç kişinin kullandığını bilmek için günde bir kez isimsiz bir sayım gider: rastgele bir cihaz numarası, cihaz türü ve uygulamanın yüklü olup olmadığı.",
-"Yalnızca şunlar dışarı gönderilir: eklediğin kelimeler ve çevrilecek günlük metni MyMemory'ye, kelimeler ayrıca dictionaryapi.dev'e, kontrol ettirdiğin cümleler LanguageTool'a.",
-"Tarayıcı verilerini silersen kayıtların kaybolur. Telefon değiştirmeden önce Ayarlar'dan <b>Yedek: İndir</b>'e bas."
-]
-]
-]
-},
-"en": {
 "h": "User guide",
 "p": "Tap a title and read what you need.",
 "s": [
@@ -101,8 +7,7 @@ const GUIDE={
 "Quick start",
 [
 "On the <b>Today</b> page, tap <b>Start</b>. You see new words first, then a short test.",
-"Five minutes a day is enough. What matters is opening it every day.",
-"The <b>EN | TR</b> button at the top right changes the app language."
+"Five minutes a day is enough. What matters is opening it every day."
 ]
 ],
 [
@@ -123,7 +28,9 @@ const GUIDE={
 [
 "Units",
 [
-"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.","Use <b>Your level</b> to choose B1, B2 or all. Your new daily words and games follow it.","Below them, the <b>word packs</b> are grouped by topic: home, health, travel, phrasal verbs, linking words and more.",
+"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.",
+"Use <b>Your level</b> to choose B1, B2 or all. Your new daily words and games follow it.",
+"Below them, the <b>word packs</b> are grouped by topic: home, health, travel, phrasal verbs, linking words and more.",
 "Tap <b>Use this unit for my daily words</b> to start your daily words there."
 ]
 ],
@@ -185,5 +92,4 @@ const GUIDE={
 ]
 ]
 ]
-}
 };
