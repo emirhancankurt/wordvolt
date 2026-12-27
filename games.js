@@ -13,7 +13,7 @@ const K=()=>window.KD, L=(...a)=>K().L(...a), esc=s=>K().esc(s), sh=a=>K().shuff
 const info=id=>({id,icon:G[id][0],name:L(...G[id][1]),sub:L(...G[id][2])});
 const fx=k=>{if(!K().opt.fx)return;try{ac??=new (window.AudioContext||window.webkitAudioContext)();ac.resume();const t=ac.currentTime;({ok:[[660,0],[990,.08]],no:[[220,0],[170,.1]],tap:[[520,0]],end:[[523,0],[659,.1],[784,.2],[1047,.32]]}[k]).forEach(([f,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.type=k=="no"?"sawtooth":"triangle";o.frequency.value=f;g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(k=="tap"?.05:.11,t+d+.01);g.gain.exponentialRampToValueAtTime(.001,t+d+.2);o.connect(g).connect(ac.destination);o.start(t+d);o.stop(t+d+.22)})}catch{}};
 const buzz=k=>{fx(k);if(k!="tap"&&k!="end")navigator.vibrate?.(k=="ok"?15:[30,40,30])};
-const pool=()=>{const k=K(),s=k.opt.gsrc,l=s=="mine"?k.mine():(k.DECK[s]?k.DECK[s].words:k.ALL).map(w=>k.get(w.id)),seen=new Set();return sh(l).filter(w=>w.tr&&!seen.has(w.tr)&&seen.add(w.tr))};
+const pool=()=>{const k=K(),s=k.opt.gsrc,l=s=="mine"?k.mine():(k.DECK[s]?k.DECK[s].words:k.ALL.filter(w=>k.inLev(k.DECK[w.src]))).map(w=>k.get(w.id)),seen=new Set();return sh(l).filter(w=>w.tr&&!seen.has(w.tr)&&seen.add(w.tr))};
 const one=l=>l.filter(w=>/^[a-z]{4,10}$/.test(w.w));
 const wrong=(w,n,f)=>{const o=[],seen=new Set([w.tr,w.w]);for(const x of sh(K().ALL).sort((a,b)=>(b.pos==w.pos)-(a.pos==w.pos))){if(o.length==n)break;if(seen.has(x.tr)||seen.has(x.w)||K().same(x.tr,w.tr))continue;seen.add(x.tr);o.push(x[f])}return o};
 const LOW=id=>id=="match";
@@ -88,7 +88,7 @@ function intro(){const i=info(S.id);S.wait=true;$("game").innerHTML=top("")+`<di
 function go(){const k=K();S.wait=false;S.t=0;k.opt.gseen={...k.opt.gseen,[S.id]:1};k.saveOpt();M[S.id].draw();last=performance.now();raf=requestAnimationFrame(loop)}
 window.KD_GAME={get on(){return !!S},
   today(){const l=Object.keys(G),d=new Date();return info(l[(d.getDate()+d.getMonth()*3)%l.length])},
-  view(){const k=K(),o=k.opt,s=o.gsrc;return `<label class="mut" for="gsrc">${L("Hangi kelimelerle oynayacaksın?","Which words do you want to play with?")}</label><select id="gsrc"><option value="all">${L("Bütün üniteler","All units")}</option><option value="mine" ${s=="mine"?"selected":""}>${L("Benim kelimelerim","My words")}</option>${Object.values(k.DECK).map(d=>`<option value="${d.id}" ${s==d.id?"selected":""}>${esc(k.uname(d))}</option>`).join("")}</select>
+  view(){const k=K(),o=k.opt,s=o.gsrc;return `<label class="mut" for="gsrc">${L("Hangi kelimelerle oynayacaksın?","Which words do you want to play with?")}</label><select id="gsrc"><option value="all">${L("Seviyemdeki bütün kelimeler","All words in my level")}</option><option value="mine" ${s=="mine"?"selected":""}>${L("Benim kelimelerim","My words")}</option>${Object.values(k.DECK).filter(k.inLev).map(d=>`<option value="${d.id}" ${s==d.id?"selected":""}>${esc(k.uname(d))}</option>`).join("")}</select>
    <div class="gl">${Object.keys(G).map((id,n)=>{const i=info(id),b=o.best[id];return `<button class="gc0 c${n}" data-a="play" data-id="${id}">${i.icon}<b>${i.name}</b><span>${i.sub}</span><em>${b===undefined?L("Henüz oynamadın","Not played yet"):L("Rekor: ","Best: ")+fmt(id,b)}</em></button>`}).join("")}</div>`},
   start(id){if(begin(id))K().to({...K().R(),over:"oyun"})},
   stop(){cancelAnimationFrame(raf);S=null;lock=0;$("game").innerHTML=""},

@@ -30,7 +30,7 @@ const GUIDE={
 [
 "Üniteler",
 [
-"Kelimeler ders kitabının ünitelerine göre ayrılmıştır. Üniteye gir, <b>Yeni öğren</b>, <b>Test çöz</b> ya da o üniteyle oyun oyna.","Altındaki <b>B1 kelime paketleri</b> konulara ayrılmıştır: ev, sağlık, seyahat, deyimsel fiiller, bağlaçlar ve daha fazlası.",
+"Kelimeler ders kitabının ünitelerine göre ayrılmıştır. Üniteye gir, <b>Yeni öğren</b>, <b>Test çöz</b> ya da o üniteyle oyun oyna.","<b>Seviyen</b> düğmesinden B1, B2 ya da hepsini seç. Günlük yeni kelimeler ve oyunlar buna göre gelir.","Altındaki <b>kelime paketleri</b> konulara ayrılmıştır: ev, sağlık, seyahat, deyimsel fiiller, bağlaçlar ve daha fazlası.",
 "<b>Günlük kelimelerim bu üniteden gelsin</b>'e basarsan günlük kelimelerin oradan başlar."
 ]
 ],
@@ -66,6 +66,14 @@ const GUIDE={
 [
 "<b>Android:</b> linki Chrome'da aç, <b>Uygulamayı yükle</b>'ye bas.",
 "<b>iPhone:</b> linki Safari'de aç, Paylaş'a bas, <b>Ana Ekrana Ekle</b>'yi seç."
+]
+],
+[
+"İnternetsiz kullanım",
+[
+"Bir kez açtıktan sonra kelimeler, testler, tekrarlar ve oyunlar internetsiz çalışır.",
+"İnternetsiz eklediğin kelimelerin anlamı ve günlüğünün İngilizcesi bağlantı gelince kendiliğinden tamamlanır.",
+"Yalnızca cümle kontrolü için internet gerekir."
 ]
 ],
 [
@@ -115,7 +123,7 @@ const GUIDE={
 [
 "Units",
 [
-"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.","Below them, the <b>B1 word packs</b> are grouped by topic: home, health, travel, phrasal verbs, linking words and more.",
+"Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.","Use <b>Your level</b> to choose B1, B2 or all. Your new daily words and games follow it.","Below them, the <b>word packs</b> are grouped by topic: home, health, travel, phrasal verbs, linking words and more.",
 "Tap <b>Use this unit for my daily words</b> to start your daily words there."
 ]
 ],
@@ -151,6 +159,14 @@ const GUIDE={
 [
 "<b>Android:</b> open the link in Chrome and tap <b>Install the app</b>.",
 "<b>iPhone:</b> open the link in Safari, tap Share, then <b>Add to Home Screen</b>."
+]
+],
+[
+"Using it offline",
+[
+"After you open it once, words, tests, reviews and games work without internet.",
+"Meanings of words you add offline and your diary translation are filled in when you are connected again.",
+"Only sentence checking needs internet."
 ]
 ],
 [

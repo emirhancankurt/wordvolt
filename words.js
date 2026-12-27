@@ -1221,7 +1221,424 @@ conflict|n|çatışma, anlaşmazlık|They solved the *conflict* peacefully.|Ther
 detective|n|dedektif|The *detective* found the thief.|I love reading *detective* stories.
 impressive|a|etkileyici|Your English is *impressive*.|The castle is really *impressive*.
 opponent|n|rakip|She beat her *opponent* easily.|His *opponent* was much taller.
-ordinary|a|sıradan|It was just an *ordinary* day.|*Ordinary* people did amazing things.`]
+ordinary|a|sıradan|It was just an *ordinary* day.|*Ordinary* people did amazing things.`],
+["kis","Kişilik ve duygular","B2 paketi, 36 kelime",`
+ambitious|a|hırslı, azimli|She is *ambitious* and wants to lead the company.
+arrogant|a|kibirli|He sounds *arrogant* when he talks about his success.
+modest|a|alçakgönüllü|She is very *modest* about her awards.
+stubborn|a|inatçı|My brother is too *stubborn* to apologise.
+sensitive|a|hassas, duyarlı|He is *sensitive* to criticism.
+considerate|a|düşünceli|It was *considerate* of you to call.
+courageous|a|cesur, yürekli|It was a *courageous* decision.
+dedicated|a|kendini adamış|She is a *dedicated* teacher.
+self-confidence|n|özgüven|Sport gave him more *self-confidence*.
+open-minded|a|açık fikirli|Travelling makes you more *open-minded*.
+narrow-minded|a|dar görüşlü|His views are rather *narrow-minded*.
+bad-tempered|a|huysuz|He is *bad-tempered* before his morning coffee.
+absent-minded|a|dalgın|She is so *absent-minded* that she lost her keys twice.
+down-to-earth|a|ayakları yere basan, gösterişsiz|She is famous but very *down-to-earth*.
+optimistic|a|iyimser|I'm *optimistic* about the results.
+pessimistic|a|karamsar|Don't be so *pessimistic* about the future.
+frustrated|a|hayal kırıklığı ve sinir yaşayan|I get *frustrated* when nothing works.
+overwhelmed|a|altında ezilmiş, bunalmış|She felt *overwhelmed* by the amount of work.
+relieved|a|içi rahatlamış|We were *relieved* to hear the good news.
+ashamed|a|utanan|He was *ashamed* of his behaviour.
+homesick|a|memleket özlemi çeken|Many students feel *homesick* at first.
+anxious|a|kaygılı|I always feel *anxious* before a flight.
+furious|a|çok öfkeli|My father was *furious* about the broken window.
+delighted|a|çok memnun|We are *delighted* with your work.
+indifferent|a|kayıtsız|He seemed *indifferent* to our problems.
+sympathy|n|anlayış, şefkat|She showed great *sympathy* when I was ill.
+empathy|n|empati|A good doctor needs *empathy*.
+jealousy|n|kıskançlık|*Jealousy* destroyed their friendship.
+gratitude|n|minnettarlık|I want to express my *gratitude* to my teachers.
+temper|n|öfke, huy|He lost his *temper* during the meeting.
+attitude|n|tutum, tavır|A positive *attitude* helps a lot.
+trait|n|özellik (kişilik)|Honesty is her best *trait*.
+tense|a|gergin|The atmosphere was *tense* before the final.
+impulsive|a|düşünmeden hareket eden|Buying that car was an *impulsive* decision.
+resemble|v|benzemek|She *resembles* her grandmother.
+get on someone's nerves|p|birinin sinirine dokunmak|That noise *gets on my nerves*.`],
+["isd","İş dünyası ve para","B2 paketi, 35 kelime",`
+recruit|v|işe almak|The firm *recruits* fifty engineers a year.
+applicant|n|başvuran, aday|Each *applicant* must send a CV.
+candidate|n|aday|She is the strongest *candidate* for the post.
+resign|v|istifa etmek|The director *resigned* last week.
+dismiss|v|işten çıkarmak|He was *dismissed* for being late.
+promotion|n|terfi, tanıtım|She worked hard for her *promotion*.
+workload|n|iş yükü|My *workload* is heavier this term.
+negotiate|v|pazarlık etmek, görüşmek|They *negotiated* a better price.
+contract|n|sözleşme|Read the *contract* before you sign it.
+entrepreneur|n|girişimci|The young *entrepreneur* started with one shop.
+start-up|n|yeni kurulmuş girişim|They work for a small *start-up*.
+invest|v|yatırım yapmak|The company *invests* in new technology.
+investment|n|yatırım|Education is a good *investment*.
+profit|n|kâr|The shop made a small *profit* this year.
+loss|n|zarar, kayıp|The company announced a big *loss*.
+income|n|gelir|Most of their *income* goes on rent.
+expense|n|gider, masraf|Travel is our biggest *expense*.
+budget|n|bütçe|We have a limited *budget* for the project.
+loan|n|kredi, borç|They took out a *loan* to buy a house.
+debt|n|borç|It took him years to pay off his *debt*.
+tax|n|vergi|You pay *tax* on what you earn.
+currency|n|para birimi|The local *currency* is the yen.
+bankrupt|a|iflas etmiş|The airline went *bankrupt*.
+consumer|n|tüketici|*Consumers* want cheaper products.
+supplier|n|tedarikçi|We changed our steel *supplier*.
+retailer|n|perakendeci|Online *retailers* are growing fast.
+warehouse|n|depo|The parts are kept in a *warehouse*.
+branch|n|şube, dal|The bank has a *branch* near the campus.
+competitor|n|rakip (firma, yarışmacı)|Our main *competitor* lowered its prices.
+target|n|hedef|We reached our sales *target* in May.
+revenue|n|gelir (kurum)|Ticket sales bring in most of the *revenue*.
+guarantee|v|garanti etmek|We can't *guarantee* a seat.
+afford|v|parası yetmek|I can't *afford* a new laptop.
+worth|a|değer, -e değer|The museum is *worth* visiting.
+go out of business|p|(işyeri) kapanmak, batmak|Many small shops *went out of business*.`],
+["ege","Eğitim ve araştırma","B2 paketi, 36 kelime",`
+undergraduate|n|lisans öğrencisi|She is an *undergraduate* at Oxford.
+postgraduate|n|lisansüstü öğrencisi|The course is only for *postgraduates*.
+faculty|n|fakülte|The engineering *faculty* has new labs.
+curriculum|n|müfredat|Coding is now part of the *curriculum*.
+thesis|n|tez|He is writing his *thesis* on batteries.
+tuition fee|n|öğrenim ücreti|*Tuition fees* have gone up this year.
+enrol|v|kaydolmak|She *enrolled* on a design course.
+seminar|n|seminer|We discussed the article in the *seminar*.
+literacy|n|okuryazarlık|The project improves *literacy* in villages.
+hypothesis|n|hipotez|The results support our *hypothesis*.
+theory|n|kuram, teori|The *theory* explains how planets move.
+survey|n|anket|The *survey* included a thousand people.
+finding|n|bulgu|The *findings* were published last month.
+conclusion|n|sonuç|What is the *conclusion* of the study?
+source|n|kaynak|Always name your *sources* in an essay.
+reference|n|kaynakça girişi, referans|Add a list of *references* at the end.
+outline|n|taslak, ana hat|Write an *outline* before the essay.
+paragraph|n|paragraf|Each *paragraph* needs one main idea.
+statement|n|ifade, açıklama|Is this *statement* true or false?
+analysis|n|analiz, çözümleme|The report gives a detailed *analysis*.
+statistics|n|istatistik(ler)|*Statistics* show that sales are falling.
+sample|n|örnek, numune|They tested a *sample* of the water.
+method|n|yöntem|This *method* saves a lot of time.
+field|n|alan|She is an expert in her *field*.
+approach|n|yaklaşım|We need a new *approach* to the problem.
+criticism|n|eleştiri|He accepts *criticism* well.
+debate|n|tartışma, münazara|There was a long *debate* about the plan.
+concept|n|kavram|The *concept* is easy to understand.
+insight|n|kavrayış, içgörü|The book gives an *insight* into Roman life.
+expertise|n|uzmanlık|We need someone with technical *expertise*.
+gifted|a|üstün yetenekli|It is a school for *gifted* children.
+compulsory|a|zorunlu|English is *compulsory* in the first year.
+optional|a|seçmeli, isteğe bağlı|The last question is *optional*.
+drop a class|p|dersi bırakmak|You can *drop a class* in the first two weeks.
+fall behind|v|geride kalmak|I *fell behind* when I was ill.
+catch up|v|arayı kapatmak, yetişmek|I need a week to *catch up* on the lessons.`],
+["top","Toplum, hukuk ve haberler","B2 paketi, 36 kelime",`
+authority|n|yetki, yetkili makam|The police have the *authority* to stop cars.
+policy|n|politika, ilke|The school has a strict phone *policy*.
+minister|n|bakan|The *minister* answered the questions.
+democracy|n|demokrasi|Free elections are the basis of *democracy*.
+inequality|n|eşitsizlik|*Inequality* between rich and poor is growing.
+discrimination|n|ayrımcılık|The law protects workers from *discrimination*.
+human rights|n|insan hakları|They work for *human rights*.
+immigrant|n|göçmen|Many *immigrants* opened small businesses.
+refugee|n|mülteci|The *refugees* needed food and shelter.
+minority|n|azınlık|Only a small *minority* disagreed.
+majority|n|çoğunluk|The *majority* voted yes.
+protest|n|protesto|Thousands joined the *protest*.
+demonstration|n|gösteri|The *demonstration* was peaceful.
+court case|n|dava|The *court case* lasted two years.
+judge|n|yargıç|The *judge* listened to both sides.
+lawyer|n|avukat|You should talk to a *lawyer*.
+witness|n|tanık|A *witness* saw the whole accident.
+victim|n|kurban, mağdur|The *victims* of the flood received help.
+suspect|n|şüpheli|The police questioned the *suspect*.
+sentence to|v|(cezaya) çarptırmak|He was *sentenced to* two years in prison.
+fine|n|para cezası|I got a *fine* for parking here.
+innocent|a|masum, suçsuz|She says she is *innocent*.
+burglary|n|ev soygunu|There was a *burglary* in our street.
+fraud|n|dolandırıcılık|Online *fraud* is increasing.
+violence|n|şiddet|The film contains scenes of *violence*.
+commit a crime|p|suç işlemek|He never *committed a crime*.
+ban|v|yasaklamak|They *banned* cars from the city centre.
+permit|v|izin vermek|Smoking is not *permitted* here.
+bias|n|ön yargı, taraflılık|The article shows a clear *bias*.
+prejudice|n|ön yargı|Travelling helps to fight *prejudice*.
+coverage|n|(medyada) yer verilme|The match got a lot of TV *coverage*.
+source of income|n|gelir kaynağı|Tourism is their main *source of income*.
+rumour|n|söylenti|It's only a *rumour*, don't believe it.
+controversial|a|tartışmalı|It was a *controversial* decision.
+welfare|n|refah, sosyal yardım|The charity works for child *welfare*.
+volunteer work|n|gönüllü çalışma|*Volunteer work* looks good on a CV.`],
+["cev","Çevre ve bilim","B2 paketi, 36 kelime",`
+ecosystem|n|ekosistem|Plastic harms the whole *ecosystem*.
+habitat|n|yaşam alanı|The forest is the *habitat* of many birds.
+extinct|a|nesli tükenmiş|Dinosaurs have been *extinct* for millions of years.
+biodiversity|n|biyolojik çeşitlilik|Rainforests have great *biodiversity*.
+renewable|a|yenilenebilir|Wind is a *renewable* source of energy.
+fossil fuel|n|fosil yakıt|Coal is a *fossil fuel*.
+carbon footprint|n|karbon ayak izi|Flying less reduces your *carbon footprint*.
+greenhouse gas|n|sera gazı|Methane is a *greenhouse gas*.
+emission|n|salım, emisyon|Electric cars produce fewer *emissions*.
+deforestation|n|ormansızlaşma|*Deforestation* is a serious problem in the Amazon.
+conservation|n|koruma (doğa)|She works in wildlife *conservation*.
+contaminate|v|kirletmek, bulaştırmak|Chemicals *contaminated* the water.
+toxic|a|zehirli|The smoke was *toxic*.
+famine|n|kıtlık|The war caused a *famine*.
+volcano|n|yanardağ|The *volcano* could erupt again.
+erupt|v|(yanardağ) patlamak|Etna *erupted* last night.
+hurricane|n|kasırga|The *hurricane* hit the coast at midnight.
+disaster relief|n|afet yardımı|They collected money for *disaster relief*.
+gravity|n|yer çekimi|*Gravity* pulls everything towards the ground.
+particle|n|parçacık|Dust *particles* floated in the light.
+substance|n|madde|This *substance* burns easily.
+liquid|n|sıvı|Pour the *liquid* into a glass.
+solid|a|katı, sağlam|Ice is water in *solid* form.
+surface|n|yüzey|The *surface* of the lake was frozen.
+layer|n|katman|The ozone *layer* protects us from the sun.
+cell|n|hücre|Every living thing is made of *cells*.
+gene|n|gen|This *gene* controls eye colour.
+organism|n|organizma, canlı|Bacteria are tiny *organisms*.
+evolve|v|evrimleşmek, gelişmek|Languages *evolve* over time.
+absorb|v|emmek, içine çekmek|Plants *absorb* water through their roots.
+dissolve|v|çözünmek|Sugar *dissolves* in hot water.
+expose|v|maruz bırakmak, açığa çıkarmak|Don't *expose* your skin to strong sun.
+observe|v|gözlemlemek|We *observed* the birds for an hour.
+breakthrough|n|çığır açan gelişme|It was a *breakthrough* in cancer research.
+threat|n|tehdit|Plastic is a *threat* to sea life.
+abundant|a|bol|Fish are *abundant* in this lake.`],
+["tek","Teknoloji ve mühendislik","B2 paketi, 39 kelime",`
+artificial intelligence|n|yapay zekâ|*Artificial intelligence* is changing many jobs.
+cutting-edge|a|son teknoloji|The lab has *cutting-edge* equipment.
+innovation|n|yenilik|The company is known for *innovation*.
+prototype|n|ilk örnek, prototip|We built a *prototype* in two weeks.
+manufacture|v|(fabrikada) üretmek|They *manufacture* parts for planes.
+assemble|v|montajını yapmak, birleştirmek|We *assembled* the frame by hand.
+component|n|parça, bileşen|Every *component* was tested twice.
+bolt|n|cıvata|Tighten the *bolts* before the test.
+screw|n|vida|One *screw* is missing.
+drill|v|delmek (matkapla)|*Drill* two holes in the plate.
+bearing|n|rulman|The *bearing* makes the wheel turn smoothly.
+gear|n|dişli, vites|The *gears* need oil.
+brake|n|fren|Check the *brakes* before you drive.
+suspension|n|süspansiyon|The car's *suspension* is too soft.
+friction|n|sürtünme|Oil reduces *friction*.
+force|n|kuvvet|Calculate the *force* on the beam.
+pressure|n|basınç, baskı|The tyre *pressure* is low.
+torque|n|tork, dönme momenti|This motor produces more *torque*.
+velocity|n|hız (yönlü)|The rocket reached a high *velocity*.
+acceleration|n|ivme, hızlanma|The *acceleration* of the car is impressive.
+load|n|yük|The bridge can carry a heavy *load*.
+durable|a|dayanıklı|We need a light but *durable* material.
+lightweight|a|hafif|Aluminium is a *lightweight* metal.
+weld|v|kaynak yapmak|He *welded* the two pipes together.
+aluminium|n|alüminyum|The body is made of *aluminium*.
+wire|n|tel, kablo|The red *wire* goes to the battery.
+circuit|n|devre|There is a problem in the *circuit*.
+sensor|n|sensör, algılayıcı|The *sensor* measures the temperature.
+simulation|n|benzetim, simülasyon|We ran a *simulation* before the test.
+blueprint|n|teknik çizim, plan|The *blueprint* shows every detail.
+specification|n|teknik özellik, şartname|The part does not meet the *specification*.
+maintenance|n|bakım|The machine needs regular *maintenance*.
+malfunction|n|arıza|A *malfunction* stopped the line.
+precise|a|kesin, hassas|We need *precise* measurements.
+adjust|v|ayarlamak|*Adjust* the seat to your height.
+operate|v|çalıştırmak, işletmek|Do you know how to *operate* this machine?
+automated|a|otomatikleştirilmiş|The whole process is *automated*.
+up-to-date|a|güncel|Keep your software *up-to-date*.
+data breach|n|veri sızıntısı|The *data breach* affected millions of users.`],
+["afi","Akademik fiiller","B2 paketi, 47 kelime",`
+acquire|v|edinmek, kazanmak|Children *acquire* language quickly.
+adapt|v|uyum sağlamak, uyarlamak|She *adapted* to her new life.
+analyse|v|analiz etmek|We *analysed* the test results.
+approve|v|onaylamak|The board *approved* the plan.
+assess|v|değerlendirmek|Teachers *assess* the projects in May.
+associate|v|ilişkilendirmek|I *associate* this smell with summer.
+clarify|v|açıklığa kavuşturmak|Could you *clarify* the last point?
+combine|v|birleştirmek|The course *combines* theory and practice.
+compensate|v|telafi etmek|Nothing can *compensate* for lost time.
+conduct|v|yürütmek (araştırma)|They *conducted* an experiment.
+confirm|v|doğrulamak, onaylamak|Please *confirm* your booking by email.
+consist of|v|-den oluşmak|The team *consists of* six people.
+convince|v|ikna etmek|He *convinced* me to join.
+define|v|tanımlamak|How do you *define* success?
+demonstrate|v|göstermek, kanıtlamak|She *demonstrated* how the machine works.
+determine|v|belirlemek|Price *determines* what people buy.
+distinguish|v|ayırt etmek|It's hard to *distinguish* the twins.
+distribute|v|dağıtmak|Volunteers *distributed* food.
+eliminate|v|ortadan kaldırmak, elemek|We *eliminated* the weak ideas.
+emphasise|v|vurgulamak|The report *emphasises* safety.
+enable|v|olanak sağlamak|The app *enables* users to learn offline.
+ensure|v|sağlamak, garantiye almak|*Ensure* that all doors are closed.
+evaluate|v|değerlendirmek|We need to *evaluate* the risks.
+exceed|v|aşmak|Do not *exceed* the speed limit.
+exclude|v|dışarıda tutmak|The price *excludes* tax.
+fulfil|v|yerine getirmek|He *fulfilled* his promise.
+generate|v|üretmek|The panels *generate* enough power for a house.
+highlight|v|öne çıkarmak, vurgulamak|The study *highlights* the need for change.
+identify|v|belirlemek, tanımlamak|First, *identify* the problem.
+illustrate|v|örnekle açıklamak|This graph *illustrates* the increase.
+imply|v|ima etmek|Are you *implying* that I lied?
+interpret|v|yorumlamak|People *interpret* the poem differently.
+involve|v|içermek, gerektirmek|The job *involves* a lot of travel.
+justify|v|haklı göstermek|Can you *justify* the cost?
+modify|v|değiştirmek, uyarlamak|We *modified* the design slightly.
+monitor|v|izlemek, takip etmek|Doctors *monitored* her heart all night.
+obtain|v|elde etmek|You must *obtain* permission first.
+perceive|v|algılamak|We *perceive* colours in different ways.
+predict|v|tahmin etmek, öngörmek|Nobody can *predict* the future.
+propose|v|önermek|He *proposed* a new solution.
+pursue|v|peşinden gitmek|She moved to Berlin to *pursue* her dream.
+restrict|v|kısıtlamak|The school *restricts* phone use.
+retain|v|korumak, elde tutmak|Repetition helps you *retain* new words.
+summarise|v|özetlemek|*Summarise* the text in fifty words.
+transform|v|dönüştürmek|The internet *transformed* our lives.
+undergo|v|geçirmek (süreç, işlem)|The building will *undergo* repairs.
+verify|v|doğrulamak|Please *verify* your email address.`],
+["sif","İleri sıfatlar ve zarflar","B2 paketi, 49 kelime",`
+adequate|a|yeterli|The lighting is not *adequate* for reading.
+appropriate|a|uygun|Those shoes are not *appropriate* for hiking.
+astonishing|a|hayret verici|She made *astonishing* progress.
+beneficial|a|yararlı|Sleep is *beneficial* for memory.
+capable of|p|-e yeteneği olan|He is *capable of* great things.
+complex|a|karmaşık|The human brain is very *complex*.
+comprehensive|a|kapsamlı|It is a *comprehensive* guide to the city.
+consistent|a|tutarlı|Be *consistent* and study every day.
+contemporary|a|çağdaş|I like *contemporary* art.
+costly|a|pahalıya mal olan|It was a *costly* mistake.
+critical|a|kritik, eleştirel|The next two days are *critical*.
+desperate|a|çaresiz, umutsuz|They were *desperate* for help.
+distinct|a|belirgin, ayrı|There is a *distinct* smell of smoke.
+domestic|a|ev içi, yurt içi|*Domestic* flights leave from terminal one.
+effective|a|etkili|Short breaks are an *effective* way to study.
+enormous|a|devasa|They live in an *enormous* house.
+excessive|a|aşırı|*Excessive* noise can damage your ears.
+frequent|a|sık|There are *frequent* buses to the airport.
+genuine|a|gerçek, içten|Her surprise was *genuine*.
+harsh|a|sert, acımasız|Winters are *harsh* in the east.
+initial|a|ilk, başlangıçtaki|My *initial* reaction was fear.
+intense|a|yoğun, şiddetli|The training was *intense*.
+legal|a|yasal|Is it *legal* to camp here?
+mature|a|olgun|She is very *mature* for her age.
+mutual|a|karşılıklı|Friendship needs *mutual* respect.
+numerous|a|çok sayıda|There are *numerous* ways to do it.
+odd|a|tuhaf, tek (sayı)|I heard an *odd* noise.
+permanent|a|kalıcı|She is looking for a *permanent* job.
+rapid|a|hızlı|The city saw *rapid* growth.
+remarkable|a|dikkate değer|He has a *remarkable* memory.
+remote|a|uzak, ücra|They live in a *remote* village.
+rough|a|pürüzlü, kabataslak|This is only a *rough* plan.
+sophisticated|a|gelişmiş, sofistike|The robot uses *sophisticated* software.
+stable|a|istikrarlı, sabit|Prices are *stable* this year.
+sufficient|a|yeterli|We don't have *sufficient* time.
+superior|a|üstün|This model is *superior* to the old one.
+tough|a|zorlu, sert|It was a *tough* match.
+unique|a|eşsiz|Every fingerprint is *unique*.
+vital|a|hayati|Water is *vital* for life.
+approximately|a|yaklaşık olarak|The trip takes *approximately* two hours.
+barely|a|zar zor, ancak|I could *barely* hear him.
+constantly|a|sürekli|He is *constantly* checking his phone.
+deliberately|a|kasten|She *deliberately* ignored me.
+frequently|a|sık sık|This error happens *frequently*.
+merely|a|yalnızca|It was *merely* a joke.
+precisely|a|tam olarak|The train left at *precisely* nine.
+relatively|a|nispeten|The test was *relatively* easy.
+steadily|a|istikrarlı biçimde|Her English is improving *steadily*.
+thoroughly|a|baştan sona, iyice|Read the rules *thoroughly*.`],
+["phb","B2 deyimsel fiiller","B2 paketi, 49 kelime",`
+account for|v|açıklamak, oluşturmak|Exports *account for* half of the income.
+back up|v|desteklemek, yedeklemek|*Back up* your files every week.
+break out|v|(savaş, yangın) patlak vermek|A fire *broke out* in the kitchen.
+break into|v|zorla girmek|Someone *broke into* our car.
+bring about|v|yol açmak|The law *brought about* many changes.
+call off|v|iptal etmek|They *called off* the match.
+call for|v|gerektirmek, talep etmek|This situation *calls for* quick action.
+carry out|v|gerçekleştirmek, uygulamak|They *carried out* a safety test.
+catch on|v|tutulmak, yaygınlaşmak|The new app *caught on* quickly.
+come down with|v|(hastalığa) yakalanmak|I'm *coming down with* a cold.
+come up|v|ortaya çıkmak, gündeme gelmek|Something has *come up*, I can't join you.
+count on|v|güvenmek, bel bağlamak|You can *count on* me.
+do without|v|-siz idare etmek|I can't *do without* my phone.
+draw up|v|(plan, belge) hazırlamak|We *drew up* a contract.
+face up to|v|yüzleşmek|You must *face up to* the truth.
+fall apart|v|dağılmak, parçalanmak|My old shoes are *falling apart*.
+fall through|v|(plan) suya düşmek|Our holiday plans *fell through*.
+get across|v|anlatabilmek|He couldn't *get* his idea *across*.
+get away with|v|cezasız kurtulmak|He cheated and *got away with* it.
+get by|v|idare etmek, geçinmek|I speak enough German to *get by*.
+get through|v|atlatmak, bitirmek|We *got through* a difficult year.
+give in|v|boyun eğmek, pes etmek|She finally *gave in* and said yes.
+go through|v|(zor bir şey) yaşamak|They are *going through* a hard time.
+hold back|v|geride tutmak, çekinmek|Don't *hold back*, tell me the truth.
+hold up|v|geciktirmek|The traffic *held* us *up*.
+lay off|v|(ekonomik nedenle) işten çıkarmak|The factory *laid off* sixty workers.
+leave behind|v|geride bırakmak|I *left* my umbrella *behind* on the bus.
+live up to|v|(beklentiyi) karşılamak|The film didn't *live up to* my expectations.
+look down on|v|küçümsemek|Never *look down on* anyone.
+look into|v|araştırmak, incelemek|We will *look into* the problem.
+make out|v|zar zor seçmek, anlamak|I can't *make out* his handwriting.
+make up for|v|telafi etmek|I'll *make up for* the lost time.
+narrow down|v|(seçenekleri) azaltmak|We *narrowed* the list *down* to three.
+opt for|v|-i seçmek|Most students *opted for* the online course.
+pay off|v|karşılığını vermek, borcu kapatmak|Your hard work will *pay off*.
+phase out|v|kademeli olarak kaldırmak|They will *phase out* plastic bags.
+put forward|v|öne sürmek|She *put forward* an interesting idea.
+put up with|v|katlanmak|I can't *put up with* this noise.
+rely on|v|güvenmek, bağlı olmak|Many people *rely on* public transport.
+rule out|v|ihtimal dışı bırakmak|The police *ruled out* murder.
+run through|v|üzerinden geçmek|Let's *run through* the plan once more.
+set aside|v|bir kenara ayırmak|*Set aside* an hour a day for reading.
+settle down|v|yerleşmek, düzen kurmak|They *settled down* in a small town.
+stand for|v|(kısaltma) anlamına gelmek|What does NASA *stand for*?
+stand out|v|göze çarpmak|Her design *stood out* from the others.
+stick to|v|bağlı kalmak|*Stick to* the plan.
+take on|v|üstlenmek, işe almak|She *took on* too much work.
+wind up|v|sonunda ... bulmak kendini|We *wound up* in the wrong city.
+wipe out|v|yok etmek, silmek|The disease *wiped out* whole villages.`],
+["bag","B2 bağlaçlar ve eşdizimler","B2 paketi, 44 kelime",`
+furthermore|a|ayrıca, üstelik|It is cheap. *Furthermore*, it lasts longer.
+consequently|a|sonuç olarak|He was late and *consequently* missed the exam.
+in contrast|p|buna karşılık|The north is wet. *In contrast*, the south is dry.
+in spite of|p|-e rağmen|We went out *in spite of* the rain.
+due to|p|-den dolayı|The flight was cancelled *due to* fog.
+owing to|p|nedeniyle|*Owing to* a strike, there are no trains.
+regardless of|p|-e bakılmaksızın|Everyone can join *regardless of* age.
+in terms of|p|açısından|*In terms of* price, this one is better.
+with regard to|p|ile ilgili olarak|I'm writing *with regard to* your advert.
+provided that|p|şartıyla|You can go *provided that* you finish your homework.
+otherwise|a|yoksa, aksi hâlde|Hurry up, *otherwise* we'll be late.
+meanwhile|a|bu sırada|I cooked. *Meanwhile*, he set the table.
+likewise|a|aynı şekilde|She helped me, and I did *likewise*.
+nonetheless|a|yine de|It was risky. *Nonetheless*, they tried.
+thus|a|böylece, bu nedenle|It is lighter and *thus* faster.
+hence|a|bu yüzden|He grew up in Rome, *hence* his Italian.
+to sum up|p|özetlemek gerekirse|*To sum up*, the project was a success.
+on behalf of|p|adına|I'm speaking *on behalf of* the team.
+in favour of|p|-den yana|Most people are *in favour of* the plan.
+as far as I know|p|bildiğim kadarıyla|*As far as I know*, the shop is closed.
+in the long run|p|uzun vadede|It saves money *in the long run*.
+to some extent|p|bir dereceye kadar|I agree with you *to some extent*.
+under pressure|p|baskı altında|She works well *under pressure*.
+at risk|p|risk altında|Many animals are *at risk*.
+by far|p|açık ara|This is *by far* the best film.
+bear in mind|p|aklında bulundurmak|*Bear in mind* that the shop closes early.
+take into account|p|hesaba katmak|We must *take* the cost *into account*.
+take advantage of|p|-den yararlanmak|*Take advantage of* the free lessons.
+take for granted|p|kıymetini bilmemek, olağan saymak|Don't *take* your health *for granted*.
+make a difference|p|fark yaratmak|Small steps can *make a difference*.
+make progress|p|ilerleme kaydetmek|You are *making progress* every week.
+play a role|p|rol oynamak|Diet *plays a role* in health.
+draw a conclusion|p|sonuç çıkarmak|It's too early to *draw a conclusion*.
+raise awareness|p|farkındalık yaratmak|The campaign *raises awareness* of the problem.
+meet a deadline|p|son teslim tarihine yetişmek|We worked all night to *meet the deadline*.
+reach an agreement|p|anlaşmaya varmak|They finally *reached an agreement*.
+have an impact on|p|üzerinde etkisi olmak|Stress *has an impact on* sleep.
+gain experience|p|deneyim kazanmak|I want to *gain experience* abroad.
+lose track of time|p|zamanın nasıl geçtiğini anlamamak|I *lost track of time* while reading.
+once in a while|p|arada bir|We eat out *once in a while*.
+sooner or later|p|er ya da geç|He will find out *sooner or later*.
+a piece of cake|p|çok kolay iş, çocuk oyuncağı|The exam was *a piece of cake*.
+get the hang of|p|işin püf noktasını kavramak|You'll soon *get the hang of* it.
+the tip of the iceberg|p|buz dağının görünen kısmı|These problems are only *the tip of the iceberg*.`]
 ];
 const DECKS = RAW.map(([id, name, topic, t]) => ({ id, name, topic, words: t.trim().split("\n").map(l => {
   const [w, pos, tr, ...ex] = l.split("|"); return { w, pos, tr, ex, src: id }; }) }));

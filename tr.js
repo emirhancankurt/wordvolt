@@ -1200,6 +1200,413 @@ Anlaşmazlığı barışçıl biçimde çözdüler.|Kardeşler arasında sık s�
 Dedektif hırsızı buldu.|Dedektif hikâyeleri okumaya bayılırım.
 İngilizcen etkileyici.|Kale gerçekten etkileyici.
 Rakibini kolayca yendi.|Rakibi çok daha uzundu.
-Sıradan bir gündü.|Sıradan insanlar inanılmaz şeyler yaptı.`};
+Sıradan bir gündü.|Sıradan insanlar inanılmaz şeyler yaptı.`,
+kis:`Hırslı biri ve şirketi yönetmek istiyor.
+Başarısından söz ederken kibirli görünüyor.
+Ödülleri konusunda çok alçakgönüllüdür.
+Kardeşim özür dileyemeyecek kadar inatçı.
+Eleştiriye karşı hassastır.
+Araman düşünceliydi.
+Cesur bir karardı.
+Kendini işine adamış bir öğretmendir.
+Spor ona daha fazla özgüven kazandırdı.
+Seyahat etmek insanı daha açık fikirli yapar.
+Görüşleri oldukça dar.
+Sabah kahvesini içmeden huysuz olur.
+O kadar dalgın ki anahtarlarını iki kez kaybetti.
+Ünlü ama çok mütevazı biri.
+Sonuçlar konusunda iyimserim.
+Gelecek konusunda bu kadar karamsar olma.
+Hiçbir şey yürümeyince sinirim bozulur.
+İşin çokluğundan bunaldı.
+İyi haberi duyunca içimiz rahatladı.
+Davranışından utanıyordu.
+Birçok öğrenci başta evini özler.
+Uçuştan önce hep kaygılanırım.
+Babam kırık cama çok öfkelendi.
+Çalışmanızdan çok memnunuz.
+Sorunlarımıza kayıtsız görünüyordu.
+Ben hastayken bana büyük anlayış gösterdi.
+İyi bir doktorun empatiye ihtiyacı vardır.
+Kıskançlık arkadaşlıklarını bitirdi.
+Öğretmenlerime minnettarlığımı ifade etmek istiyorum.
+Toplantı sırasında öfkesine hâkim olamadı.
+Olumlu bir tutum çok işe yarar.
+Dürüstlük onun en iyi özelliğidir.
+Finalden önce hava gergindi.
+O arabayı almak düşünmeden verilmiş bir karardı.
+Büyükannesine benziyor.
+O ses sinirime dokunuyor.`,
+isd:`Firma yılda elli mühendis işe alıyor.
+Her aday bir özgeçmiş göndermeli.
+Bu görev için en güçlü aday o.
+Müdür geçen hafta istifa etti.
+Geç kaldığı için işten çıkarıldı.
+Terfisi için çok çalıştı.
+Bu dönem iş yüküm daha ağır.
+Daha iyi bir fiyat için pazarlık ettiler.
+İmzalamadan önce sözleşmeyi oku.
+Genç girişimci tek dükkânla başladı.
+Küçük bir girişimde çalışıyorlar.
+Şirket yeni teknolojiye yatırım yapıyor.
+Eğitim iyi bir yatırımdır.
+Dükkân bu yıl küçük bir kâr etti.
+Şirket büyük bir zarar açıkladı.
+Gelirlerinin çoğu kiraya gidiyor.
+En büyük giderimiz seyahat.
+Proje için sınırlı bir bütçemiz var.
+Ev almak için kredi çektiler.
+Borcunu ödemesi yıllar sürdü.
+Kazandığın para için vergi ödersin.
+Yerel para birimi yendir.
+Havayolu şirketi iflas etti.
+Tüketiciler daha ucuz ürünler istiyor.
+Çelik tedarikçimizi değiştirdik.
+İnternet perakendecileri hızla büyüyor.
+Parçalar bir depoda tutuluyor.
+Bankanın kampüsün yakınında bir şubesi var.
+Ana rakibimiz fiyatlarını düşürdü.
+Satış hedefimize mayısta ulaştık.
+Gelirin çoğunu bilet satışları sağlıyor.
+Yer garantisi veremeyiz.
+Yeni bir dizüstüne param yetmez.
+Müze gezmeye değer.
+Birçok küçük dükkân kapandı.`,
+ege:`Oxford'da lisans öğrencisi.
+Kurs yalnızca lisansüstü öğrencileri için.
+Mühendislik fakültesinin yeni laboratuvarları var.
+Kodlama artık müfredatın bir parçası.
+Tezini piller üzerine yazıyor.
+Öğrenim ücretleri bu yıl arttı.
+Bir tasarım kursuna kaydoldu.
+Makaleyi seminerde tartıştık.
+Proje köylerde okuryazarlığı geliştiriyor.
+Sonuçlar hipotezimizi destekliyor.
+Kuram gezegenlerin nasıl hareket ettiğini açıklıyor.
+Ankete bin kişi katıldı.
+Bulgular geçen ay yayımlandı.
+Çalışmanın sonucu ne?
+Bir denemede kaynaklarını her zaman belirt.
+Sonuna bir kaynakça ekle.
+Denemeden önce bir taslak yaz.
+Her paragrafın tek bir ana fikri olmalı.
+Bu ifade doğru mu yanlış mı?
+Rapor ayrıntılı bir analiz sunuyor.
+İstatistikler satışların düştüğünü gösteriyor.
+Sudan alınan bir numuneyi test ettiler.
+Bu yöntem çok zaman kazandırıyor.
+Alanında uzmandır.
+Soruna yeni bir yaklaşım gerekiyor.
+Eleştiriyi olgunlukla karşılar.
+Plan hakkında uzun bir tartışma oldu.
+Kavramı anlamak kolay.
+Kitap Roma yaşamına ışık tutuyor.
+Teknik uzmanlığı olan birine ihtiyacımız var.
+Üstün yetenekli çocuklar için bir okul.
+İngilizce birinci yılda zorunlu.
+Son soru isteğe bağlı.
+İlk iki haftada bir dersi bırakabilirsin.
+Hastayken geride kaldım.
+Derslerde arayı kapatmak için bir haftam lazım.`,
+top:`Polisin araçları durdurma yetkisi var.
+Okulun katı bir telefon politikası var.
+Bakan soruları yanıtladı.
+Özgür seçimler demokrasinin temelidir.
+Zengin ve yoksul arasındaki eşitsizlik büyüyor.
+Yasa çalışanları ayrımcılıktan korur.
+İnsan hakları için çalışıyorlar.
+Birçok göçmen küçük işletmeler açtı.
+Mültecilerin yiyecek ve barınağa ihtiyacı vardı.
+Yalnızca küçük bir azınlık karşı çıktı.
+Çoğunluk evet oyu verdi.
+Binlerce kişi protestoya katıldı.
+Gösteri barışçıldı.
+Dava iki yıl sürdü.
+Yargıç iki tarafı da dinledi.
+Bir avukatla konuşmalısın.
+Bir tanık kazanın tamamını gördü.
+Selin mağdurlarına yardım edildi.
+Polis şüpheliyi sorguladı.
+İki yıl hapse mahkûm edildi.
+Buraya park ettiğim için ceza yedim.
+Suçsuz olduğunu söylüyor.
+Sokağımızda bir ev soygunu oldu.
+İnternet dolandırıcılığı artıyor.
+Film şiddet sahneleri içeriyor.
+Hiç suç işlemedi.
+Şehir merkezinde arabaları yasakladılar.
+Burada sigara içmeye izin verilmiyor.
+Makalede açık bir taraflılık var.
+Seyahat ön yargıyla mücadeleye yardım eder.
+Maça televizyonda çok yer verildi.
+Turizm onların ana gelir kaynağı.
+Bu yalnızca bir söylenti, inanma.
+Tartışmalı bir karardı.
+Dernek çocukların refahı için çalışıyor.
+Gönüllü çalışma özgeçmişte iyi durur.`,
+cev:`Plastik bütün ekosisteme zarar verir.
+Orman birçok kuşun yaşam alanıdır.
+Dinozorların nesli milyonlarca yıldır tükenmiş.
+Yağmur ormanlarında büyük bir biyolojik çeşitlilik vardır.
+Rüzgâr yenilenebilir bir enerji kaynağıdır.
+Kömür bir fosil yakıttır.
+Daha az uçmak karbon ayak izini küçültür.
+Metan bir sera gazıdır.
+Elektrikli arabalar daha az emisyon üretir.
+Ormansızlaşma Amazon'da ciddi bir sorundur.
+Yaban hayatı koruma alanında çalışıyor.
+Kimyasallar suyu kirletti.
+Duman zehirliydi.
+Savaş kıtlığa yol açtı.
+Yanardağ yeniden patlayabilir.
+Etna dün gece patladı.
+Kasırga gece yarısı kıyıya vurdu.
+Afet yardımı için para topladılar.
+Yer çekimi her şeyi yere doğru çeker.
+Işıkta toz parçacıkları uçuşuyordu.
+Bu madde kolay yanar.
+Sıvıyı bir bardağa dök.
+Buz, suyun katı hâlidir.
+Gölün yüzeyi donmuştu.
+Ozon katmanı bizi güneşten korur.
+Her canlı hücrelerden oluşur.
+Bu gen göz rengini belirler.
+Bakteriler minicik canlılardır.
+Diller zamanla değişip gelişir.
+Bitkiler suyu kökleriyle emer.
+Şeker sıcak suda çözünür.
+Cildini güçlü güneşe maruz bırakma.
+Kuşları bir saat gözlemledik.
+Kanser araştırmalarında çığır açan bir gelişmeydi.
+Plastik deniz canlıları için bir tehdittir.
+Bu gölde balık boldur.`,
+tek:`Yapay zekâ birçok işi değiştiriyor.
+Laboratuvarda son teknoloji ekipman var.
+Şirket yenilikleriyle tanınıyor.
+İki haftada bir prototip yaptık.
+Uçaklar için parça üretiyorlar.
+Gövdeyi elle monte ettik.
+Her parça iki kez test edildi.
+Testten önce cıvataları sık.
+Bir vida eksik.
+Plakaya iki delik del.
+Rulman tekerleğin rahat dönmesini sağlar.
+Dişlilerin yağa ihtiyacı var.
+Sürmeden önce frenleri kontrol et.
+Arabanın süspansiyonu fazla yumuşak.
+Yağ sürtünmeyi azaltır.
+Kirişe etki eden kuvveti hesapla.
+Lastik basıncı düşük.
+Bu motor daha fazla tork üretiyor.
+Roket yüksek bir hıza ulaştı.
+Arabanın hızlanması etkileyici.
+Köprü ağır bir yük taşıyabilir.
+Hafif ama dayanıklı bir malzemeye ihtiyacımız var.
+Alüminyum hafif bir metaldir.
+İki boruyu kaynakla birleştirdi.
+Gövde alüminyumdan yapılmış.
+Kırmızı kablo aküye gidiyor.
+Devrede bir sorun var.
+Sensör sıcaklığı ölçer.
+Testten önce bir simülasyon çalıştırdık.
+Teknik çizim her ayrıntıyı gösteriyor.
+Parça şartnameyi karşılamıyor.
+Makinenin düzenli bakıma ihtiyacı var.
+Bir arıza üretim hattını durdurdu.
+Hassas ölçümlere ihtiyacımız var.
+Koltuğu boyuna göre ayarla.
+Bu makineyi kullanmayı biliyor musun?
+Bütün süreç otomatik.
+Yazılımını güncel tut.
+Veri sızıntısı milyonlarca kullanıcıyı etkiledi.`,
+afi:`Çocuklar dili çabuk edinir.
+Yeni hayatına uyum sağladı.
+Test sonuçlarını analiz ettik.
+Kurul planı onayladı.
+Öğretmenler projeleri mayısta değerlendirir.
+Bu kokuyu yazla ilişkilendiririm.
+Son noktayı netleştirir misiniz?
+Kurs kuram ve uygulamayı birleştiriyor.
+Kaybedilen zamanı hiçbir şey telafi edemez.
+Bir deney yürüttüler.
+Lütfen rezervasyonunuzu e-postayla onaylayın.
+Takım altı kişiden oluşuyor.
+Beni katılmaya ikna etti.
+Başarıyı nasıl tanımlarsın?
+Makinenin nasıl çalıştığını gösterdi.
+İnsanların ne aldığını fiyat belirler.
+İkizleri ayırt etmek zor.
+Gönüllüler yiyecek dağıttı.
+Zayıf fikirleri eledik.
+Rapor güvenliği vurguluyor.
+Uygulama kullanıcılara internetsiz öğrenme olanağı sağlıyor.
+Bütün kapıların kapalı olduğundan emin olun.
+Riskleri değerlendirmemiz gerekiyor.
+Hız sınırını aşma.
+Fiyata vergi dahil değil.
+Sözünü yerine getirdi.
+Paneller bir eve yetecek enerji üretiyor.
+Çalışma değişim ihtiyacını öne çıkarıyor.
+Önce sorunu belirle.
+Bu grafik artışı gösteriyor.
+Yalan söylediğimi mi ima ediyorsun?
+İnsanlar şiiri farklı yorumluyor.
+İş çok seyahat gerektiriyor.
+Maliyeti gerekçelendirebilir misin?
+Tasarımı biraz değiştirdik.
+Doktorlar bütün gece kalbini izledi.
+Önce izin almalısın.
+Renkleri farklı biçimlerde algılarız.
+Kimse geleceği öngöremez.
+Yeni bir çözüm önerdi.
+Hayalinin peşinden gitmek için Berlin'e taşındı.
+Okul telefon kullanımını kısıtlıyor.
+Tekrar, yeni kelimeleri aklında tutmana yardım eder.
+Metni elli kelimeyle özetle.
+İnternet hayatımızı dönüştürdü.
+Bina onarımdan geçecek.
+Lütfen e-posta adresini doğrula.`,
+sif:`Işık okumak için yeterli değil.
+O ayakkabılar doğa yürüyüşü için uygun değil.
+Hayret verici bir ilerleme kaydetti.
+Uyku hafıza için yararlıdır.
+Büyük işler başarabilecek biri.
+İnsan beyni çok karmaşıktır.
+Şehir için kapsamlı bir rehber.
+İstikrarlı ol ve her gün çalış.
+Çağdaş sanatı severim.
+Pahalıya mal olan bir hataydı.
+Önümüzdeki iki gün kritik.
+Çaresizce yardım arıyorlardı.
+Belirgin bir duman kokusu var.
+İç hat uçuşları birinci terminalden kalkıyor.
+Kısa molalar etkili bir çalışma yoludur.
+Devasa bir evde yaşıyorlar.
+Aşırı gürültü kulaklarına zarar verebilir.
+Havaalanına sık otobüs var.
+Şaşkınlığı gerçekti.
+Doğuda kışlar serttir.
+İlk tepkim korkuydu.
+Antrenman yoğundu.
+Burada kamp yapmak yasal mı?
+Yaşına göre çok olgun.
+Arkadaşlık karşılıklı saygı ister.
+Bunu yapmanın çok sayıda yolu var.
+Tuhaf bir ses duydum.
+Kalıcı bir iş arıyor.
+Şehir hızla büyüdü.
+Dikkate değer bir hafızası var.
+Ücra bir köyde yaşıyorlar.
+Bu yalnızca kabataslak bir plan.
+Robot gelişmiş bir yazılım kullanıyor.
+Fiyatlar bu yıl istikrarlı.
+Yeterli zamanımız yok.
+Bu model eskisinden üstün.
+Zorlu bir maçtı.
+Her parmak izi eşsizdir.
+Su yaşam için hayatidir.
+Yolculuk yaklaşık iki saat sürüyor.
+Onu zar zor duyabildim.
+Sürekli telefonuna bakıyor.
+Beni kasten görmezden geldi.
+Bu hata sık sık oluyor.
+Yalnızca bir şakaydı.
+Tren tam dokuzda kalktı.
+Test nispeten kolaydı.
+İngilizcesi istikrarlı biçimde gelişiyor.
+Kuralları iyice oku.`,
+phb:`Gelirin yarısını ihracat oluşturuyor.
+Dosyalarını her hafta yedekle.
+Mutfakta yangın çıktı.
+Biri arabamıza zorla girdi.
+Yasa birçok değişikliğe yol açtı.
+Maçı iptal ettiler.
+Bu durum hızlı hareket gerektiriyor.
+Bir güvenlik testi gerçekleştirdiler.
+Yeni uygulama çabucak tutuldu.
+Nezle oluyorum galiba.
+Bir işim çıktı, size katılamıyorum.
+Bana güvenebilirsin.
+Telefonum olmadan idare edemem.
+Bir sözleşme hazırladık.
+Gerçekle yüzleşmelisin.
+Eski ayakkabılarım dağılıyor.
+Tatil planlarımız suya düştü.
+Fikrini anlatamadı.
+Kopya çekti ve paçayı kurtardı.
+İdare edecek kadar Almanca konuşuyorum.
+Zor bir yılı atlattık.
+Sonunda pes edip evet dedi.
+Zor bir dönemden geçiyorlar.
+Çekinme, bana gerçeği söyle.
+Trafik bizi geciktirdi.
+Fabrika altmış işçiyi işten çıkardı.
+Şemsiyemi otobüste unuttum.
+Film beklentilerimi karşılamadı.
+Kimseyi asla küçümseme.
+Sorunu araştıracağız.
+El yazısını çözemiyorum.
+Kaybettiğim zamanı telafi edeceğim.
+Listeyi üçe indirdik.
+Öğrencilerin çoğu çevrimiçi kursu seçti.
+Sıkı çalışman karşılığını verecek.
+Plastik poşetleri kademeli olarak kaldıracaklar.
+İlginç bir fikir öne sürdü.
+Bu gürültüye katlanamıyorum.
+Birçok insan toplu taşımaya bağlı.
+Polis cinayet ihtimalini dışladı.
+Planın üzerinden bir kez daha geçelim.
+Okumak için günde bir saat ayır.
+Küçük bir kasabaya yerleştiler.
+NASA'nın açılımı ne?
+Tasarımı diğerlerinin arasında göze çarptı.
+Plana bağlı kal.
+Çok fazla iş üstlendi.
+Kendimizi yanlış şehirde bulduk.
+Hastalık bütün köyleri yok etti.`,
+bag:`Ucuz. Üstelik daha uzun dayanıyor.
+Geç kaldı ve sonuç olarak sınavı kaçırdı.
+Kuzey yağışlı. Buna karşılık güney kurak.
+Yağmura rağmen dışarı çıktık.
+Uçuş sis nedeniyle iptal edildi.
+Grev nedeniyle tren yok.
+Yaşına bakılmaksızın herkes katılabilir.
+Fiyat açısından bu daha iyi.
+İlanınızla ilgili olarak yazıyorum.
+Ödevini bitirmen şartıyla gidebilirsin.
+Acele et, yoksa geç kalacağız.
+Ben yemek yaptım. Bu sırada o masayı kurdu.
+O bana yardım etti, ben de aynı şekilde.
+Riskliydi. Yine de denediler.
+Daha hafif ve böylece daha hızlı.
+Roma'da büyüdü, İtalyancası bu yüzden.
+Özetlemek gerekirse proje başarılı oldu.
+Takım adına konuşuyorum.
+Çoğu insan plandan yana.
+Bildiğim kadarıyla dükkân kapalı.
+Uzun vadede para tasarrufu sağlar.
+Sana bir dereceye kadar katılıyorum.
+Baskı altında iyi çalışır.
+Birçok hayvan risk altında.
+Bu açık ara en iyi film.
+Dükkânın erken kapandığını aklında bulundur.
+Maliyeti hesaba katmalıyız.
+Ücretsiz derslerden yararlan.
+Sağlığının kıymetini bil.
+Küçük adımlar fark yaratabilir.
+Her hafta ilerleme kaydediyorsun.
+Beslenme sağlıkta rol oynar.
+Sonuç çıkarmak için çok erken.
+Kampanya sorunla ilgili farkındalık yaratıyor.
+Teslim tarihine yetişmek için bütün gece çalıştık.
+Sonunda anlaşmaya vardılar.
+Stresin uyku üzerinde etkisi vardır.
+Yurt dışında deneyim kazanmak istiyorum.
+Okurken zamanın nasıl geçtiğini anlamadım.
+Arada bir dışarıda yemek yeriz.
+Er ya da geç öğrenecek.
+Sınav çocuk oyuncağıydı.
+Yakında işi kavrarsın.
+Bu sorunlar yalnızca buz dağının görünen kısmı.`};
 const EXTR = new Map();
 for (const d of DECKS) RAWTR[d.id].split("\n").forEach((l, i) => l.split("|").forEach((t, j) => EXTR.set(d.words[i].ex[j], t)));

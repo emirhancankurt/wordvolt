@@ -14,10 +14,10 @@ const svg=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`, BOLT='
 const NAV=[["bugun",["Bugün","Today"],"home"],["uniteler",["Üniteler","Units"],"book"],["oyunlar",["Oyunlar","Games"],"play"],["gunluk",["Günlük","Diary"],"pen"],["ben",["İlerleme","Progress"],"me"]];
 
 /* ---- kayıt ---- */
-let words={},days={},diary={},opt={nw:5,rate:1,auto:true,unit:"u1",su:"dere",vol:.5,suT:30,tema:"",lang:"en",fx:true,gsrc:"all",best:{},gseen:{},guide:0,seen:0},find="",ses=null,busy=new Set(),wr={},toastT;
+let words={},days={},diary={},opt={nw:5,rate:1,auto:true,unit:"u1",su:"dere",vol:.5,suT:30,tema:"",lang:"en",fx:true,gsrc:"all",level:"all",best:{},gseen:{},guide:0,seen:0},find="",ses=null,busy=new Set(),wr={},toastT;
 const load=()=>{try{const d=JSON.parse(localStorage.kd_data||"{}");words=d.words||{};days=d.days||{};diary=d.diary||{}}catch{}};load();
 try{opt={...opt,...JSON.parse(localStorage.kd_set||"{}")};if(!localStorage.kd_set&&DECK[localStorage.kd_unit])opt.unit=localStorage.kd_unit}catch{}
-if(!DECK[opt.unit])opt.unit="u1";if(!opt.best||typeof opt.best!="object")opt.best={};
+if(!DECK[opt.unit])opt.unit="u1";if(!["b1","b2","all"].includes(opt.level))opt.level="all";if(!opt.best||typeof opt.best!="object")opt.best={};
 const save=()=>{try{localStorage.kd_data=JSON.stringify({words,days,diary})}catch{toast(L("Bu cihaza kaydedilemedi.","Could not save on this device."))}}, saveOpt=()=>{try{localStorage.kd_set=JSON.stringify(opt)}catch{}};
 const put=(id,v)=>{if(v)words[id]=v;else delete words[id];save()};
 const bump=f=>{const d={q:0,ok:0,added:0,nw:0,...days[day()]};f(d);days[day()]=d;save()};
@@ -28,15 +28,17 @@ const due=()=>mine().filter(w=>w.tr&&w.due<=day()).sort((a,b)=>a.box-b.box||(a.d
 const status=id=>{const w=words[id];return !w?"":w.known||w.box>=4?"yes":w.st=="mid"||w.box>=2?"mid":"no"};
 const missed=()=>mine().filter(w=>w.bad>0&&w.box<3&&w.tr).sort((a,b)=>b.bad-a.bad);
 function mark(id,s){const o=words[id],n={...fresh(get(id)),...o};n.known=s=="yes";n.st=s;if(s=="no"){n.box=0;n.due=day()}if(s=="mid"){n.box=1;n.due=day(1)}put(id,n)}
+const lev=d=>/^(b2|kis|isd|ege|top|cev|tek|afi|sif|phb|bag)$/.test(d.id)?"b2":"b1", inLev=d=>opt.level=="all"||lev(d)==opt.level;
+const fixLev=()=>{if(!inLev(DECK[opt.unit]))opt.unit=DECKS.find(inLev).id;if(DECK[opt.gsrc]&&!inLev(DECK[opt.gsrc]))opt.gsrc="all"};
 const unseen=u=>DECK[u].words.filter(w=>!words[w.id]);
-const nextNew=n=>{const o=DECKS.map(d=>d.id),i=o.indexOf(opt.unit);return [...o.slice(i),...o.slice(0,i)].flatMap(unseen).slice(0,n)};
+const nextNew=n=>{const o=DECKS.filter(inLev).map(d=>d.id),i=Math.max(0,o.indexOf(opt.unit));return [...o.slice(i),...o.slice(0,i)].flatMap(unseen).slice(0,n)};
 const newLeft=()=>Math.min(Math.max(0,opt.nw-(days[day()]?.nw||0)),nextNew(99).length);
 const streak=()=>{let s=0;for(let i=act(0)?0:-1;act(i);i--)s++;return s};
 const pct=l=>Math.round(l.filter(w=>status(w.id)=="yes").length/l.length*100);
 
 /* ---- dil ---- */
 const L=(t,e)=>opt.lang=="tr"?t:e, LI="https://www.linkedin.com/in/emirhan-cankurt-73559a333", URL0="https://emirhancankurt.github.io/wordvolt/";
-const UN={u1:["Unit 1","People, personality, work"],u2:["Unit 2","Feelings and stories"],u3:["Unit 3","Information, decisions, the city"],u4:["Unit 4","Success, technology, sport"],u5:["Unit 5","News, environment, special days"],u6:["Unit 6","Art and creativity"],u7:["Unit 7","Travel and nature"],u8:["Unit 8","Skills and technical problems"],sup:["Supplementary","Words from the extra materials"],b2:["Moving to B2","Beyond the book, one level up"],ev:["Home and daily life","B1 pack, 40 words"],ye:["Food and shopping","B1 pack, 40 words"],sa:["Health and the body","B1 pack, 39 words"],ok:["School and work","B1 pack, 38 words"],in:["People and feelings","B1 pack, 39 words"],se:["City and travel","B1 pack, 40 words"],do:["Nature, science and society","B1 pack, 40 words"],fi:["Essential verbs","B1 pack, 51 words"],si:["Essential adjectives and adverbs","B1 pack, 52 words"],ph:["Phrasal verbs","B1 pack, 55 words"],ba:["Linking words and phrases","B1 pack, 59 words"]};
+const UN={u1:["Unit 1","People, personality, work"],u2:["Unit 2","Feelings and stories"],u3:["Unit 3","Information, decisions, the city"],u4:["Unit 4","Success, technology, sport"],u5:["Unit 5","News, environment, special days"],u6:["Unit 6","Art and creativity"],u7:["Unit 7","Travel and nature"],u8:["Unit 8","Skills and technical problems"],sup:["Supplementary","Words from the extra materials"],b2:["Moving to B2","Beyond the book, one level up"],ev:["Home and daily life","B1 pack, 40 words"],ye:["Food and shopping","B1 pack, 40 words"],sa:["Health and the body","B1 pack, 39 words"],ok:["School and work","B1 pack, 38 words"],in:["People and feelings","B1 pack, 39 words"],se:["City and travel","B1 pack, 40 words"],do:["Nature, science and society","B1 pack, 40 words"],fi:["Essential verbs","B1 pack, 51 words"],si:["Essential adjectives and adverbs","B1 pack, 52 words"],ph:["Phrasal verbs","B1 pack, 55 words"],ba:["Linking words and phrases","B1 pack, 59 words"],kis:["Personality and feelings","B2 pack, 36 words"],isd:["Business and money","B2 pack, 35 words"],ege:["Education and research","B2 pack, 36 words"],top:["Society, law and the news","B2 pack, 36 words"],cev:["Environment and science","B2 pack, 36 words"],tek:["Technology and engineering","B2 pack, 39 words"],afi:["Academic verbs","B2 pack, 47 words"],sif:["Advanced adjectives and adverbs","B2 pack, 49 words"],phb:["B2 phrasal verbs","B2 pack, 49 words"],bag:["B2 linkers and collocations","B2 pack, 44 words"]};
 const uname=d=>L(d.name,UN[d.id]?.[0]||d.name), utopic=d=>L(d.topic,UN[d.id]?.[1]||d.topic);
 const setLang=()=>{document.documentElement.lang=L("tr","en")};setLang();
 const langBtn=()=>`<button class="lang" data-a="lang" aria-label="${L("Switch to English","Türkçeye geç")}"><span class="${L("","on")}">EN</span><span class="${L("on","")}">TR</span></button>`;
@@ -51,12 +53,14 @@ const stn=s=>({yes:L("Biliyorsun","You know it"),mid:L("Pekişiyor","Almost ther
 const rowW=w=>`<button class="w" data-a="word" data-id="${w.id}"><span class="g"><b lang="en">${esc(w.w)}</b><span class="mut" lang="tr">${busy.has(w.id)?L("Anlamı aranıyor…","Looking it up…"):esc(w.tr)||L("Anlamı yok, dokunup yaz","No meaning yet, tap to add")}</span></span><i class="dot ${status(w.id)}" role="img" aria-label="${stn(status(w.id))}"></i></button>`;
 const list=l=>`<div class="list">${l.map(rowW).join("")}</div>`;
 const exs=(w,n=6)=>w.ex?.length?`<div class="ex">${w.ex.slice(0,n).map((e,i)=>{const t=EXTR.get(e)||w.ext?.[i];return `<button data-a="say" data-t="${esc(plain(e))}"><p lang="en">${hi(e)}</p>${t?`<p lang="tr">${esc(t)}</p>`:""}</button>`}).join("")}</div>`:"";
-const pack=d=>!/^(u\d|sup|b2)/.test(d.id), short=d=>pack(d)?"B1":({sup:"+",b2:"B2"}[d.id]||d.id.slice(1));
+const pack=d=>!/^(u\d|sup|b2)/.test(d.id), short=d=>pack(d)?lev(d).toUpperCase():({sup:"+",b2:"B2"}[d.id]||d.id.slice(1));
 const row1=(a,id,num,t,s,x="")=>`<button class="item" data-a="${a}" ${id?`data-id="${id}"`:""}>${num}<span class="g"><b>${t}</b><span class="mut sm">${s}</span>${x}</span>${svg("go")}</button>`;
 const SU=window.KD_SU,SES={dere:["Dere","Stream"],yagmur:["Yağmur","Rain"],dalga:["Deniz","Sea"],meditasyon:["Meditasyon","Meditation"]},PAGES=["ayarlar","kilavuz","ekle"];if(!SES[opt.su])opt.su="dere";
-const head=t=>`<div class="row sp"><h1>${t}</h1><span class="row" style="gap:8px">${langBtn()}<button class="ico" data-a="page" data-id="ayarlar" aria-label="${L("Ayarlar","Settings")}">${svg("gear")}</button></span></div>`;
+const off=()=>navigator.onLine===false;
+const head=t=>`${off()?`<p class="offl">${L("İnternet yok. Kelimeler, testler ve oyunlar çalışır.","You are offline. Words, tests and games still work.")}</p>`:""}<div class="row sp"><h1>${t}</h1><span class="row" style="gap:8px">${langBtn()}<button class="ico" data-a="page" data-id="ayarlar" aria-label="${L("Ayarlar","Settings")}">${svg("gear")}</button></span></div>`;
 const sub=t=>`<div class="row"><button class="ico" data-a="back" aria-label="${L("Geri","Back")}">${svg("back")}</button><h1 class="g">${t}</h1></div>`;
 const pick=(k,l)=>`<span class="pick">${l.map(([v,t])=>`<button data-a="opt" data-k="${k}" data-v='${JSON.stringify(v)}' aria-pressed="${opt[k]===v}">${t}</button>`).join("")}</span>`;
+const levPick=()=>`<div class="row sp"><span class="mut">${L("Seviyen","Your level")}</span>${pick("level",[["b1","B1"],["b2","B2"],["all",L("Hepsi","All")]])}</div>`;
 const suBtn=()=>`<button class="ico su" data-a="su" aria-pressed="${!!SU.on}" aria-label="${L("Su sesi","Water sound")}">${svg("wave")}</button>`;
 const credit=c=>`<a class="credit ${c||""}" href="${LI}" target="_blank" rel="noopener"><span class="in0">in</span><span>${L("Geliştiren","Made by")} <b>Emirhan Cankurt</b></span></a>`;
 const theme=()=>{document.documentElement.style.colorScheme=opt.tema||"light dark";document.querySelectorAll("meta[name=theme-color]").forEach((m,i)=>m.content=["#f8f6ef","#121a16"][opt.tema?+(opt.tema=="dark"):i])};theme();
@@ -74,7 +78,7 @@ const tap=t=>t.split(/([\p{L}][\p{L}'’-]*)/u).map((x,i)=>i%2?`<button class="t
 const cleanG=(e,at)=>{const D=/^\d{4}-\d\d-\d\d$/,z=(x,n)=>typeof x=="string"?x.trim().slice(0,n):"",A0=x=>Array.isArray(x)?x:[];if(!e||typeof e!="object")return null;
   const s=A0(e.s).slice(0,150).filter(x=>x&&(z(x.en,9)||z(x.tr,9))).map(x=>({p:Math.max(0,Math.floor(+x.p)||0),en:z(x.en,900),tr:z(x.tr,900),note:z(x.note,500)}));if(!s.length)return null;
   const tries={};for(const [i,t] of Object.entries(e.tries||{}))if(s[i]&&t)tries[i]={t:z(t.t,900),ok:t.ok===true,fixed:z(t.fixed,900),note:z(t.note,900)};
-  return {date:D.test(e.date)?e.date:day(),raw:z(e.raw,6000),title:z(e.title,80)||"My day",s,w:A0(e.w).slice(0,12).filter(x=>x&&key(z(x.w,60))&&z(x.tr,200)).map(x=>({w:z(x.w,60),tr:z(x.tr,200),pos:POS[x.pos]?x.pos:""})),tries,at:+e.at||at||Date.now()}};
+  return {date:D.test(e.date)?e.date:day(),raw:z(e.raw,6000),title:z(e.title,80)||"My day",s,w:A0(e.w).slice(0,12).filter(x=>x&&key(z(x.w,60))&&z(x.tr,200)).map(x=>({w:z(x.w,60),tr:z(x.tr,200),pos:POS[x.pos]?x.pos:""})),tries,wait:e.wait===true,at:+e.at||at||Date.now()}};
 function putG(id,v){if(v)diary[id]=v;else delete diary[id];save()}
 const clearG=()=>{if($("gtext"))$("gtext").value=$("gtext").defaultValue;gd={text:"",date:"",edit:""};keepG()};
 function doneG(e,view){const id=gd.edit&&diary[gd.edit]?gd.edit:Date.now().toString(36);putG(id,{...e,at:diary[id]?.at||e.at});clearG();gt={};gv=view||"metin";if(R().tab=="gunluk"&&!R().gid&&!R().over&&!R().page)to({tab:"gunluk",gid:id});else{toast(L("Günlük taslağın hazır","Your diary draft is ready"));if(!ses)draw()}}
@@ -103,8 +107,8 @@ bugun(){const n=due().length,nw=newLeft(),t=n+nw,D=DECK[opt.unit],s=streak(),m=m
   ${m?row1("missed","",`<span class="num r">${m}</span>`,L("Yanıldıklarını çalış","Practise your mistakes"),L("Testlerde kaçırdığın kelimeler","Words you missed in tests")):""}
   ${row1("page","ekle",`<span class="num w0">${svg("plus")}</span>`,L("Kelime ekle","Add your own words"),L("Derste karşına çıkan kelimeleri kaydet","Save words you meet in class"))}
   <button class="item" data-a="su" aria-pressed="${!!SU.on}"><span class="num w0 ${SU.on?"on":""}">${svg("wave")}</span><span class="g"><b>${L("Su sesi","Water sounds")}</b><span class="mut sm">${SU.on?L(...SES[SU.on])+L(" çalıyor, kapatmak için dokun"," is playing, tap to stop"):L("Çalışırken rahatlatıcı bir ses","A calm sound while you study")}</span></span></button>`},
-uniteler(){return `${head(L("Üniteler","Units"))}<div class="srch">${svg("find")}<input id="find" type="search" placeholder="${L("Kelime ara","Search words")}" aria-label="${L("İngilizce ya da Türkçe ara","Search in English or Turkish")}" autocomplete="off" value="${esc(find)}"></div><div id="res" style="display:grid;gap:12px">${res()}</div>`},
-oyunlar(){return head(L("Oyunlar","Games"))+KD_GAME.view()},
+uniteler(){return `${head(L("Üniteler","Units"))}${levPick()}<div class="srch">${svg("find")}<input id="find" type="search" placeholder="${L("Kelime ara","Search words")}" aria-label="${L("İngilizce ya da Türkçe ara","Search in English or Turkish")}" autocomplete="off" value="${esc(find)}"></div><div id="res" style="display:grid;gap:12px">${res()}</div>`},
+oyunlar(){return head(L("Oyunlar","Games"))+levPick()+KD_GAME.view()},
 gunluk(){const b=busy.has("gm"),l=Object.entries(diary).sort(([,a],[,c])=>a.date<c.date?1:a.date>c.date?-1:c.at-a.at);
   return `${head(L("Günlük","Diary"))}<h2>${L("Bugün neler yaptın?","What did you do today?")}</h2><p class="mut">${L("Türkçe anlat, İngilizce günlük taslağın çıksın. Klavyendeki mikrofonla konuşarak da anlatabilirsin.","Write about your day in Turkish and get an English draft. You can also speak with the microphone on your keyboard.")}</p>
   <input type="date" id="gdate" aria-label="${L("Hangi gün?","Which day?")}" value="${esc(gd.date||day())}" ${b?"disabled":""}>
@@ -121,7 +125,7 @@ ben(){const c={yes:0,mid:0,no:0};for(const i in words)c[status(i)]++;const D=Obj
   <h2>${L("Ünitelerin","Your units")}</h2><div class="set">${DECKS.map(d=>`<button class="row" style="width:100%" data-a="unit" data-id="${d.id}"><span style="width:7.5em" class="sm"><b>${uname(d)}</b></span><span class="g">${bar(pct(d.words))}</span><span class="sm mut" style="width:3em;text-align:right">${L("%"+pct(d.words),pct(d.words)+"%")}</span></button>`).join("")}</div>`},
 ayarlar(){return `${sub(L("Ayarlar","Settings"))}
   <div class="set"><div class="row sp"><span>${L("Dil","Language")}</span>${pick("lang",[["en","English"],["tr","Türkçe"]])}</div><div class="row sp"><span>${L("Tema","Theme")}</span>${pick("tema",[["",L("Otomatik","Auto")],["light",L("Açık","Light")],["dark",L("Koyu","Dark")]])}</div></div>
-  <h2>${L("Çalışma","Study")}</h2><div class="set"><div class="row sp"><span>${L("Günlük yeni kelime","New words a day")}</span>${pick("nw",[[5,"5"],[10,"10"],[15,"15"]])}</div>${tts?`<div class="row sp"><span>${L("Okuma hızı","Voice speed")}</span>${pick("rate",[[.75,L("Yavaş","Slow")],[1,"Normal"]])}</div><div class="row sp"><span>${L("Kelimeyi kendisi okusun","Read words aloud")}</span>${pick("auto",[[true,L("Açık","On")],[false,L("Kapalı","Off")]])}</div>`:""}<div class="row sp"><span>${L("Oyun sesleri","Game sounds")}</span>${pick("fx",[[true,L("Açık","On")],[false,L("Kapalı","Off")]])}</div></div>
+  <h2>${L("Çalışma","Study")}</h2><div class="set">${levPick().replace(' class="mut"',"")}<div class="row sp"><span>${L("Günlük yeni kelime","New words a day")}</span>${pick("nw",[[5,"5"],[10,"10"],[15,"15"]])}</div>${tts?`<div class="row sp"><span>${L("Okuma hızı","Voice speed")}</span>${pick("rate",[[.75,L("Yavaş","Slow")],[1,"Normal"]])}</div><div class="row sp"><span>${L("Kelimeyi kendisi okusun","Read words aloud")}</span>${pick("auto",[[true,L("Açık","On")],[false,L("Kapalı","Off")]])}</div>`:""}<div class="row sp"><span>${L("Oyun sesleri","Game sounds")}</span>${pick("fx",[[true,L("Açık","On")],[false,L("Kapalı","Off")]])}</div></div>
   <h2>${L("Yardım","Help")}</h2>${row1("page","kilavuz",'<span class="num y">?</span>',L("Kullanım kılavuzu","User guide"),L("Her özellik kısaca","Every feature in short"))}${row1("shareapp","",`<span class="num v">${svg("send")}</span>`,L("Arkadaşlarına gönder","Share with friends"),L("Uygulamanın linkini paylaş","Send them the app link"))}${WEB.install()?`<button class="btn" data-a="showinst">${L("Uygulamayı yükle","Install the app")}</button>`:""}
   <h2>${L("Su sesi","Water sounds")}</h2><div class="snd">${Object.entries(SES).map(([k,n])=>`<button data-a="ses" data-k="${k}" aria-pressed="${SU.on==k}">${svg("wave")}<span>${L(...n)}</span></button>`).join("")}</div>
   <div class="set"><label class="row sp"><span>${L("Ses düzeyi","Volume")}</span><input type="range" id="vol" min="0.05" max="1" step="0.05" value="${opt.vol}"></label><div class="row sp"><span>${L("Kapanma süresi","Sleep timer")}</span>${pick("suT",[[15,L("15 dk","15 min")],[30,L("30 dk","30 min")],[0,L("Yok","Off")]])}</div></div>
@@ -137,7 +141,7 @@ unite(id){const d=DECK[id],u=unseen(id).length,k=d.words.filter(w=>status(w.id)=
   ${list(d.words.map(w=>get(w.id)))}<div class="key">${["","no","mid","yes"].map(s=>`<span><i class="dot ${s}"></i>${stn(s)}</span>`).join("")}</div>`}
 };
 function res(){const f=find.trim().toLocaleLowerCase("tr"),f2=find.trim().toLowerCase();
-  if(!f)return row1("page","ekle",`<span class="num w0">${svg("plus")}</span>`,L("Kelime ekle","Add your own words"),L("Listende olmayan kelimeler için","For words that are not on the list"))+DECKS.map(d=>{const p=pct(d.words);return ({u1:`<h2>${L("Ders kitabı","Coursebook")}</h2>`,ev:`<h2>${L("B1 kelime paketleri","B1 word packs")}</h2>`,b2:`<h2>${L("Bir üst seviye","Next level")}</h2>`}[d.id]||"")+row1("unit",d.id,`<span class="num ${p==100?"full":""}">${short(d)}</span>`,uname(d),utopic(d),p?bar(p):"")}).join("");
+  if(!f)return row1("page","ekle",`<span class="num w0">${svg("plus")}</span>`,L("Kelime ekle","Add your own words"),L("Listende olmayan kelimeler için","For words that are not on the list"))+DECKS.filter(inLev).map(d=>{const p=pct(d.words);return ({u1:`<h2>${L("Ders kitabı","Coursebook")}</h2>`,ev:`<h2>${L("B1 kelime paketleri","B1 word packs")}</h2>`,b2:`<h2>${L("B2 kelime paketleri","B2 word packs")}</h2>`}[d.id]||"")+row1("unit",d.id,`<span class="num ${p==100?"full":""}">${short(d)}</span>`,uname(d),utopic(d),p?bar(p):"")}).join("");
   const ids=new Set([...Object.keys(words),...BANK.keys()]),l=[...ids].map(get).filter(w=>w.w.toLowerCase().includes(f2)||w.tr.toLocaleLowerCase("tr").includes(f)).slice(0,60);
   return l.length?list(l):`<p class="mut">${L(`“${esc(find)}” listende yok.`,`“${esc(find)}” is not on your list.`)}</p><button class="btn" data-a="addfind">${L("Kelimelerime ekle","Add to my words")}</button>`}
 
@@ -203,9 +207,17 @@ function drawS(){const q=ses,el=$("ses");if(!q)return;const it=q.st[q.i],d=q.don
 function addList(text){const l=[...new Set(text.split(/[,;\n]+/).map(s=>s.trim().replace(/^to /i,"").slice(0,60)).filter(key))].slice(0,30);if(!l.length)return false;const need=[];let n=0;
   for(const s of l){const id=key(s),b=BANK.get(id);if(words[id]&&!words[id].known)continue;words[id]=fresh(b||{w:s.toLowerCase()});n++;if(!b)need.push(id)}
   bump(d=>d.added+=n);toast(n<l.length?L(`${n} eklendi, ${l.length-n} zaten vardı`,`${n} added, ${l.length-n} already there`):L(`${n} kelime eklendi`,`${n} ${n==1?"word":"words"} added`));if(need.length)look(need);draw();return true}
-async function look(ids){ids.forEach(i=>busy.add(i));let miss=0;
-  await Promise.all(ids.map(async i=>{const x=await WEB.lookup(words[i].w).catch(()=>null),o=words[i];busy.delete(i);if(!o)return;if(!x?.tr&&!o.tr)miss++;if(x)put(i,{...o,tr:o.tr||x.tr,pos:o.pos||x.pos,ex:o.ex.length?o.ex:x.ex,ext:o.ex.length?o.ext:x.ext});if(!ses)draw()}));
-  if(miss)toast(L(miss+" kelimenin anlamı bulunamadı. Dokunup kendin yazabilirsin.","No meaning found for "+miss+(miss==1?" word":" words")+". Tap to type your own."))}
+// internet yokken eklenen kelimeler ve günlükler bağlantı gelince tamamlanır
+let syncing=false;
+async function sync(){if(syncing||off())return;syncing=true;try{
+  const w=Object.keys(words).filter(i=>{const x=words[i];return !x.known&&!x.tr&&!x.src&&!x.ex?.length&&(x.nf||0)<3&&!busy.has(i)}).slice(0,10);if(w.length)await look(w,true);
+  for(const id of Object.keys(diary).filter(i=>diary[i].wait)){const l=await WEB.draft(diary[id].raw).catch(()=>[]),e=diary[id];if(!e||!l.some(x=>x.en))continue;
+    const s=e.s.map(x=>x.en?x:{...x,en:l.find(y=>y.tr==x.tr)?.en||""});putG(id,{...e,s,wait:s.some(x=>!x.en)});toast(L("Günlüğünün İngilizcesi hazır","Your diary draft is ready"));if(!ses&&!KD_GAME.on)draw()}
+}finally{syncing=false}}
+addEventListener("online",()=>{if(!ses&&!KD_GAME.on)draw();setTimeout(sync,1500)});addEventListener("offline",()=>{if(!ses&&!KD_GAME.on)draw()});
+async function look(ids,quiet){if(off()){toast(L("Kaydedildi. Anlamı internet gelince kendiliğinden eklenecek.","Saved. The meaning will be added when you are online."));return}ids.forEach(i=>busy.add(i));let miss=0;
+  await Promise.all(ids.map(async i=>{const x=await WEB.lookup(words[i].w).catch(()=>null),o=words[i];busy.delete(i);if(!o)return;if(!x?.tr&&!o.tr){miss++;words[i].nf=(o.nf||0)+1;save()}if(x)put(i,{...o,tr:o.tr||x.tr,pos:o.pos||x.pos,ex:o.ex.length?o.ex:x.ex,ext:o.ex.length?o.ext:x.ext});if(!ses)draw()}));
+  if(miss&&!quiet)toast(L(miss+" kelimenin anlamı bulunamadı. Dokunup kendin yazabilirsin.","No meaning found for "+miss+(miss==1?" word":" words")+". Tap to type your own."))}
 
 /* ---- yükleme ekranı ---- */
 let skip=false;try{skip=!!sessionStorage.kd_skip}catch{}
@@ -221,34 +233,35 @@ if(Object.keys(words).length)opt.seen=1;
 let hi0=0;
 function hos(){const el=$("hos");el.hidden=!!opt.seen||!$("inst").hidden;lockY();if(el.hidden)return;
   const F=[()=>`<img src="icon-512.png" alt="" width="104" height="104"><h1>${L("Hoş geldin","Welcome")}</h1><p class="mut">${L("Uygulama hangi dilde olsun? İstediğin zaman değiştirebilirsin.","Which language should the app use? You can change it any time.")}</p>${pick("lang",[["en","English"],["tr","Türkçe"]])}`,
-   ()=>`<h1>${L("Nereden başlayalım?","Where do we start?")}</h1><p class="mut">${L("Derste olduğun üniteyi seç.","Choose the unit you are studying now.")}</p><div class="ug">${DECKS.filter(d=>!pack(d)).map(d=>`<button data-a="opt" data-k="unit" data-v='"${d.id}"' aria-pressed="${opt.unit==d.id}"><b>${short(d)}</b><span>${utopic(d)}</span></button>`).join("")}</div>`,
+   ()=>`<h1>${L("Seviyen ne?","What is your level?")}</h1><p class="mut">${L("Kelimeler ve oyunlar buna göre gelir. İstediğin zaman değiştirebilirsin.","Words and games follow your choice. You can change it any time.")}</p><div class="ug lv">${[["b1","B1",L("Günlük konuşma, okul, seyahat","Everyday talk, school, travel")],["b2","B2",L("İş, bilim, akademik İngilizce","Work, science, academic English")],["all","B1 + B2",L("Hepsi karışık","Everything together")]].map(([v,b,t])=>`<button data-a="opt" data-k="level" data-v='"${v}"' aria-pressed="${opt.level==v}"><b>${b}</b><span>${t}</span></button>`).join("")}</div>`,
+   ()=>`<h1>${L("Nereden başlayalım?","Where do we start?")}</h1><p class="mut">${opt.level=="b2"?L("Seni en çok ilgilendiren konuyu seç.","Choose the topic that interests you most."):L("Derste olduğun üniteyi seç.","Choose the unit you are studying now.")}</p><div class="ug">${DECKS.filter(d=>inLev(d)&&(opt.level=="b2"||!pack(d)&&d.id!="b2")).map(d=>`<button data-a="opt" data-k="unit" data-v='"${d.id}"' aria-pressed="${opt.unit==d.id}"><b>${short(d)}</b><span>${pack(d)?uname(d):utopic(d)}</span></button>`).join("")}</div>`,
    ()=>`<h1>${L("Günde kaç yeni kelime?","How many new words a day?")}</h1><p class="mut">${L("5 kelime iyi bir başlangıç, birkaç dakika sürer.","5 is a good start and takes a few minutes.")}</p>${pick("nw",[[5,"5"],[10,"10"],[15,"15"]])}`];
-  el.innerHTML=`<div class="mid0"><div class="face hs">${F[hi0]()}</div></div><div class="foot"><div><button class="btn" data-a="hos">${hi0<2?L("Devam","Next"):L("Başlayalım","Let's go")}</button>${hi0?`<button class="lnk" data-a="hosb">${L("Geri","Back")}</button>`:""}</div></div>`}
+  el.innerHTML=`<div class="mid0"><div class="face hs">${F[hi0]()}</div></div><div class="foot"><div><button class="btn" data-a="hos">${hi0<3?L("Devam","Next"):L("Başlayalım","Let's go")}</button>${hi0?`<button class="lnk" data-a="hosb">${L("Geri","Back")}</button>`:""}</div></div>`}
 
 /* ---- olaylar ---- */
 const A={
   lang(){opt.lang=L("en","tr");A.langset()}, langset(){saveOpt();setLang();draw();if(!$("inst").hidden)inst();hos()},
-  hos(){if(hi0<2)hi0++;else{opt.seen=1;saveOpt();hi0=0}hos();draw()}, hosb(){hi0--;hos()},
-  play(b){KD_GAME.start(b.dataset.id)}, gm(b){KD_GAME.act(b)}, ugame(b){opt.gsrc=b.dataset.id;saveOpt();to({tab:"oyunlar"},true)},
+  hos(){if(hi0<3)hi0++;else{opt.seen=1;saveOpt();hi0=0}hos();draw()}, hosb(){hi0--;hos()},
+  play(b){KD_GAME.start(b.dataset.id)}, gm(b){KD_GAME.act(b)}, ugame(b){opt.gsrc=b.dataset.id;if(!inLev(DECK[opt.gsrc]))opt.level="all";saveOpt();to({tab:"oyunlar"},true)},
   shareapp(){share(L("İngilizce kelime çalışmak için Wordvolt'u dene:","Try Wordvolt for learning English words:"))},
   page(b){if(b.dataset.id=="kilavuz"){opt.guide=1;saveOpt()}history.replaceState({...R(),y:scrollY},"");to({tab:R().tab,page:b.dataset.id})}, su(){sound(SU.on||opt.su)}, ses(b){sound(b.dataset.k)},
   tab(b){find="";to({tab:b.dataset.id},true);scrollTo(0,0)}, back,
   unit(b){history.replaceState({...R(),y:scrollY},"");to({tab:R().tab=="bugun"?"bugun":R().tab,unit:b.dataset.id})}, word(b){to({...R(),word:b.dataset.id,over:"word"});if(opt.auto)say(get(b.dataset.id).w)},
-  cur(b){opt.unit=b.dataset.id;saveOpt();draw();toast(L("Günlük kelimelerin artık "+DECK[opt.unit].name+" içinden","Your daily words now come from "+uname(DECK[opt.unit])))},
-  opt(b){opt[b.dataset.k]=JSON.parse(b.dataset.v);saveOpt();if(b.dataset.k=="tema")theme();if(b.dataset.k=="lang")return A.langset();if(b.dataset.k=="suT")SU.time(opt.suT);draw();hos()}, say(b){say(b.dataset.t)},
+  cur(b){opt.unit=b.dataset.id;if(!inLev(DECK[opt.unit]))opt.level="all";saveOpt();draw();toast(L("Günlük kelimelerin artık "+DECK[opt.unit].name+" içinden","Your daily words now come from "+uname(DECK[opt.unit])))},
+  opt(b){opt[b.dataset.k]=JSON.parse(b.dataset.v);saveOpt();if(b.dataset.k=="level"){fixLev();saveOpt()}if(b.dataset.k=="tema")theme();if(b.dataset.k=="lang")return A.langset();if(b.dataset.k=="suT")SU.time(opt.suT);draw();hos()}, say(b){say(b.dataset.t)},
   daily(){start(nextNew(newLeft()),due().slice(0,15),"daily")}, extra(){start(nextNew(5),nextNew(1).length?[]:shuffle(mine().filter(w=>w.tr)).slice(0,10),"daily")},
   learn(b){const u=unseen(b.dataset.id).slice(0,5);start(u,u.length?[]:shuffle(DECK[b.dataset.id].words).slice(0,10).map(w=>get(w.id)),"unit")},
   gview(b){gv=b.dataset.v;draw()},
   gopen(b){gv="metin";history.replaceState({...R(),y:scrollY},"");to({tab:"gunluk",gid:b.dataset.id})},
-  async gfast(){if(!okG()||busy.has("gm"))return;const raw=gd.text.trim(),date=gd.date||day();busy.add("gm");draw();const s=await WEB.draft(raw).catch(()=>[]);busy.delete("gm");const n=s.filter(x=>!x.en).length;
-    if(!s.length||n==s.length){toast(navigator.onLine===false?L("İnternet yok. Bağlanınca tekrar dene.","You are offline. Try again when you are connected."):L("Çeviri servisi şu an cevap vermiyor ya da günlük sınırı doldu. İngilizcesini kendin yazabilirsin.","The translation service is busy or its daily limit is full. You can write the English yourself."));if(!ses)draw();return}
+  async gfast(){if(!okG()||busy.has("gm"))return;const raw=gd.text.trim(),date=gd.date||day();busy.add("gm");draw();const s=off()?[]:await WEB.draft(raw).catch(()=>[]);busy.delete("gm");const n=s.filter(x=>!x.en).length;
+    if(!s.length||n==s.length){const c=WEB.cut(raw);if(!c.length){draw();return}doneG(cleanG({date,raw,title:"My day",s:c.map(x=>({...x,en:"",note:""})),w:[],wait:true}),"dene");toast(off()?L("Kaydedildi. İngilizcesi internet gelince eklenecek. İstersen şimdi kendin yaz.","Saved. The English will be added when you are online. You can also write it now."):L("Çeviri servisi şu an dolu. Yazın kaydedildi, sonra yeniden denenecek. İstersen kendin yaz.","The translation service is busy. Your entry is saved and we will try again later. You can also write it now."));return}
     doneG(cleanG({date,raw,title:"My day",s,w:[]}));if(n)toast(L(n+" cümle çevrilemedi, Cümleler bölümünde kendin yaz.",n+" could not be translated. Write them in Sentences."))},
   gself(){if(!okG()||busy.has("gm"))return;const raw=gd.text.trim();doneG(cleanG({date:gd.date||day(),raw,title:"My day",s:WEB.cut(raw).map(x=>({...x,en:"",note:""})),w:[]}),"dene")},
   gcopy(){const e=diary[R().gid];clip(enDate(e.date)+"\n\n"+paras(e).join("\n\n"),L("Kopyalandı","Copied"))},
   gw(b){const w=b.dataset.w,i=key(w);if(!i)return;if(get(i))A.word({dataset:{id:i}});else addList(w)},
   gword(b){const e=diary[R().gid],w=e.w[+b.dataset.i],i=key(w.w),k=BANK.get(i);words[i]=fresh(k||w);if(!k){const s=e.s.find(x=>x.en.toLowerCase().includes(w.w.toLowerCase()));if(s){const j=s.en.toLowerCase().indexOf(w.w.toLowerCase());words[i].ex=[s.en.slice(0,j)+"*"+s.en.slice(j,j+w.w.length)+"*"+s.en.slice(j+w.w.length)];words[i].ext=[s.tr]}}bump(d=>d.added++);draw();toast(L("Kelimelerine eklendi","Added to your words"))},
   async gcheck(){const id=R().gid,e=diary[id],l=e.s.map((x,i)=>[i,(gt[id+"-"+i]??e.tries[i]?.t??"").trim()]).filter(x=>x[1]);if(!l.length){toast(L("Önce en az bir cümle yaz.","Write at least one sentence first."));return}
-    busy.add("g");draw();const r=await WEB.grammar(l.map(x=>x[1])).catch(()=>null);busy.delete("g");const c=diary[id];if(!r)toast(L("Kontrol edilemedi. Biraz sonra tekrar dene.","Could not check. Try again in a moment."));else if(c){const t={...c.tries};l.forEach(([i,v],j)=>{t[i]={t:v,...r[j]};delete gt[id+"-"+i]});putG(id,{...c,tries:t,s:c.s.map((x,i)=>!x.en&&t[i]?{...x,en:t[i].fixed}:x)})}if(!ses)draw()},
+    busy.add("g");draw();const r=await WEB.grammar(l.map(x=>x[1])).catch(()=>null);busy.delete("g");const c=diary[id];if(!r)toast(off()?L("Kontrol için internet gerekiyor. Yazdıkların duruyor.","Checking needs internet. Your text is still here."):L("Kontrol edilemedi. Biraz sonra tekrar dene.","Could not check. Try again in a moment."));else if(c){const t={...c.tries};l.forEach(([i,v],j)=>{t[i]={t:v,...r[j]};delete gt[id+"-"+i]});putG(id,{...c,tries:t,s:c.s.map((x,i)=>!x.en&&t[i]?{...x,en:t[i].fixed}:x)})}if(!ses)draw()},
   gedit(){if(busy.has("gm"))return;const id=R().gid,e=diary[id];gd={text:e.raw,date:e.date,edit:id};keepG();to({tab:"gunluk"},true);scrollTo(0,0)},
   gcancel(){clearG();draw()},
   gdel(){const i=R().gid,o=diary[i];putG(i,null);to({tab:"gunluk"},true);toast(L("Yazı silindi","Entry deleted"),()=>putG(i,o))},
@@ -269,7 +282,7 @@ document.addEventListener("submit",async e=>{e.preventDefault();const f=e.target
   if(f.id=="addform"){const t=$("draft").value;$("draft").value="";if(!addList(t))$("draft").focus();return}
   if(f.dataset.f=="type"){const v=$("tin").value;if(v.trim())answer(v);return}
   if(f.dataset.f=="tr"){const v=$("trin").value.trim();if(!v)return;$("trin").value=$("trin").defaultValue;put(id,{...fresh(get(id)),...words[id],tr:v});delete wr[id];draw();return}
-  const v=$("cum").value.trim();if(!v)return;$("cum").value=$("cum").defaultValue;wr[id]={open:true,text:v};busy.add("c");draw();const r=await WEB.check(get(id).w,v).catch(()=>null);busy.delete("c");if(r&&wr[id])wr[id].res=r;else toast(L("Kontrol edilemedi. Biraz sonra tekrar dene.","Could not check. Try again in a moment."));draw()});
+  const v=$("cum").value.trim();if(!v)return;$("cum").value=$("cum").defaultValue;wr[id]={open:true,text:v};busy.add("c");draw();const r=await WEB.check(get(id).w,v).catch(()=>null);busy.delete("c");if(r&&wr[id])wr[id].res=r;else toast(off()?L("Kontrol için internet gerekiyor. Yazdıkların duruyor.","Checking needs internet. Your text is still here."):L("Kontrol edilemedi. Biraz sonra tekrar dene.","Could not check. Try again in a moment."));draw()});
 document.addEventListener("input",e=>{const t=e.target,g={gtext:"text",gdate:"date"}[t.id];if(g){gd[g]=t.value;keepG()}if(t.id=="gsrc"){opt.gsrc=t.value;saveOpt()}if(t.dataset.gt)gt[t.dataset.gt]=t.value;
   if(t.dataset.ge){const id=R().gid,c=diary[id];if(c){putG(id,{...c,s:c.s.map((x,i)=>i==t.dataset.ge?{...x,en:t.value}:x)});t.defaultValue=t.value}}
   if(e.target.id=="vol"){opt.vol=+e.target.value;saveOpt();SU.volume(opt.vol)}if(e.target.id=="find"){find=e.target.value;$("res").innerHTML=res()}});
@@ -286,7 +299,7 @@ $("bfile").addEventListener("change",e=>{const f=e.target.files[0];if(f)restore(
 
 /* ---- oyunlar için ---- */
 const needs=i=>!words[i]||words[i].known;
-window.KD={same,L,esc,plain,svg,BOLT,bar,hear,say,shuffle,get,mine,ALL,DECK,uname,opt,saveOpt,bump,toast,to,R,share,needs,EXTR:e=>EXTR.get(e),review(l){const a=l.filter(i=>get(i)&&needs(i));for(const i of a)words[i]={...fresh(get(i)),ex:words[i]?.ex||[...get(i).ex],bad:1};bump(d=>d.added+=a.length)}};
+window.KD={inLev,same,L,esc,plain,svg,BOLT,bar,hear,say,shuffle,get,mine,ALL,DECK,uname,opt,saveOpt,bump,toast,to,R,share,needs,EXTR:e=>EXTR.get(e),review(l){const a=l.filter(i=>get(i)&&needs(i));for(const i of a)words[i]={...fresh(get(i)),ex:words[i]?.ex||[...get(i).ex],bad:1};bump(d=>d.added+=a.length)}};
 
 /* ---- açılış ---- */
 // güncelleme yalnızca kullanıcı bir şeyin ortasında değilken uygulanır
@@ -296,5 +309,5 @@ history.replaceState({tab:u?"uniteler":NAV.some(n=>n[0]==h)?h:"bugun"},"");if(PA
 inst();navigator.storage?.persist?.().catch(()=>{});
 let up=false;try{up=!!sessionStorage.kd_up;delete sessionStorage.kd_up}catch{}
 if(up)toast(L("Uygulama güncellendi","App updated"));
-window.KD_INTRO?.();
+setTimeout(sync,4000);
 }
