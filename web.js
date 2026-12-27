@@ -50,11 +50,22 @@ if("serviceWorker" in navigator&&location.protocol!="file:"){const N=navigator.s
   N.register("sw.js",{updateViaCache:"none"}).catch(()=>{});
   const look=()=>{if(document.hidden)return;apply();if(Date.now()-at<60000)return;at=Date.now();N.ready.then(r=>{r.active?.postMessage("kd-check");r.update().catch(()=>{})})};
   document.addEventListener("visibilitychange",look);setInterval(look,600000)}
-// İsimsiz sayaç: günde bir kez rastgele bir cihaz numarası, cihaz türü ve yüklü olup olmadığı gider. Kelime, günlük ve isim gitmez.
-async function count(){if(location.hostname!="emirhancankurt.github.io"||navigator.webdriver)return;
-  try{const d=new Date().toDateString(),k=d+(app()?"+":"");if(localStorage.kd_cnt==k||localStorage.kd_cnt==d+"+")return;
-    const id=localStorage.kd_id||=crypto.randomUUID(),ua=navigator.userAgent,ios=/iphone|ipad/i.test(ua)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
-    const r=await fetch("https://ykrcupkyygqjzphgovki.supabase.co/rest/v1/rpc/wordvolt_ping",{method:"POST",headers:{apikey:"sb_publishable_c6dIxkdyBtZwdhFT57ADCQ_4fDdmcln","Content-Type":"application/json"},body:JSON.stringify({p_id:id,p_installed:app(),p_platform:ios?"ios":/android/i.test(ua)?"android":"computer"})});
-    if(r.ok)localStorage.kd_cnt=k}catch{}}
-setTimeout(count,3000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)count()});
+// Sayaç: günde bir kez rastgele cihaz numarası, cihaz türü, markası, modeli ve yüklü olup olmadığı gider.
+// İsim yalnızca kullanıcı kendisi yazarsa gider. Kelime ve günlük gitmez.
+const BR=[[/^SM-|samsung/i,"Samsung"],[/redmi/i,"Redmi"],[/poco/i,"POCO"],[/^(mi |xiaomi|m\d{4}|\d{4,}[a-z0-9]{3,})/i,"Xiaomi"],[/^CPH|oppo/i,"OPPO"],[/^RMX|realme/i,"realme"],[/^V\d{4}|vivo/i,"vivo"],[/tecno/i,"TECNO"],[/infinix/i,"Infinix"],[/pixel/i,"Google"],[/^moto|motorola/i,"Motorola"],[/oneplus/i,"OnePlus"],[/honor/i,"HONOR"],[/huawei|-(L|A|T)[XLN]\d/i,"Huawei"],[/^(GM|general)/i,"General Mobile"],[/reeder/i,"Reeder"],[/casper|^VIA/i,"Casper"],[/nokia/i,"Nokia"],[/^A0\d\d$|nothing/i,"Nothing"]];
+async function dev(){const ua=navigator.userAgent;
+  if(/ipad/i.test(ua)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1))return ["ios","iPad",""];if(/iphone/i.test(ua))return ["ios","iPhone",""];
+  if(/android/i.test(ua)){let m="";try{m=(await navigator.userAgentData?.getHighEntropyValues(["model"]))?.model||""}catch{}
+    m=m||(/Android[^;)]*;\s*([^;)]+?)(?:\s+Build|[;)])/.exec(ua)||[])[1]||"";if(m=="K")m="";return ["android",BR.find(b=>b[0].test(m))?.[1]||(m?"Diğer Android":""),m]}
+  return ["computer",/windows/i.test(ua)?"Windows":/cros/i.test(ua)?"Chromebook":/mac/i.test(ua)?"Mac":/linux/i.test(ua)?"Linux":"",""]}
+KD_WEB.dev=dev;
+const rpc=(f,b)=>fetch("https://ykrcupkyygqjzphgovki.supabase.co/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:"sb_publishable_c6dIxkdyBtZwdhFT57ADCQ_4fDdmcln","Content-Type":"application/json"},body:JSON.stringify(b)});
+let cnt=false;
+async function count(){if(cnt||location.hostname!="emirhancankurt.github.io"||navigator.webdriver)return;cnt=true;
+  try{const d="2 "+new Date().toDateString(),k=d+(app()?"+":""),id=localStorage.kd_id||=crypto.randomUUID();
+    if(localStorage.kd_cnt!=k&&localStorage.kd_cnt!=d+"+"){const [t,b,m]=await dev(),r=await rpc("wordvolt_hello",{p_id:id,p_installed:app(),p_platform:t,p_brand:b,p_model:m});if(r.ok)localStorage.kd_cnt=k}
+    if(localStorage.kd_cnt&&localStorage.kd_nm!==undefined){const n=localStorage.kd_nm,r=await rpc("wordvolt_name",{p_id:id,p_name:n});if(r.ok&&localStorage.kd_nm===n)delete localStorage.kd_nm}
+  }catch{}cnt=false}
+KD_WEB.name=n=>{try{localStorage.kd_nm=n}catch{}count()};
+setTimeout(count,3000);addEventListener("online",count);document.addEventListener("visibilitychange",()=>{if(!document.hidden)count()});
 }
