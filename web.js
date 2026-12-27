@@ -26,6 +26,6 @@ let ask=null;const app=()=>matchMedia("(display-mode:standalone)").matches||navi
 window.KD_WEB={lookup,check,tts,change:null,
   install(){if(app())return "";if(ask)return "button";return /iphone|ipad/i.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1)?"ios":"menu"},
   async go(){const a=ask;ask=null;await a?.prompt();KD_WEB.change?.()}};
-addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;KD_WEB.change?.()});addEventListener("appinstalled",()=>{ask=null;KD_WEB.change?.()});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;KD_WEB.change?.()});addEventListener("appinstalled",()=>{ask=null;KD_WEB.change?.("done")});
 if("serviceWorker" in navigator&&location.protocol!="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }

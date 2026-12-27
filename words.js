@@ -26,7 +26,34 @@ part-time|a|yarı zamanlı|Many students have a *part-time* job at weekends.|I w
 out of work|p|işsiz|He's been *out of work* since the factory closed.|A lot of actors are *out of work* for months.
 responsible for|p|-den sorumlu|I'm *responsible for* the electronics in our team.|Who is *responsible for* ordering the parts?
 run a business|p|iş yeri işletmek|My parents *run a business* selling furniture.|It isn't easy to *run a business* alone.
-volunteer|n|gönüllü|The festival needs *volunteers* to help with tickets.|She works as a *volunteer* at an animal shelter.`],
+volunteer|n|gönüllü|The festival needs *volunteers* to help with tickets.|She works as a *volunteer* at an animal shelter.
+assistant|n|asistan, yardımcı|She works as an *assistant* to the manager.|Ask a shop *assistant* for help.
+chef|n|şef, aşçı|The *chef* makes everything fresh.|He wants to be a *chef* in a big hotel.
+mechanic|n|tamirci (araba, makine)|The *mechanic* repaired our car in an hour.|My uncle is a *mechanic*.
+gardener|n|bahçıvan|The *gardener* planted some roses.|You need patience to be a good *gardener*.
+skill|n|beceri|Listening is an important *skill*.|This course will improve your computer *skills*.
+earn|v|(para) kazanmak|How much does a pilot *earn*?|She *earns* more than her brother.
+habit|n|alışkanlık|Reading before bed is a good *habit*.|He has a *habit* of arriving late.
+belief|n|inanç|People have different *beliefs*.|It's a common *belief* that cats hate water.
+temporary|a|geçici|This is only a *temporary* job.|We found a *temporary* solution.
+interview|n|görüşme, mülakat|I have a job *interview* tomorrow.|She was nervous before the *interview*.
+personality|n|kişilik|She has a warm *personality*.|The twins have very different *personalities*.
+stranger|n|yabancı (tanımadık kişi)|Don't open the door to *strangers*.|A *stranger* helped me carry my bags.
+small talk|n|havadan sudan sohbet|I'm not good at making *small talk*.|We made *small talk* about the weather.
+surrounded by|p|-ile çevrili|The village is *surrounded by* mountains.|She grew up *surrounded by* books.
+grow up|v|büyümek, yetişmek|I *grew up* in a small town.|What do you want to be when you *grow up*?
+spend time|v|vakit geçirmek|I love *spending time* with my grandparents.|We *spend* too much *time* on our phones.
+politics|n|siyaset|My parents often talk about *politics*.|He isn't interested in *politics*.
+fashion|n|moda|She writes about *fashion* for a magazine.|These shoes are back in *fashion*.
+apply for|v|(iş, okul) başvurmak|I *applied for* three jobs this month.|You can *apply for* the course online.
+full-time|a|tam zamanlı|She has a *full-time* job at the bank.|He is a *full-time* student.
+instrument|n|çalgı, enstrüman|Can you play a musical *instrument*?|The guitar is my favourite *instrument*.
+depend on|v|-e bağlı olmak|It *depends on* the weather.|The price *depends on* the size.
+belong to|v|-e ait olmak|Who does this bag *belong to*?|This house *belongs to* my aunt.
+prefer|v|tercih etmek|I *prefer* tea to coffee.|Which colour do you *prefer*?
+worry about|v|için endişelenmek|Don't *worry about* the exam.|My mum always *worries about* me.
+promise|v|söz vermek|He *promised* to call me.|I *promise* I won't be late.
+lifestyle|n|yaşam tarzı|She has a very healthy *lifestyle*.|City life is a different *lifestyle*.`],
 ["u2","Ünite 2","Duygular ve hikâyeler",`
 embarrassed|a|utanmış, mahcup|I was *embarrassed* when I forgot her name.|He looked *embarrassed* and his face went red.
 disappointing|a|hayal kırıklığı yaratan|The ending was *disappointing* after such a good start.|We had *disappointing* results in the first test.
@@ -50,7 +77,35 @@ get held up|p|(trafikte vb.) takılıp gecikmek|Sorry, I *got held up* in traffi
 make a mistake|p|hata yapmak|Everybody *makes mistakes* when they learn a language.|I *made a mistake* with the address.
 make plans|p|plan yapmak|Have you *made plans* for the weekend?|We *made plans* to meet at the station.
 make a mess|p|ortalığı dağıtmak|The children *made a mess* in the kitchen.|Try not to *make a mess* while you cook.
-urgent|a|acil|I need to make an *urgent* phone call.|It isn't *urgent*, you can answer tomorrow.`],
+urgent|a|acil|I need to make an *urgent* phone call.|It isn't *urgent*, you can answer tomorrow.
+apologise|v|özür dilemek|He *apologised* for being late.|You should *apologise* to your sister.
+argument|n|tartışma|They had an *argument* about money.|I heard a loud *argument* next door.
+adventure|n|macera|The trip was a real *adventure*.|Children love *adventure* stories.
+hero|n|kahraman|The *hero* saves the city at the end.|My grandfather is my *hero*.
+ending|n|(hikâye) son|I didn't like the *ending* of the film.|Most fairy tales have a happy *ending*.
+mystery|n|gizem|Her disappearance is still a *mystery*.|I enjoy reading *mystery* novels.
+comedy|n|komedi|We watched a *comedy* and laughed a lot.|This is the funniest *comedy* of the year.
+horror film|n|korku filmi|I can't sleep after a *horror film*.|He never watches *horror films* alone.
+documentary|n|belgesel|I saw a *documentary* about whales.|The *documentary* lasts two hours.
+romantic|a|romantik|They had a *romantic* dinner by the sea.|It's a *romantic* film about two students.
+delayed|a|gecikmeli, rötarlı|Our flight was *delayed* by two hours.|Sorry, my train is *delayed*.
+fault|n|suç, hata (sorumluluk)|It wasn't your *fault*.|I'm sorry, it's all my *fault*.
+interrupt|v|sözünü kesmek, bölmek|Please don't *interrupt* me.|A phone call *interrupted* the meeting.
+discover|v|keşfetmek|She *discovered* a small café near her house.|Scientists have *discovered* a new planet.
+exist|v|var olmak|Do you think aliens *exist*?|This building didn't *exist* ten years ago.
+decade|n|on yıl|The city has changed a lot in the last *decade*.|He worked there for two *decades*.
+lifetime|n|ömür|It was the trip of a *lifetime*.|He wrote ten books in his *lifetime*.
+suddenly|a|birdenbire|*Suddenly* the lights went out.|The car *suddenly* stopped.
+pleased|a|memnun|I'm *pleased* with my exam results.|She was *pleased* to see us.
+scared|a|ürkmüş, korkmuş|Are you *scared* of spiders?|The little boy looked *scared*.
+guilty|a|suçlu|I felt *guilty* about lying to her.|The court found him *guilty*.
+directions|n|yol tarifi|We stopped to ask for *directions*.|Her *directions* were easy to follow.
+accident|n|kaza|He had a car *accident* last year.|There was an *accident* on the motorway.
+annoyed|a|sinirlenmiş, canı sıkılmış|She was *annoyed* because I forgot.|I get *annoyed* when people shout.
+episode|n|(dizi) bölüm|I watched three *episodes* last night.|The last *episode* was amazing.
+disappear|v|gözden kaybolmak|My keys have *disappeared* again.|The sun *disappeared* behind the clouds.
+silly|a|saçma, aptalca|I made a *silly* mistake.|Don't be *silly*, of course you can come.
+mood|n|ruh hâli|He's in a good *mood* today.|Music can change your *mood*.`],
 ["u3","Ünite 3","Bilgi, kararlar, şehir",`
 general knowledge|n|genel kültür|Quiz shows test your *general knowledge*.|Reading the news improves your *general knowledge*.
 guess|v|tahmin etmek|Can you *guess* how old this bridge is?|I didn't know the answer, so I *guessed*.
@@ -76,7 +131,32 @@ surgery|n|muayenehane (BrE); ameliyat|The doctor's *surgery* opens at nine.|He h
 lane|n|şerit; dar yol|Don't park in the cycle *lane*.|The bus *lane* is empty, but we can't use it.
 petrol station|n|benzin istasyonu|Let's stop at the next *petrol station*.|There's a small shop in the *petrol station*.
 chemist's|n|eczane (BrE)|I bought some aspirin at the *chemist's*.|Is there a *chemist's* open on Sunday?
-enquiry|n|bilgi isteme, soru|I'm calling to make an *enquiry* about the course.|We received fifty *enquiries* about the flat.`],
+enquiry|n|bilgi isteme, soru|I'm calling to make an *enquiry* about the course.|We received fifty *enquiries* about the flat.
+appointment|n|randevu|I have a dentist's *appointment* at three.|Can I change my *appointment*?
+arrangement|n|ayarlama, düzenleme|We made *arrangements* for the party.|The travel *arrangements* are ready.
+borrow|v|ödünç almak|Can I *borrow* your pen?|I *borrowed* this book from the library.
+decision|n|karar|It was a difficult *decision*.|We need to make a *decision* today.
+disadvantage|n|dezavantaj|The main *disadvantage* is the price.|Every plan has *disadvantages*.
+campus|n|kampüs|There are two cafés on *campus*.|The *campus* is near the city centre.
+abroad|a|yurt dışında, yurt dışına|She wants to study *abroad*.|We go *abroad* every summer.
+sensible|a|mantıklı, aklı başında|That sounds like a *sensible* idea.|Wear *sensible* shoes for walking.
+grade|n|not (okul)|She got a high *grade* in maths.|What *grade* did you get?
+mention|v|bahsetmek|He didn't *mention* the problem.|Did she *mention* my name?
+prediction|n|tahmin, öngörü|Her *prediction* was correct.|It's hard to make *predictions* about the future.
+remind|v|hatırlatmak|*Remind* me to buy some milk.|This song *reminds* me of summer.
+receptionist|n|resepsiyonist|The *receptionist* gave us our key.|Ask the *receptionist* about the pool.
+vegetarian|n|vejetaryen|My sister is a *vegetarian*.|The café has good food for *vegetarians*.
+employment|n|istihdam, iş|He is looking for *employment*.|The factory gives *employment* to 200 people.
+suggest|v|önermek|I *suggest* taking the bus.|She *suggested* a good restaurant.
+intention|n|niyet|I have no *intention* of leaving.|His *intentions* were good.
+brain|n|beyin|Sleep is good for your *brain*.|Puzzles keep your *brain* active.
+timetable|n|ders programı, tarife|Check the *timetable* for your next class.|The bus *timetable* has changed.
+exercise|v|egzersiz yapmak|You should *exercise* three times a week.|She *exercises* before breakfast.
+memory|n|hafıza, anı|My grandmother has a great *memory*.|I have happy *memories* of that house.
+data|n|veri|The *data* shows a clear change.|We collected *data* from 100 students.
+long-term|a|uzun vadeli|What are your *long-term* plans?|It's a *long-term* investment.
+provide|v|sağlamak|The hotel *provides* free breakfast.|Schools should *provide* computers.
+available|a|müsait, mevcut|Is this room *available* tonight?|The app is *available* in Turkish.`],
 ["u4","Ünite 4","Başarı, teknoloji, spor",`
 failure|n|başarısızlık|Don't be afraid of *failure*, you can learn from it.|The first rocket launch was a *failure*.
 give up|p|vazgeçmek, bırakmak|Don't *give up*, you're nearly there!|He *gave up* smoking last year.
@@ -102,7 +182,34 @@ referee|n|hakem|The *referee* stopped the game.|The fans were angry with the *re
 goalkeeper|n|kaleci|The *goalkeeper* saved two penalties.|Our *goalkeeper* is the tallest player in the team.
 draw|v|berabere kalmak; çizmek|The two teams *drew* 2-2.|If we *draw* this match, we still go to the final.
 take turns|p|sırayla yapmak|The players *take turns* to throw the dice.|We *took turns* driving on the long trip.
-support|v|desteklemek|Which team do you *support*?|My family *supported* me when I changed schools.`],
+support|v|desteklemek|Which team do you *support*?|My family *supported* me when I changed schools.
+advice|n|tavsiye|Can you give me some *advice*?|Her *advice* was very useful.
+succeed|v|başarmak|If you work hard, you will *succeed*.|She *succeeded* in passing the test.
+success|n|başarı|The party was a great *success*.|Hard work is the key to *success*.
+successful|a|başarılı|He is a *successful* businessman.|The new product was very *successful*.
+invent|v|icat etmek|Who *invented* the telephone?|She *invented* a new game.
+engine|n|motor|The *engine* makes a strange noise.|Turn off the *engine*, please.
+electric|a|elektrikli|She drives an *electric* car.|He got an *electric* guitar for his birthday.
+expert|n|uzman|Ask an *expert* before you buy it.|He's an *expert* in computers.
+owner|n|sahip|Who is the *owner* of this car?|The *owner* closed the shop early.
+receive|v|(eline) ulaşmak, almak|Did you *receive* my message?|She *received* a letter from the school.
+organisation|n|kuruluş, organizasyon|He works for an international *organisation*.|The *organisation* helps young athletes.
+competition|n|yarışma|She won a singing *competition*.|Twenty teams entered the *competition*.
+practise|v|pratik yapmak|You need to *practise* every day.|We *practised* our dance for weeks.
+athlete|n|sporcu, atlet|The *athlete* trains six days a week.|Many *athletes* come from this town.
+trainer|n|antrenör|My *trainer* gave me a new plan.|The *trainer* showed us how to lift weights.
+machine|n|makine|The coffee *machine* is broken.|This *machine* cuts paper.
+product|n|ürün|The company sells beauty *products*.|This *product* is made in Turkey.
+customer|n|müşteri|The *customer* asked for a refund.|We have a lot of *customers* today.
+battery|n|pil, batarya|My phone *battery* is low.|The *battery* lasts two days.
+wheel|n|tekerlek|One of the *wheels* is broken.|A bicycle has two *wheels*.
+unfortunately|a|ne yazık ki|*Unfortunately*, we lost the match.|The shop is closed, *unfortunately*.
+rule|n|kural|You must follow the *rules*.|The first *rule* is simple.
+winner|n|kazanan|The *winner* gets a gold medal.|She was the *winner* of the race.
+prize|n|ödül|The first *prize* is a holiday.|He won a *prize* for his photo.
+race|n|yarış|Who won the *race*?|She runs a ten-kilometre *race* every year.
+digital|a|dijital|I prefer *digital* books.|He bought a *digital* camera.
+planet|n|gezegen|Mars is the red *planet*.|We must protect our *planet*.`],
 ["u5","Ünite 5","Haberler, çevre, önemli günler",`
 headline|n|manşet, haber başlığı|I only read the *headline*, not the whole story.|The *headlines* today are all about the election.
 journalist|n|gazeteci|A *journalist* interviewed the mayor.|She works as a *journalist* for a local paper.
@@ -128,7 +235,34 @@ get engaged|p|nişanlanmak|They *got engaged* on a trip to Rome.|My cousin *got 
 get promoted|p|terfi almak|She *got promoted* to manager.|If I *get promoted*, I'll earn more.
 move house|p|(evden eve) taşınmak|We *moved house* three times when I was a child.|It's stressful to *move house* in winter.
 have an argument|p|tartışmak, kavga etmek|They *had an argument* about money.|I don't want to *have an argument* with you.
-pass an exam|p|sınavı geçmek|You need sixty points to *pass the exam*.|I was so happy when I *passed the exam*.`],
+pass an exam|p|sınavı geçmek|You need sixty points to *pass the exam*.|I was so happy when I *passed the exam*.
+article|n|makale, haber yazısı|I read an interesting *article* about sleep.|She wrote an *article* for the local paper.
+relative|n|akraba|All my *relatives* came to the wedding.|She is staying with *relatives* in Izmir.
+what a shame|p|ne yazık|You can't come? *What a shame*!|*What a shame* that it rained.
+temperature|n|sıcaklık|The *temperature* fell to zero.|What's the *temperature* outside?
+organise|v|düzenlemek|We're *organising* a surprise party.|She *organised* a trip for the class.
+community|n|topluluk|The festival brings the *community* together.|She does a lot for the local *community*.
+scientist|n|bilim insanı|The *scientist* explained the experiment.|*Scientists* are studying the ice.
+speech|n|konuşma (topluluk önünde)|He gave a short *speech* at the wedding.|Her *speech* made everyone cry.
+suggestion|n|öneri|Do you have any *suggestions*?|That's a great *suggestion*.
+anniversary|n|yıl dönümü|Today is our tenth wedding *anniversary*.|They celebrated the school's *anniversary*.
+wedding|n|düğün|Over 200 people came to the *wedding*.|Their *wedding* is in June.
+guest|n|misafir, konuk|The *guests* arrived at eight.|We have a special *guest* tonight.
+invite|v|davet etmek|Did you *invite* your cousins?|They *invited* us to dinner.
+congratulations|p|tebrikler|*Congratulations* on your new job!|*Congratulations*! You passed.
+damage|n|hasar, zarar|The storm caused a lot of *damage*.|Smoking does serious *damage* to your health.
+crime|n|suç|*Crime* is a problem in big cities.|He went to prison for his *crimes*.
+crowd|n|kalabalık|A large *crowd* waited outside.|I lost my friend in the *crowd*.
+factory|n|fabrika|My father works in a car *factory*.|The *factory* produces plastic bottles.
+freedom|n|özgürlük|Teenagers want more *freedom*.|*Freedom* of speech is important.
+joke|n|şaka, fıkra|He told us a funny *joke*.|It was only a *joke*.
+neighbour|n|komşu|Our *neighbours* are very kind.|I met my new *neighbour* yesterday.
+in trouble|p|başı dertte|He's *in trouble* with his boss.|Call me if you're *in trouble*.
+plastic|n|plastik|Try to use less *plastic*.|The toy is made of *plastic*.
+advertisement|n|reklam|I saw an *advertisement* for a cheap flight.|The *advertisement* is on every bus.
+storm|n|fırtına|The *storm* lasted all night.|We stayed inside during the *storm*.
+share a flat|v|aynı evde kalmak|I *share a flat* with two friends.|They *shared a flat* at university.
+opinion|n|görüş, fikir|In my *opinion*, it's too expensive.|Everyone has a different *opinion*.`],
 ["u6","Ünite 6","Sanat ve yaratıcılık",`
 architect|n|mimar|A famous *architect* designed this library.|My sister wants to be an *architect*.
 composer|n|besteci|The *composer* wrote music for over fifty films.|Mozart was a great *composer*.
@@ -152,7 +286,34 @@ fascinating|a|büyüleyici, çok ilginç|I read a *fascinating* article about be
 huge|a|kocaman|They live in a *huge* house with twelve rooms.|There was a *huge* crowd outside the stadium.
 tiny|a|minicik|The camera is so *tiny* that it fits on your finger.|They live in a *tiny* flat with one window.
 horrible|a|berbat, korkunç|The soup tasted *horrible*.|We had *horrible* weather all week.
-impossible|a|imkânsız|It's *impossible* to park here on Saturdays.|Nothing is *impossible* if you have time.`],
+impossible|a|imkânsız|It's *impossible* to park here on Saturdays.|Nothing is *impossible* if you have time.
+painting|n|tablo, resim|This *painting* is 200 years old.|There's a *painting* above the sofa.
+drawing|n|çizim|She showed me her *drawings*.|It's a *drawing* of an old ship.
+photographer|n|fotoğrafçı|The *photographer* asked us to smile.|He is a wildlife *photographer*.
+photography|n|fotoğrafçılık|I'm taking a *photography* course.|*Photography* is an expensive hobby.
+talent|n|yetenek|She has a real *talent* for music.|The show looks for new *talent*.
+image|n|görüntü, resim|The *image* on the screen isn't clear.|I found this *image* online.
+detail|n|ayrıntı|He remembers every *detail*.|Can you explain it in *detail*?
+experiment|n|deney|The *experiment* didn't work.|We did an *experiment* in class.
+brilliant|a|harika, parlak|What a *brilliant* idea!|She is a *brilliant* student.
+awful|a|berbat|The weather was *awful* all week.|This soup tastes *awful*.
+delicious|a|çok lezzetli|The cake was *delicious*.|Your grandmother makes *delicious* food.
+scene|n|sahne (film, oyun)|The last *scene* made me cry.|They filmed that *scene* in Istanbul.
+poem|n|şiir|He wrote a *poem* for her.|We learned the *poem* by heart.
+furniture|n|mobilya|We bought new *furniture* for the living room.|This *furniture* is very old.
+length|n|uzunluk|What is the *length* of the bridge?|The film is three hours in *length*.
+pattern|n|desen, örüntü|I like the *pattern* on your shirt.|Can you see the *pattern* in these numbers?
+shape|n|şekil|The cake is in the *shape* of a star.|Clouds have different *shapes*.
+musician|n|müzisyen|The *musicians* played until midnight.|She's a talented *musician*.
+visitor|n|ziyaretçi|The museum has a million *visitors* a year.|*Visitors* must leave by six.
+disagree|v|aynı fikirde olmamak|I'm sorry, but I *disagree*.|We *disagree* about many things.
+ugly|a|çirkin|Some people think the building is *ugly*.|He wore an *ugly* old coat.
+unusual|a|sıra dışı|That's an *unusual* name.|The artist uses *unusual* materials.
+importance|n|önem|We talked about the *importance* of art.|Don't forget the *importance* of sleep.
+stressful|a|stresli|Moving house is *stressful*.|I had a *stressful* day at work.
+compare|v|karşılaştırmak|*Compare* the two pictures.|Don't *compare* yourself with others.
+empty|a|boş|The room was completely *empty*.|My bottle is *empty*.
+noise|n|gürültü, ses|What was that *noise*?|I can't study with all this *noise*.`],
 ["u7","Ünite 7","Seyahat ve doğa",`
 destination|n|varış yeri, gidilecek yer|Antalya is a popular holiday *destination*.|We reached our *destination* at midnight.
 queue|n|kuyruk, sıra|There was a long *queue* outside the museum.|Please wait in the *queue*.
@@ -179,7 +340,35 @@ countryside|n|kırsal bölge|I prefer the quiet *countryside* to the city.|We we
 mountain range|n|sıradağ|The Alps are one of the longest *mountain ranges* in Europe.|A *mountain range* separates the two countries.
 ancient|a|antik, çok eski|Ephesus is an *ancient* city.|They found *ancient* coins under the house.
 narrow|a|dar|The street is too *narrow* for buses.|We crossed a *narrow* wooden bridge.
-peaceful|a|huzurlu|The lake is *peaceful* early in the morning.|I want a *peaceful* weekend without my phone.`],
+peaceful|a|huzurlu|The lake is *peaceful* early in the morning.|I want a *peaceful* weekend without my phone.
+noisy|a|gürültülü|The street is *noisy* at night.|Our neighbours are really *noisy*.
+hurry up|v|acele etmek|*Hurry up*, or we'll miss the bus!|We need to *hurry up*.
+festival|n|festival, şenlik|The town has a music *festival* in July.|Thousands of people came to the *festival*.
+jungle|n|sık tropik orman|Monkeys live in the *jungle*.|They walked through the *jungle* for days.
+thick|a|kalın, sık|I need a *thick* coat for winter.|The forest is very *thick* here.
+view|n|manzara|The room has a *view* of the sea.|The *view* from the top is amazing.
+tourism|n|turizm|*Tourism* is important for the island.|He is studying *tourism* at university.
+desert|n|çöl|It hardly ever rains in the *desert*.|They crossed the *desert* by camel.
+colourful|a|rengârenk|The market was *colourful* and busy.|She always wears *colourful* clothes.
+comfortable|a|rahat, konforlu|This chair is really *comfortable*.|I don't feel *comfortable* in big groups.
+journey|n|yolculuk|The *journey* takes four hours.|Have a safe *journey*!
+route|n|güzergâh|This is the fastest *route* to the airport.|We took a different *route* home.
+passenger|n|yolcu|All *passengers* must wear a seat belt.|The *passengers* waited on the platform.
+flight|n|uçuş, uçak seferi|Our *flight* leaves at noon.|I booked a cheap *flight* to Rome.
+hill|n|tepe|Our house is on top of a *hill*.|We climbed the *hill* to see the sunset.
+lake|n|göl|We swam in the *lake*.|The *lake* freezes in winter.
+seaside|n|deniz kenarı|We spent a week at the *seaside*.|They live in a *seaside* town.
+campsite|n|kamp alanı|The *campsite* is next to the river.|We arrived at the *campsite* before dark.
+castle|n|kale|The *castle* was built in the 12th century.|You can see the *castle* from here.
+wooden|a|ahşap, tahta|We crossed a *wooden* bridge.|They live in a *wooden* house.
+modern|a|modern, çağdaş|I prefer *modern* buildings.|It's a *modern* city with old streets.
+historical|a|tarihî|The city is full of *historical* places.|It's a film about a *historical* event.
+plenty of|p|bol miktarda|Don't worry, we have *plenty of* time.|Drink *plenty of* water.
+consequence|n|sonuç (bir şeyin yol açtığı)|Think about the *consequences*.|The delay was a *consequence* of the storm.
+transport|n|ulaşım|Public *transport* is cheap here.|What kind of *transport* do you use?
+monument|n|anıt|The *monument* is in the main square.|Tourists take photos of the *monument*.
+local|a|yerel, yöresel|You should try the *local* food.|We asked a *local* guide for help.
+hardly ever|a|neredeyse hiç|I *hardly ever* eat meat.|It *hardly ever* snows here.`],
 ["u8","Ünite 8","Beceriler ve teknik sorunlar",`
 calculate|v|hesaplamak|*Calculate* the total cost before you buy.|We *calculated* the weight of each part.
 arrange|v|ayarlamak, düzenlemek|I've *arranged* a meeting for Tuesday.|Can you *arrange* for someone to fix the door?
@@ -207,7 +396,35 @@ attachment|n|e-posta eki|I forgot to add the *attachment* to my email.|Don't ope
 connection|n|bağlantı|The internet *connection* is very slow today.|There's a loose *connection* in this cable.
 socket|n|priz|Is there a *socket* near the table?|The *socket* on that wall doesn't work.
 storage device|n|depolama aygıtı|Save a copy on a USB *storage device*.|This small *storage device* holds all my files.
-accidentally|a|yanlışlıkla|I *accidentally* deleted the file.|She *accidentally* sent the email to everyone.`],
+accidentally|a|yanlışlıkla|I *accidentally* deleted the file.|She *accidentally* sent the email to everyone.
+delete|v|silmek (dosya, mesaj)|I *deleted* the photo by mistake.|Don't *delete* this message.
+device|n|cihaz|You can use the app on any *device*.|Turn off all electronic *devices*.
+screen|n|ekran|The phone has a large *screen*.|Don't look at a *screen* before bed.
+password|n|şifre|I forgot my *password* again.|Never share your *password*.
+download|v|indirmek (internetten)|You can *download* the app for free.|I *downloaded* some music for the trip.
+connect|v|bağlanmak, bağlamak|I can't *connect* to the internet.|*Connect* the cable to your laptop.
+switch on|v|açmak (cihaz, ışık)|Can you *switch on* the light?|She *switched on* the computer.
+switch off|v|kapatmak (cihaz, ışık)|*Switch off* your phone in class.|I forgot to *switch off* the heating.
+button|n|düğme, buton|Press the green *button*.|There's a *button* missing on my shirt.
+keyboard|n|klavye|My *keyboard* isn't working.|He bought a wireless *keyboard*.
+attach|v|eklemek, iliştirmek|I *attached* the file to the email.|Please *attach* a photo.
+communicate|v|iletişim kurmak|We *communicate* by email.|Babies *communicate* by crying.
+allow|v|izin vermek|My parents don't *allow* phones at dinner.|Are we *allowed* to take photos here?
+recommend|v|tavsiye etmek|Can you *recommend* a good book?|The doctor *recommended* more exercise.
+manage to|v|(zor bir şeyi) başarabilmek|I *managed to* open the door.|How did you *manage to* find us?
+fix|v|tamir etmek (günlük dil)|Can you *fix* my bike?|He *fixed* the printer in five minutes.
+heating|n|ısıtma, kalorifer|The *heating* is broken and it's cold.|Turn the *heating* on, please.
+warn|v|uyarmak|I *warned* him about the dog.|The sign *warns* drivers to slow down.
+medicine|n|ilaç|Take this *medicine* twice a day.|The *medicine* tastes awful.
+economy|n|ekonomi|The country has a strong *economy*.|Tourism helps the *economy*.
+useful|a|faydalı, kullanışlı|This app is really *useful*.|She gave me some *useful* information.
+harmful|a|zararlı|Too much sun is *harmful*.|These chemicals are *harmful* to fish.
+material|n|malzeme|What *material* is this bag made of?|Wood is a natural *material*.
+distance|n|mesafe|The *distance* is about ten kilometres.|You can see the sea in the *distance*.
+publish a video|v|video yayınlamak|She *publishes a video* every Friday.|He *published a video* about his trip.
+software|n|yazılım|You need to update the *software*.|This *software* edits photos.
+fridge|n|buzdolabı|There's some juice in the *fridge*.|Our *fridge* is very noisy.
+throw away|v|(çöpe) atmak|Don't *throw away* that box.|I *threw away* my old shoes.`],
 ["sup","Supplementary","Ek materyallerdeki kelimeler",`
 fluently|a|akıcı şekilde|She speaks three languages *fluently*.|I want to speak English *fluently* next year.
 confidently|a|kendinden emin şekilde|He answered all the questions *confidently*.|Speak slowly and *confidently*.
@@ -229,7 +446,19 @@ record|v|kaydetmek|We *recorded* a video on the beach.|Can I *record* this lesso
 traditional|a|geleneksel|She can cook *traditional* dishes very well.|They wore *traditional* clothes at the wedding.
 as a teenager|p|ergenlik çağında, gençken|*As a teenager*, I played the guitar every day.|She moved to London *as a teenager*.
 simple|a|basit, sade|I can only cook *simple* meals like pasta.|The answer is *simple*: practise every day.
-overcome|v|üstesinden gelmek|She *overcame* her fear of speaking in public.|We *overcame* many problems in the first year.`],
+overcome|v|üstesinden gelmek|She *overcame* her fear of speaking in public.|We *overcame* many problems in the first year.
+financial|a|mali, parasal|They have *financial* problems.|She got *financial* help from the university.
+cultural|a|kültürel|There are *cultural* differences between countries.|Istanbul is a *cultural* centre.
+tasty|a|lezzetli|This soup is really *tasty*.|They sell *tasty* sandwiches.
+backpack|n|sırt çantası|My *backpack* is too heavy.|He put his books in his *backpack*.
+on foot|p|yürüyerek|I go to school *on foot*.|It's ten minutes *on foot*.
+playground|n|oyun parkı|The children are in the *playground*.|There's a new *playground* near our house.
+weekday|n|hafta içi gün|The museum is quiet on *weekdays*.|I get up early on *weekdays*.
+routine|n|rutin|My morning *routine* never changes.|Exercise is part of her daily *routine*.
+according to|p|-e göre|*According to* the news, it will snow.|*According to* my teacher, I'm improving.
+such as|p|örneğin, gibi|I like fruit *such as* apples and pears.|Big cities *such as* Istanbul are expensive.
+miss|v|özlemek, kaçırmak|I *miss* my family.|We *missed* the last bus.
+fresh air|n|temiz hava|I need some *fresh air*.|Walking in the *fresh air* helps me relax.`],
 ["b2","B2'ye geçiş","Kitap dışı, bir üst seviye",`
 achieve|v|başarmak, elde etmek|You can *achieve* your goals with a good plan.|We *achieved* better results this time.
 affect|v|etkilemek|Lack of sleep *affects* your memory.|The rain didn't *affect* the race.
@@ -254,7 +483,52 @@ challenge|n|zorluk, meydan okuma|Finishing on time was a real *challenge*.|I enj
 evidence|n|kanıt|There's no *evidence* that this method works.|The police found new *evidence*.
 nevertheless|a|yine de, buna rağmen|It was difficult; *nevertheless*, we finished it.|He was ill. *Nevertheless*, he came to work.
 whereas|a|oysa, -iken (karşıtlık)|I like tea, *whereas* my brother prefers coffee.|The old model is heavy, *whereas* the new one is light.
-in charge of|p|-den sorumlu, başında olan|She's *in charge of* the whole project.|Who is *in charge of* this department?`]
+in charge of|p|-den sorumlu, başında olan|She's *in charge of* the whole project.|Who is *in charge of* this department?
+assume|v|varsaymak|I *assumed* you were at home.|Don't *assume* that everyone agrees.
+claim|v|iddia etmek|He *claims* he saw a UFO.|The company *claims* the product is safe.
+contribute|v|katkıda bulunmak|Everyone *contributed* to the project.|Cars *contribute* to air pollution.
+crucial|a|çok önemli, belirleyici|Sleep is *crucial* for learning.|This is a *crucial* moment.
+decline|v|azalmak, gerilemek|Sales have *declined* this year.|The population is slowly *declining*.
+demand|n|talep|There is a high *demand* for nurses.|The shop can't meet the *demand*.
+despite|a|-e rağmen|*Despite* the rain, we went out.|She smiled *despite* her problems.
+eventually|a|sonunda, en nihayetinde|*Eventually*, we found the hotel.|He *eventually* agreed to help.
+encourage|v|teşvik etmek|My teacher *encouraged* me to write.|We should *encourage* people to recycle.
+establish|v|(kurum) kurmak|The university was *established* in 1950.|They *established* a small company.
+expand|v|genişlemek, büyümek|The city is *expanding* quickly.|They want to *expand* their business.
+flexible|a|esnek|I have *flexible* working hours.|We need to be *flexible* about the date.
+gradually|a|yavaş yavaş, kademeli olarak|Her English *gradually* improved.|The sky *gradually* became dark.
+hesitate|v|tereddüt etmek|Don't *hesitate* to ask questions.|She *hesitated* before answering.
+impact|n|etki|Social media has a big *impact* on teenagers.|The law had little *impact*.
+indicate|v|göstermek, işaret etmek|The results *indicate* a serious problem.|Studies *indicate* that walking helps.
+inevitable|a|kaçınılmaz|Change is *inevitable*.|After that mistake, defeat was *inevitable*.
+influence|v|etkilemek (yön vermek)|Friends can *influence* our choices.|Her work *influenced* many writers.
+maintain|v|sürdürmek, korumak|It's hard to *maintain* a healthy diet.|They *maintain* a good relationship.
+moreover|a|üstelik, ayrıca|The flat is small. *Moreover*, it's expensive.|He was late; *moreover*, he forgot the tickets.
+obvious|a|apaçık, belli|It's *obvious* that she's tired.|There was no *obvious* reason.
+occur|v|meydana gelmek|The accident *occurred* at midnight.|Earthquakes often *occur* here.
+potential|n|potansiyel|She has the *potential* to be a star.|The area has great tourism *potential*.
+prevent|v|önlemek|Washing your hands *prevents* illness.|The rain *prevented* us from playing.
+previous|a|önceki|I learned a lot in my *previous* job.|Look at the *previous* page.
+reluctant|a|isteksiz|He was *reluctant* to speak.|She gave a *reluctant* smile.
+reveal|v|açığa çıkarmak|The report *revealed* the truth.|She didn't *reveal* her plans.
+reject|v|reddetmek|They *rejected* his idea.|My application was *rejected*.
+severe|a|şiddetli, ağır|He has a *severe* headache.|The storm caused *severe* damage.
+shortage|n|kıtlık, eksiklik|There is a water *shortage* in summer.|The hospital has a *shortage* of doctors.
+struggle|v|zorlanmak, mücadele etmek|I *struggle* with maths.|Many families *struggle* to pay the rent.
+tend to|v|(genelde) -me eğiliminde olmak|I *tend to* eat late.|People *tend to* forget small details.
+therefore|a|bu nedenle|He was ill; *therefore*, he stayed at home.|The road is closed. *Therefore*, we must wait.
+unless|a|-medikçe, -mezse|You won't pass *unless* you study.|I'll come *unless* it rains.
+valuable|a|değerli|Thank you for your *valuable* advice.|The ring is old and *valuable*.
+vast|a|uçsuz bucaksız|The desert is *vast*.|They own a *vast* area of land.
+vulnerable|a|savunmasız|Young children are *vulnerable*.|Old software is *vulnerable* to attacks.
+widespread|a|yaygın|There is *widespread* support for the plan.|The disease is *widespread* in the region.
+willing|a|istekli, gönüllü|She is always *willing* to help.|Are you *willing* to work at weekends?
+get rid of|v|-den kurtulmak|I want to *get rid of* this old sofa.|How can we *get rid of* the smell?
+keep up with|v|-e ayak uydurmak|It's hard to *keep up with* technology.|He walks so fast I can't *keep up with* him.
+set up|v|kurmak (iş, sistem)|She *set up* her own business.|Can you help me *set up* the printer?
+break down|v|(araç, makine) bozulmak|Our car *broke down* on the way.|The lift has *broken down* again.
+bring up|v|(konu) açmak, (çocuk) büyütmek|Don't *bring up* politics at dinner.|She *brought up* three children alone.
+take over|v|devralmak|Who will *take over* the company?|He *took over* from the old manager.`]
 ];
 const DECKS = RAW.map(([id, name, topic, t]) => ({ id, name, topic, words: t.trim().split("\n").map(l => {
   const [w, pos, tr, ...ex] = l.split("|"); return { w, pos, tr, ex, src: id }; }) }));
