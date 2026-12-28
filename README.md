@@ -1,6 +1,6 @@
 # Wordvolt
 
-English words, games and a diary for Turkish students. Installs on phones, works offline, no account.
+Raise Lili the baby axolotl while you learn English words. For Turkish students. Installs on phones, works offline, no account.
 
 https://emirhancankurt.github.io/wordvolt/
 
@@ -16,7 +16,7 @@ Made by [Emirhan Cankurt](https://www.linkedin.com/in/emirhan-cankurt-73559a333)
 - `app.js` ekranlar ve tekrar sistemi. Arayüz İngilizcedir. `L("Türkçe","English")` içinde yalnızca ikinci metin görünür.
 - `pet.js` Lili: çizimler, yaşlar ve sözler. Mama, su, seri ve yol `app.js` içindedir.
 - `talk.js` hazır konuşmalar ve mikrofonla okuma kontrolü.
-- `deneme.sh` deneme sürümünü `deneme/` klasörüne kurar (kayıtları ayrıdır).
+- `deneme/` eski deneme linkini asıl uygulamaya yönlendirir.
 - `games.js` oyunlar, `kilavuz.js` kılavuz, `su.js` su sesleri, `web.js` çeviri, sözlük ve güncelleme.
 
 ## Gizlilik

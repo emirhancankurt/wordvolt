@@ -1,7 +1,7 @@
 {
  "name": "Wordvolt",
  "short_name": "Wordvolt",
- "description": "English words, games and a diary for Turkish students. Free, no account needed.",
+ "description": "Raise a baby axolotl while you learn English words. For Turkish students, free, no account needed.",
  "lang": "en",
  "id": "./",
  "start_url": "./",
@@ -38,27 +38,27 @@
    "sizes": "780x1688",
    "type": "image/png",
    "form_factor": "narrow",
-   "label": "Today's words"
+   "label": "Your axolotl"
   },
   {
    "src": "ekran-2.png",
    "sizes": "780x1688",
    "type": "image/png",
    "form_factor": "narrow",
-   "label": "Six word games"
+   "label": "Level path"
   },
   {
    "src": "ekran-3.png",
    "sizes": "780x1688",
    "type": "image/png",
    "form_factor": "narrow",
-   "label": "English diary"
+   "label": "Talk in English"
   }
  ],
  "shortcuts": [
   {
-   "name": "Games",
-   "url": "./#oyunlar",
+   "name": "Talk",
+   "url": "./#konus",
    "icons": [
     {
      "src": "icon-192.png",
