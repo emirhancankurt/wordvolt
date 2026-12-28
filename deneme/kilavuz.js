@@ -20,6 +20,14 @@ const GUIDE={
 ]
 ],
 [
+"Talking",
+[
+"Tap <b>Talk</b> on the Today page. Choose an answer, listen to it, then tap the microphone and say it.",
+"Words you said clearly turn green. Red words need another try. You can always continue without speaking.",
+"The app does not save your voice, but your browser may send it to its own speech service to turn it into text."
+]
+],
+[
 "Path",
 [
 "Each stop is 5 words. Finish one to open the next. The games between stops are optional.",

@@ -36,7 +36,7 @@ async function check(w,text){
   const stem=w.toLowerCase().split(" ")[0].slice(0,4),used=text.toLowerCase().includes(stem);
   return {ok:!r.matches.length&&used,fixed,note:[used?"":KD.L(`Cümlende “${w}” geçmiyor gibi görünüyor.`,`Your sentence does not seem to use “${w}”.`),...r.matches.slice(0,3).map(x=>x.message)].filter(Boolean).join(" ")||KD.L("Dilbilgisi hatası bulunmadı.","No grammar mistakes found.")}}
 const syn=window.speechSynthesis;
-const tts=syn&&window.SpeechSynthesisUtterance?{speak:async(t,o={})=>{syn.cancel();const u=new SpeechSynthesisUtterance(t),v=syn.getVoices().filter(x=>/^en[-_]/i.test(x.lang));u.lang="en-US";u.voice=v.find(x=>/US/.test(x.lang)&&/natural|google|samantha/i.test(x.name))||v.find(x=>/US/.test(x.lang))||v[0]||null;u.rate=(o.rate||1)*.95;syn.speak(u)}}:null;
+const tts=syn&&window.SpeechSynthesisUtterance?{speak:async(t,o={})=>{syn.cancel();const u=new SpeechSynthesisUtterance(t),v=syn.getVoices().filter(x=>/^en[-_]/i.test(x.lang));u.lang="en-US";u.voice=v.find(x=>/US/.test(x.lang)&&/natural|google|samantha/i.test(x.name))||v.find(x=>/US/.test(x.lang))||v[0]||null;u.rate=(o.rate||1)*.95;u.pitch=o.pitch||1;syn.speak(u)}}:null;
 let ask=null;const app=()=>matchMedia("(display-mode:standalone)").matches||navigator.standalone===true;
 window.KD_WEB={lookup,check,cut,draft,grammar,tts,change:null,
   install(){if(app())return "";if(ask)return "button";return /iphone|ipad/i.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1)?"ios":"menu"},
