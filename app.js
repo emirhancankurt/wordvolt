@@ -131,7 +131,7 @@ async function remOn(){const nm=pet?.name||"Lili",c=WEB.push.can();
   if(c!="ok"){toast(c=="install"?"Add the app to your home screen first, then turn this on there.":c=="denied"?"Notifications are blocked. Allow them for Lilivolt in your phone settings.":"This browser does not support notifications.");return}
   let p;try{p=await Notification.requestPermission()}catch{}
   if(p!="granted"){draw();toast(p=="denied"?"Notifications are blocked. Allow them for Lilivolt in your phone settings.":"Notifications were not allowed.");return}
-  opt.rem=true;saveOpt();busy.add("rem");draw();const ok=await remSync(true);busy.delete("rem");if(!ok){opt.rem=false;saveOpt()}draw();toast(ok?`${nm} will remind you at ${opt.remh??20}:00`:off()?"You need internet to turn this on.":"Could not turn on reminders. Try again in a moment.")}
+  opt.rem=true;saveOpt();busy.add("rem");draw();const ok=await remSync(true);busy.delete("rem");if(!ok){opt.rem=false;saveOpt();WEB.push.off()}draw();toast(ok?`${nm} will remind you at ${opt.remh??20}:00`:off()?"You need internet to turn this on.":"Could not turn on reminders. Try again in a moment.")}
 const remCard=()=>opt.rem||opt.remx||care()<1||!["ok","install"].includes(WEB.push.can())?"":`<section class="rem"><div class="row"><span class="num p">${svg("bell")}</span><div class="g"><b>Shall ${esc(pet?.name||"Lili")} remind you?</b><p class="mut sm">One short message a day, only if you have not studied yet.</p></div></div><div class="row"><button class="btn sml g" data-a="remon" ${busy.has("rem")?"disabled":""}>${busy.has("rem")?"Turning on…":"Yes, remind me"}</button><button class="btn alt sml g" data-a="remno">Not now</button></div></section>`;
 /* seviye yolu: her durak 5 kelime, üç durakta bir oyun molası, sonunda büyük test */
 let pathU="";
@@ -394,6 +394,6 @@ let up=false;try{up=!!sessionStorage.kd_up;delete sessionStorage.kd_up}catch{}
 if(up)toast(L("Uygulama güncellendi","App updated"));
 setTimeout(sync,4000);
 // izin telefondan kapatıldıysa ayar da kapanır
-const remChk=()=>{if(document.hidden)return;if(opt.rem&&"Notification" in window&&Notification.permission!="granted"){opt.rem=false;saveOpt();WEB.push.off();if(!ses&&!KD_TALK.on&&!KD_GAME.on)draw()}remSync()};
+const remChk=()=>{if(document.hidden||busy.has("rem"))return;if(!opt.rem&&localStorage.kd_push){opt.rem=true;saveOpt()}if(opt.rem&&"Notification" in window&&Notification.permission!="granted"){opt.rem=false;saveOpt();WEB.push.off();if(!ses&&!KD_TALK.on&&!KD_GAME.on)draw()}remSync()};
 setTimeout(remChk,1500);document.addEventListener("visibilitychange",remChk);addEventListener("online",remChk);
 }

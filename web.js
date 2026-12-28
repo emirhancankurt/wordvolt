@@ -79,16 +79,17 @@ const un64=s=>Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")),c=>c.c
 const PB="kd_push";let psy=null;
 const PU=KD_WEB.push={
   can(){if(!("PushManager" in window)||!("Notification" in window)||!("serviceWorker" in navigator))return KD_WEB.install()=="ios"?"install":"no";return Notification.permission=="denied"?"denied":"ok"},
-  async sub(){const r=await navigator.serviceWorker.ready;let s=await r.pushManager.getSubscription();if(s)return s;const q=await rpc("lilivolt_key",{}),k=q.ok&&await q.json();if(!k)throw 0;return r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:un64(k)})},
+  async sub(){const r=await navigator.serviceWorker.ready;let s=await r.pushManager.getSubscription();if(s)return s;const q=await rpc("lilivolt_key",{}),k=q.ok&&await q.json();if(!k)throw 0;const g=()=>r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:un64(k)});try{return await g()}catch{await new Promise(f=>setTimeout(f,1500));return g()}},
   // o: {on,hour,done,name,s,last}. Değişiklik yoksa sunucuya günde bir kez gider
   async sync(o,first){
     try{const c=await caches.open("lv-me");await c.put(new URL("me",location.href.split(/[?#]/)[0]).href,new Response(JSON.stringify({name:o.name,s:o.s,last:o.last})))}catch{}
     if(!o.on||PU.can()!="ok"||Notification.permission!="granted")return false;
+    if(first)localStorage.kd_hi=1; // karşılama gidene kadar bekler, yarıda kalırsa sonraki açılışta gider
     while(psy)await psy.catch(()=>{});
     return psy=(async()=>{try{const s=await PU.sub(),j=s.toJSON(),id=localStorage.kd_pid||=crypto.randomUUID(),b={p_id:id,p_endpoint:j.endpoint,p_p256dh:j.keys.p256dh,p_auth:j.keys.auth,p_hour:o.hour,p_tz:Intl.DateTimeFormat().resolvedOptions().timeZone||"Europe/Istanbul",p_done:o.done?day0():null},g=day0()+JSON.stringify(b);
-      if(!first&&localStorage[PB]==g)return true;const r=await rpc("lilivolt_sub",b),ok=r.ok&&await r.json()===true;if(ok)localStorage[PB]=g;
-      if(ok&&first)await fetch("https://ykrcupkyygqjzphgovki.supabase.co/functions/v1/lilivolt-push",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({hi:id})}).catch(()=>{});return ok}catch{return false}finally{psy=null}})()},
-  async off(){try{delete localStorage[PB];const id=localStorage.kd_pid;const s=await (await navigator.serviceWorker.ready).pushManager.getSubscription();await s?.unsubscribe();if(id)await rpc("lilivolt_unsub",{p_id:id});delete localStorage.kd_pid}catch{}}};
+      if(!first&&!localStorage.kd_hi&&localStorage[PB]==g)return true;const r=await rpc("lilivolt_sub",b),ok=r.ok&&await r.json()===true;if(ok)localStorage[PB]=g;
+      if(ok&&localStorage.kd_hi)await fetch("https://ykrcupkyygqjzphgovki.supabase.co/functions/v1/lilivolt-push",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({hi:id})}).then(r=>{if(r.ok)delete localStorage.kd_hi}).catch(()=>{});return ok}catch{return false}finally{psy=null}})()},
+  async off(){while(psy)await psy.catch(()=>{});try{delete localStorage[PB];delete localStorage.kd_hi;const id=localStorage.kd_pid;const s=await (await navigator.serviceWorker.ready).pushManager.getSubscription();await s?.unsubscribe();if(id)await rpc("lilivolt_unsub",{p_id:id});delete localStorage.kd_pid}catch{}}};
 KD_WEB.name=n=>{try{localStorage.kd_nm=n}catch{}count()};
 setTimeout(count,3000);addEventListener("online",count);document.addEventListener("visibilitychange",()=>{if(!document.hidden)count()});
 }
