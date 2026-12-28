@@ -88,8 +88,8 @@ const GUIDE={
 [
 "Installing",
 [
-"<b>Android:</b> open the link in Chrome and tap <b>Install the app</b>.",
-"<b>iPhone:</b> open the link in Safari, tap Share, then <b>Add to Home Screen</b>."
+"<b>Android:</b> open the link in Chrome and tap <b>Install the app</b>. In other browsers the install screen shows the steps.",
+"<b>iPhone:</b> open the link in Safari. Tap <b>Share</b> (on newer iPhones it is inside the <b>•••</b> button), then <b>Add to Home Screen</b> and <b>Add</b>."
 ]
 ],
 [
