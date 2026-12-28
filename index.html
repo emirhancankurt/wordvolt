@@ -6,20 +6,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Wordvolt"><meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#f8f6ef" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#121a16" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#eef8f8" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0b191d" media="(prefers-color-scheme:dark)">
 <link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css"></head><body>
-<div id="intro" aria-hidden="true"><img src="icon-512.png" alt="" width="176" height="176"><b><i style="--n:0">W</i><i style="--n:1">o</i><i style="--n:2">r</i><i style="--n:3">d</i><i style="--n:4">v</i><i style="--n:5">o</i><i style="--n:6">l</i><i style="--n:7">t</i></b></div>
-<script>{const e=document.getElementById("intro");let seen=false;try{seen=sessionStorage.kd_up}catch{}
-const off=()=>{e.classList.add("off");setTimeout(()=>e.remove(),350)};if(seen||matchMedia("(prefers-reduced-motion:reduce)").matches)e.remove();else{e.onclick=off;setTimeout(off,1900)}}</script>
+<script src="pet.js"></script>
+<div id="intro" aria-hidden="true"><u style="--x:8;--w:18;--d:0.1"></u><u style="--x:20;--w:10;--d:0.5"></u><u style="--x:32;--w:26;--d:0.3"></u><u style="--x:47;--w:12;--d:0.9"></u><u style="--x:58;--w:20;--d:0"></u><u style="--x:70;--w:9;--d:0.6"></u><u style="--x:80;--w:30;--d:0.4"></u><u style="--x:92;--w:14;--d:0.8"></u><span id="ip"></span><b><i style="--n:0">W</i><i style="--n:1">o</i><i style="--n:2">r</i><i style="--n:3">d</i><i style="--n:4">v</i><i style="--n:5">o</i><i style="--n:6">l</i><i style="--n:7">t</i></b></div>
+<script>{const e=document.getElementById("intro");let seen=false;try{seen=sessionStorage.kd_up;document.getElementById("ip").innerHTML=KD_PET.draw(0,"joy")}catch{}
+const off=()=>{e.classList.add("off");setTimeout(()=>e.remove(),350)};if(seen||matchMedia("(prefers-reduced-motion:reduce)").matches)e.remove();else{e.onclick=off;setTimeout(off,2300)}}</script>
 <main id="view"></main>
 <nav id="nav" aria-label="Main menu"></nav>
 <dialog id="sheet" aria-label="Word"></dialog>
 <div id="ses" hidden role="dialog" aria-modal="true" aria-label="Study"></div>
 <div id="inst" hidden role="dialog" aria-modal="true" aria-label="Install"></div>
 <div id="game" hidden role="dialog" aria-modal="true" aria-label="Game"></div>
+<div id="talk" hidden role="dialog" aria-modal="true" aria-label="Talk"></div>
 <div id="hos" hidden role="dialog" aria-modal="true" aria-label="Welcome"></div>
 <input type="file" id="bfile" accept=".json,application/json" hidden>
 <div id="toast" role="status"></div>
-<script src="words.js"></script><script src="es.js"></script><script src="tr.js"></script><script src="su.js"></script><script src="kilavuz.js"></script><script src="web.js"></script><script src="games.js"></script><script src="pet.js"></script><script src="app.js"></script>
+<script src="words.js"></script><script src="es.js"></script><script src="tr.js"></script><script src="su.js"></script><script src="kilavuz.js"></script><script src="web.js"></script><script src="games.js"></script><script src="talk.js"></script><script src="app.js"></script>
 </body></html>
