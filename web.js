@@ -49,8 +49,14 @@ KD_WEB.ready=()=>{if(fresh0)setTimeout(apply,300)};
 if("serviceWorker" in navigator&&location.protocol!="file:"){const N=navigator.serviceWorker;let at=Date.now();
   N.addEventListener("message",e=>{if(e.data=="kd-new"){fresh0=true;setTimeout(apply,300)}});
   N.register("sw.js",{updateViaCache:"none"}).catch(()=>{});
-  const look=()=>{if(document.hidden)return;apply();if(Date.now()-at<60000)return;at=Date.now();N.ready.then(r=>{r.active?.postMessage("kd-check");r.update().catch(()=>{})})};
-  document.addEventListener("visibilitychange",look);setInterval(look,600000)}
+  const full=()=>{at=Date.now();N.ready.then(r=>{r.active?.postMessage("kd-check");r.update().catch(()=>{})})};
+  // GitHub her yayında bütün dosyaların tarihini yeniler: 30 saniyede bir yalnızca bu tarihe bakılır, değiştiyse dosyalar alınır
+  let ver="",busy=false;const peek=async()=>{if(document.hidden||busy)return;busy=true;try{const r=await fetch("sw.js",{method:"HEAD",cache:"no-store"}),v=r.ok&&r.headers.get("last-modified")||"";if(v&&ver&&v!=ver)full();if(v)ver=v}catch{}busy=false};
+  const look=()=>{if(document.hidden)return;apply();if(Date.now()-at>5000)full()};
+  full();peek();setInterval(()=>{apply();peek()},30000);setInterval(look,600000);
+  document.addEventListener("visibilitychange",look);addEventListener("online",look);
+  // yüklü uygulamada (Android Chrome) telefon izin verirse kapalıyken de güncellenir
+  N.ready.then(async r=>{if(r.periodicSync&&(await navigator.permissions.query({name:"periodic-background-sync"})).state=="granted")await r.periodicSync.register("kd-check",{minInterval:432e5})}).catch(()=>{})}
 // Sayaç: günde bir kez rastgele cihaz numarası, cihaz türü, markası, modeli ve yüklü olup olmadığı gider.
 // İsim yalnızca kullanıcı kendisi yazarsa gider. Kelime ve günlük gitmez.
 const BR=[[/^SM-|samsung/i,"Samsung"],[/redmi/i,"Redmi"],[/poco/i,"POCO"],[/^(mi |xiaomi|m\d{4}|\d{4,}[a-z0-9]{3,})/i,"Xiaomi"],[/^CPH|oppo/i,"OPPO"],[/^RMX|realme/i,"realme"],[/^V\d{4}|vivo/i,"vivo"],[/tecno/i,"TECNO"],[/infinix/i,"Infinix"],[/pixel/i,"Google"],[/^moto|motorola/i,"Motorola"],[/oneplus/i,"OnePlus"],[/honor/i,"HONOR"],[/huawei|-(L|A|T)[XLN]\d/i,"Huawei"],[/^(GM|general)/i,"General Mobile"],[/reeder/i,"Reeder"],[/casper|^VIA/i,"Casper"],[/nokia/i,"Nokia"],[/^A0\d\d$|nothing/i,"Nothing"]];

@@ -103,7 +103,8 @@ const GUIDE={
 [
 "Updates",
 [
-"You never need to install again. New features arrive by themselves when you open the app online."
+"You never need to install again. The app updates by itself when it is open and online, usually within a minute of a new version.",
+"If you are in the middle of a lesson, the update waits until you finish."
 ]
 ],
 [

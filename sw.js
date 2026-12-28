@@ -13,8 +13,9 @@ const refresh=()=>run??=(async()=>{const c=await caches.open(C),had=!!await c.ma
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(refresh())});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('kd-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('message',e=>{if(e.data=='kd-check')e.waitUntil(refresh().catch(()=>{}))});
+self.addEventListener('periodicsync',e=>{if(e.tag=='kd-check')e.waitUntil(refresh().catch(()=>{}))});
 const own=async e=>{const c=await caches.open(C),u=new URL(e.request.url);u.search='';u.hash='';if(u.pathname.endsWith('/index.html'))u.pathname=u.pathname.slice(0,-10);
-  if(e.request.mode=='navigate'&&Date.now()-at>5000)e.waitUntil(new Promise(f=>setTimeout(f,900)).then(refresh).catch(()=>{}));
+  if(e.request.mode=='navigate'&&Date.now()-at>5000)e.waitUntil(new Promise(f=>setTimeout(f,4000)).then(refresh).catch(()=>{}));
   return await c.match(u.href)||fetch(e.request)};
 const font=async e=>{const c=await caches.open(C),o=await c.match(e.request.url,{ignoreVary:true});if(o)return o;const r=await fetch(e.request);if(r.ok)c.put(e.request,r.clone());return r};
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);
