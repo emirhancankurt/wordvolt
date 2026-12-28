@@ -1,4 +1,4 @@
-# Wordvolt
+# Lilivolt
 
 Raise Lili the baby axolotl while you learn English words. For Turkish students. Installs on phones, works offline, no account.
 
@@ -22,5 +22,7 @@ Made by [Emirhan Cankurt](https://www.linkedin.com/in/emirhan-cankurt-73559a333)
 ## Gizlilik
 
 Kelimeler, skorlar ve günlük yalnızca kullanıcının cihazında durur. Eklenen kelimeler ve çevrilecek günlük metni MyMemory'ye, kelimeler dictionaryapi.dev'e, kontrol edilen cümleler LanguageTool'a gönderilir.
+
+Hatırlatma açılırsa bildirim adresi, saat dilimi, seçilen saat ve o gün görevin bitip bitmediği Supabase'de `lilivolt_subs` tablosunda durur, kapatınca silinir. `lilivolt-push` işlevi 15 dakikada bir çağrılır, saati gelenlere günde en çok bir bildirim gönderir. Metinler `sw.js` içindedir.
 
 Kullanım sayısı için günde bir kez rastgele bir cihaz numarası, cihaz türü, markası, modeli ve yüklü olup olmadığı Supabase'e gönderilir. İsim yalnızca kullanıcı kendisi yazarsa gönderilir. Kelime ve günlük gönderilmez. Sayılar `istatistik.html` sayfasında, yalnızca özel linkle görünür.

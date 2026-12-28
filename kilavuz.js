@@ -101,6 +101,14 @@ const GUIDE={
 ]
 ],
 [
+"Reminders",
+[
+"Turn on the daily reminder in <b>Settings</b> and choose a time. You get at most one message a day, and none if you have already studied.",
+"On iPhone, add the app to your home screen first, then turn reminders on inside it.",
+"If you stop coming, messages become less frequent and end after 60 days."
+]
+],
+[
 "Updates",
 [
 "You never need to install again. The app updates by itself when it is open and online, usually within a minute of a new version.",
@@ -113,6 +121,7 @@ const GUIDE={
 "Your words, scores and diary stay on this device. There are no accounts and the developer cannot see them.",
 "To know how many people use the app, a count is sent once a day: a random device number, the type, brand and model of your device, and whether the app is installed.",
 "Your name is sent only if you type it yourself. The developer sees it with your device model and install date. You can remove it in <b>Settings</b>.",
+"If you turn on reminders, your notification address, time zone, chosen time and whether today is done are kept on our server. Your axolotl's name and your streak stay on your phone. Turning reminders off deletes the record.",
 "Only these are sent out: words you add and diary text to translate go to MyMemory, words also go to dictionaryapi.dev, and sentences you check go to LanguageTool.",
 "Clearing your browser data deletes everything. Before you change phones, tap <b>Backup: Download</b> in Settings."
 ]

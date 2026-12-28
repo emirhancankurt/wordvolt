@@ -93,7 +93,7 @@ window.KD_GAME={fx,get on(){return !!S},
   start(id){if(begin(id))K().to({...K().R(),over:"oyun"})},
   stop(){cancelAnimationFrame(raf);S=null;lock=0;$("game").innerHTML=""},
   act(b){if(!S)return;const k=b.dataset.k;if(S.wait)return go();
-    if(S.end){if(k=="re"){const id=S.id;begin(id)}else if(k=="add"){K().review([...S.bad]);K().toast(L("Tekrar listene eklendi","Added to your reviews"));fin()}else if(k=="sh"){const n=info(S.id).name,v=fmt(S.id,S.val);K().share(L(`Wordvolt'ta ${n} oyununda ${v} yaptım. Geçebilir misin?`,`I got ${v} in ${n} on Wordvolt. Can you beat me?`))}return}
+    if(S.end){if(k=="re"){const id=S.id;begin(id)}else if(k=="add"){K().review([...S.bad]);K().toast(L("Tekrar listene eklendi","Added to your reviews"));fin()}else if(k=="sh"){const n=info(S.id).name,v=fmt(S.id,S.val);K().share(L(`Lilivolt'ta ${n} oyununda ${v} yaptım. Geçebilir misin?`,`I got ${v} in ${n} on Lilivolt. Can you beat me?`))}return}
     if(!lock)M[S.id].act(b)},
   key(c){if(S?.id=="guess"&&!S.end&&!S.wait&&/^[a-z]$/.test(c))M.guess.key(c)}};
 }
