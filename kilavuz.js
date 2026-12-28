@@ -6,8 +6,24 @@ const GUIDE={
 [
 "Quick start",
 [
-"On the <b>Today</b> page, tap <b>Start</b>. You see new words first, then a short test.",
-"Five minutes a day is enough. What matters is opening it every day."
+"On the <b>Today</b> page, <b>feed</b> your axolotl. You see new words first, then a short test.",
+"Then <b>change the water</b> with a quick review. When both are done, your day is complete.",
+"Five minutes a day is enough. If you stop halfway, tap <b>Continue</b> later the same day."
+]
+],
+[
+"Growing up and your streak",
+[
+"Your axolotl grows with every complete day: child at 7, teen at 21, adult at 45. It never gets younger, even if your streak ends.",
+"You can miss one day in a week and keep your streak. A snowflake shows your day off.",
+"A session you start before midnight counts for that day."
+]
+],
+[
+"Path",
+[
+"Each stop is 5 words. Finish one to open the next. The games between stops are optional.",
+"At the end there is a big test. Get 80% to complete the unit. You can move to another unit any time."
 ]
 ],
 [
@@ -26,7 +42,7 @@ const GUIDE={
 ]
 ],
 [
-"Units",
+"Words",
 [
 "Words follow the units in your coursebook. Open a unit to <b>Learn new</b> words, <b>Take a test</b> or play games with it.",
 "Use <b>Your level</b> to choose B1, B2 or all. Your new daily words and games follow it.",

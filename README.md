@@ -14,6 +14,8 @@ Made by [Emirhan Cankurt](https://www.linkedin.com/in/emirhan-cankurt-73559a333)
 
 - `words.js` kelimeler, `tr.js` örnek cümlelerin Türkçeleri. Satır sıraları aynı olmalıdır. `es.js` eş anlamlılar.
 - `app.js` ekranlar ve tekrar sistemi. Arayüz İngilizcedir. `L("Türkçe","English")` içinde yalnızca ikinci metin görünür.
+- `pet.js` Lili: çizimler, yaşlar ve sözler. Mama, su, seri ve yol `app.js` içindedir.
+- `deneme.sh` deneme sürümünü `deneme/` klasörüne kurar (kayıtları ayrıdır).
 - `games.js` oyunlar, `kilavuz.js` kılavuz, `su.js` su sesleri, `web.js` çeviri, sözlük ve güncelleme.
 
 ## Gizlilik
